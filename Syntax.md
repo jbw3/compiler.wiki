@@ -42,3 +42,36 @@ fun add2(num i32) i32
 fun add(num1 i32, num2 i32) i32
     num1 + num2
 ```
+
+# Branches
+
+Branches are created using the `if` and `else` keywords.
+Branches are expressions that evaluate to the expression of the branch taken.
+```
+fun myFunction(x i32, y i32, z i32) i32
+    if x == 0
+    {
+        y + z
+    }
+    else
+    {
+        y - z
+    }
+```
+
+Multiple branches may be added by using `else if` to specify more conditions.
+```
+fun myFunction(x i32, y i32, z i32) i32
+    if x == 0
+    {
+        y + z
+    }
+    else if x == 1
+    {
+        y - z
+    }
+    else
+    {
+        y * z
+    }
+```
