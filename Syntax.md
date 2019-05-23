@@ -32,3 +32,13 @@ Each parameter must have its type specified after the name.
 fun add(num1 i32, num2 i32) i32
     num1 + num2
 ```
+
+Note that functions need not be defined before they are used within a file.
+Thus, the following is valid:
+```
+fun add2(num i32) i32
+    add(num, 2)
+
+fun add(num1 i32, num2 i32) i32
+    num1 + num2
+```
