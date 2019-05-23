@@ -8,17 +8,17 @@
 
 # Operators
 
-| Operator | Explanation |
-|----------|-------------|
-| `==` | equal |
-| `!=` | not equal |
-| `<`  | less than |
-| `<=` | less than or equal |
-| `>`  | greater than |
-| `>=` | greater than or equal |
-| `+`  | addition |
-| `-`  | negation |
-| `-`  | subtraction |
-| `*`  | multiplication |
-| `/`  | division |
-| `%`  | modulo |
+| Operator | Description           | Example           |
+|----------|-----------------------|-------------------|
+| `==`     | equal                 | `a == b`          |
+| `!=`     | not equal             | `a != b`          |
+| `<`      | less than             | `a < b`           |
+| `<=`     | less than or equal    | `a <= b`          |
+| `>`      | greater than          | `a > b`           |
+| `>=`     | greater than or equal | `a >= b`          |
+| `+`      | addition              | `a + b`           |
+| `-`      | negation              | `-a`              |
+| `-`      | subtraction           | `a - b`           |
+| `*`      | multiplication        | `a * b`           |
+| `/`      | division              | `a / b`           |
+| `%`      | modulo                | `a % b`           |
