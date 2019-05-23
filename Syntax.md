@@ -75,3 +75,7 @@ fun myFunction(x i32, y i32, z i32) i32
         y * z
     }
 ```
+
+Notes:
+* Each branch's body must be surrounded in curly braces (`{` and `}`)
+* Each `if` and `else if` condition must evaluate to a boolean (`bool`) value
