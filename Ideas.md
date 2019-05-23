@@ -28,3 +28,11 @@ Thoughts:
 #! This is a
 multi-line comment !#
 ```
+
+# Division
+
+I'm thinking about implementing division similar to Python 3.
+The `/` operator will always return a floating point number, even if its operands are integers.
+The `//` operator would be added to denote integer division.
+I think this would make division less error prone and the syntax more explicit.
+However, it's not obvious what type of floating point number should be returned by integer division (single or double precision).
