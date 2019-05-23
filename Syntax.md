@@ -2,9 +2,11 @@
 
 * `bool` - Boolean type
 * `else` - Start of else block
+* `false` - Boolean false literal
 * `fun` - Function definition
 * `i32` - Signed 32-bit integer type
 * `if` - Start of if block
+* `true` - Boolean true literal
 
 # Operators
 
