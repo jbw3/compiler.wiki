@@ -22,3 +22,13 @@
 | `*`      | multiplication        | `a * b`           |
 | `/`      | division              | `a / b`           |
 | `%`      | modulo                | `a % b`           |
+
+# Functions
+
+Functions are defined with the `fun` keyword followed by the function name,
+an optional list of parameters in parenthesis, and the return type.
+Each parameter must have its type specified after the name.
+```
+fun add(num1 i32, num2 i32) i32
+    num1 + num2
+```
