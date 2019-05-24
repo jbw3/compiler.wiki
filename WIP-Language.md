@@ -30,19 +30,26 @@
 Functions are defined with the `fun` keyword followed by the function name,
 an optional list of parameters in parenthesis, and the return type.
 Each parameter must have its type specified after the name.
+Function bodies are surrounded by curly braces.
 ```
 fun add(num1 i32, num2 i32) i32
+{
     num1 + num2
+}
 ```
 
 Note that functions need not be defined before they are used within a file.
 Thus, the following is valid:
 ```
 fun add2(num i32) i32
+{
     add(num, 2)
+}
 
 fun add(num1 i32, num2 i32) i32
+{
     num1 + num2
+}
 ```
 
 # Branches
@@ -51,6 +58,7 @@ Branches are created using the `if` and `else` keywords.
 Branches are expressions that evaluate to the expression of the branch taken.
 ```
 fun myFunction(x i32, y i32, z i32) i32
+{
     if x == 0
     {
         y + z
@@ -59,11 +67,13 @@ fun myFunction(x i32, y i32, z i32) i32
     {
         y - z
     }
+}
 ```
 
 Multiple branches may be added by using `else if` to specify more conditions.
 ```
 fun myFunction(x i32, y i32, z i32) i32
+{
     if x == 0
     {
         y + z
@@ -76,6 +86,7 @@ fun myFunction(x i32, y i32, z i32) i32
     {
         y * z
     }
+}
 ```
 
 Notes:
