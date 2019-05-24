@@ -19,6 +19,21 @@ Thoughts:
 multi-line comment !#
 ```
 
+# Integer Literals
+
+Support the following bases:
+* 2 - `0b01`
+* 8 - `0o01234567`
+* 10 - `0123456789`
+* 16 - `0x0123456789abcDEF`
+
+What character should be used as a separator? I'm leaning toward an underscore (`_`):
+```
+12_345
+0x1234_abcd
+0o_370_732
+```
+
 # Division
 
 I'm thinking about implementing division similar to Python 3.
