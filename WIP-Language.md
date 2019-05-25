@@ -25,6 +25,34 @@
 | `/`      | division              | `a / b`           |
 | `%`      | modulo                | `a % b`           |
 
+# Integer Literals
+
+Integer literals can be specified in the following bases: binary, octal, decimal, and hexadecimal.
+
+Binary integer literals have a `0b` or `0B` prefix followed by one or more of the following characters: `01`.
+```
+x + 0b101
+y * 0B1100
+```
+
+Octal integer literals have a `0o` or `0O` prefix followed by one or more of the following characters: `01234567`.
+```
+x + 0o026
+y * 0O37
+```
+
+Decimal integer literals are a sequence of one or more of the following characters: `0123456789`.
+```
+x + 1783
+y * 10456
+```
+
+Hexadecimal integer literals have a `0x` or `0X` prefix followed by one or more of the following characters: `0123456789abcdefABCDEF`.
+```
+x + 0x12AE8F
+y * 0Xf273b3
+```
+
 # Functions
 
 Functions are defined with the `fun` keyword followed by the function name,
