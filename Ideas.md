@@ -34,6 +34,21 @@ What character should be used as a separator? I'm leaning toward an underscore (
 0o_370_732
 ```
 
+# Namespaces
+
+```
+namespace Level1
+{
+    namespace Level2
+    {
+    }
+}
+
+namespace Level1.Level2
+{
+}
+```
+
 # Division
 
 I'm thinking about implementing division similar to Python 3.
