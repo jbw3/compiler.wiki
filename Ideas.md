@@ -21,6 +21,28 @@ What character should be used as a separator? I'm leaning toward an underscore (
 0o_370_732
 ```
 
+# Functions
+
+## Default Parameters
+
+The current idea is that default values for parameters could be specified in a function definition using the `=` operator:
+```
+fun myFunction(a i32, b i32 = 1, c bool = false) i32
+{
+    # ...
+}
+```
+
+All parameters having default values must be at the end of the parameter list.
+You would not be able to specify a parameter without a default value after a parameter with a default value:
+```
+# This would produce a compile error
+fun myFunction(a i32, b i32 = 1, c bool) i32
+{
+    # ...
+}
+```
+
 # Namespaces
 
 ```
