@@ -1,11 +1,4 @@
-# Add comments
-
-I'm leaning toward using the `#` character to delineate comments.
-The comment would continue to the end of the line.
-```
-# This is a comment
-a + b # This is another comment
-```
+# Multi-line comments
 
 Do we need multi-line comments?
 If so, what delimiters should we use?
