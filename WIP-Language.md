@@ -1,3 +1,11 @@
+# Comments
+
+Comments start with `#` and continue to the end of the line.
+```
+# This is a comment
+a + b # This is another comment
+```
+
 # Keywords
 
 * `bool` - Boolean type
