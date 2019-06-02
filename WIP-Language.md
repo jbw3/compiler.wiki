@@ -32,6 +32,9 @@ a + b # This is another comment
 | `*`      | multiplication        | `a * b`           |
 | `/`      | division              | `a / b`           |
 | `%`      | modulo                | `a % b`           |
+| `&`      | bitwise and           | `a & b`           |
+| `^`      | bitwise xor           | `a ^ b`           |
+| `\|`     | bitwise or            | `a \| b`          |
 
 # Integer Literals
 
