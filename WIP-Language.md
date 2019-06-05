@@ -18,23 +18,24 @@ a + b # This is another comment
 
 # Operators
 
-| Operator | Description           | Example           |
-|----------|-----------------------|-------------------|
-| `==`     | equal                 | `a == b`          |
-| `!=`     | not equal             | `a != b`          |
-| `<`      | less than             | `a < b`           |
-| `<=`     | less than or equal    | `a <= b`          |
-| `>`      | greater than          | `a > b`           |
-| `>=`     | greater than or equal | `a >= b`          |
-| `+`      | addition              | `a + b`           |
-| `-`      | negation              | `-a`              |
-| `-`      | subtraction           | `a - b`           |
-| `*`      | multiplication        | `a * b`           |
-| `/`      | division              | `a / b`           |
-| `%`      | modulo                | `a % b`           |
-| `&`      | bitwise and           | `a & b`           |
-| `^`      | bitwise xor           | `a ^ b`           |
-| `\|`     | bitwise or            | `a \| b`          |
+| Operator | Description               | Example           |
+|----------|---------------------------|-------------------|
+| `==`     | equal                     | `a == b`          |
+| `!=`     | not equal                 | `a != b`          |
+| `<`      | less than                 | `a < b`           |
+| `<=`     | less than or equal        | `a <= b`          |
+| `>`      | greater than              | `a > b`           |
+| `>=`     | greater than or equal     | `a >= b`          |
+| `+`      | addition                  | `a + b`           |
+| `-`      | negation (2's complement) | `-a`              |
+| `-`      | subtraction               | `a - b`           |
+| `*`      | multiplication            | `a * b`           |
+| `/`      | division                  | `a / b`           |
+| `%`      | modulo                    | `a % b`           |
+| `!`      | 1's complement            | `!a`              |
+| `&`      | bitwise and               | `a & b`           |
+| `^`      | bitwise xor               | `a ^ b`           |
+| `\|`     | bitwise or                | `a \| b`          |
 
 # Integer Literals
 
