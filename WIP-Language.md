@@ -33,9 +33,11 @@ a + b # This is another comment
 | `/`      | division                  | `a / b`           |
 | `%`      | modulo                    | `a % b`           |
 | `!`      | 1's complement            | `!a`              |
-| `&`      | bitwise and               | `a & b`           |
-| `^`      | bitwise xor               | `a ^ b`           |
-| `\|`     | bitwise or                | `a \| b`          |
+| `&`      | bitwise AND               | `a & b`           |
+| `^`      | bitwise XOR               | `a ^ b`           |
+| `\|`     | bitwise OR                | `a \| b`          |
+| `&&`     | logical AND               | `a && b`          |
+| `\|\|`   | logical OR                | `a \|\| b`        |
 
 # Integer Literals
 
