@@ -21,6 +21,10 @@ What character should be used as a separator? I'm leaning toward an underscore (
 0o_370_732
 ```
 
+# Branches
+
+Should `else if` be replaced with `elif`?
+
 # Functions
 
 ## Default Parameters
