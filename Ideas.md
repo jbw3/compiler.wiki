@@ -1,3 +1,7 @@
+# Types
+
+Should all the signed integer types (`i8`, `i16`, etc.) be changed to start with an `s` instead of an `i` (e.g. `s8`, `s16`, etc.)?
+
 # Multi-line comments
 
 Do we need multi-line comments?
