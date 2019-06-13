@@ -2,20 +2,6 @@
 
 Should all the signed integer types (`i8`, `i16`, etc.) be changed to start with an `s` instead of an `i` (e.g. `s8`, `s16`, etc.)?
 
-# Multi-line comments
-
-Do we need multi-line comments?
-If so, what delimiters should we use?
-Thoughts:
-* `#!` and `!#`
-* `#<` and `>#`
-* `#(` and `)#`
-
-```
-#! This is a
-multi-line comment !#
-```
-
 # Integer Literals
 
 What character should be used as a separator? I'm leaning toward an underscore (`_`):
@@ -73,6 +59,20 @@ The `/` operator will always return a floating point number, even if its operand
 The `//` operator would be added to denote integer division.
 I think this would make division less error prone and the syntax more explicit.
 However, it's not obvious what type of floating point number should be returned by integer division (single or double precision).
+
+# Multi-line comments
+
+Do we need multi-line comments?
+If so, what delimiters should we use?
+Thoughts:
+* `#!` and `!#`
+* `#<` and `>#`
+* `#(` and `)#`
+
+```
+#! This is a
+multi-line comment !#
+```
 
 # Approximately equal operator
 
