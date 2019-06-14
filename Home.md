@@ -3,6 +3,10 @@
 This programming language is currently in development.
 I'm calling the language WIP (Work In Progress) until I think of a better name.
 
+# Syntax Highlighting
+
+A Visual Studio Code [syntax highlighting](https://github.com/jbw3/wip-vscode) extension is available.
+
 # Getting Started
 
 Below is an example of compiling a simple WIP function and integrating it into a C++ program:
