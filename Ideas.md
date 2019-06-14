@@ -11,6 +11,13 @@ What character should be used as a separator? I'm leaning toward an underscore (
 0o_370_732
 ```
 
+Support adding the type to the literal:
+```
+123i32
+100_i16
+0b_1010_0101_i8
+```
+
 # Branches
 
 Should `else if` be replaced with `elif`?
