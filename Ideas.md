@@ -2,6 +2,10 @@
 
 Should all the signed integer types (`i8`, `i16`, etc.) be changed to start with an `s` instead of an `i` (e.g. `s8`, `s16`, etc.)?
 
+What should be the syntax for casting?
+* `as`: `x as i16`
+* `cast<>()`: `cast<i16>(x)`
+
 # Integer Literals
 
 What character should be used as a separator? I'm leaning toward an underscore (`_`):
