@@ -12,7 +12,10 @@ a + b # This is another comment
 * `else` - Start of else block
 * `false` - Boolean false literal
 * `fun` - Function definition
+* `i8` - Signed 8-bit integer type
+* `i16` - Signed 16-bit integer type
 * `i32` - Signed 32-bit integer type
+* `i64` - Signed 64-bit integer type
 * `if` - Start of if block
 * `true` - Boolean true literal
 
