@@ -35,6 +35,8 @@ a + b # This is another comment
 | `*`      | multiplication            | `a * b`           |
 | `/`      | division                  | `a / b`           |
 | `%`      | modulo                    | `a % b`           |
+| `<<`     | shift left                | `a << b`          |
+| `>>`     | shift right               | `a >> b`          |
 | `!`      | 1's complement            | `!a`              |
 | `&`      | bitwise AND               | `a & b`           |
 | `^`      | bitwise XOR               | `a ^ b`           |
