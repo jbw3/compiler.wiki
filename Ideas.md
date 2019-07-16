@@ -48,6 +48,35 @@ fun myFunction(a i32, b i32 = 1, c bool) i32
 }
 ```
 
+## Named Arguments
+
+Support named arguments when calling a function:
+```
+fun test(a i32, b i32, c bool) i32
+{
+    # ...
+}
+
+test(10, c: false, b: 42);
+```
+
+Should `:` be used (like C#) or `=` (like Python)?
+I prefer how `=` looks.
+However, could that get developers in trouble if they where trying to type `==`?
+The only bad scenario I can think of is this:
+```
+fun test(b bool) bool
+{
+    # ...
+}
+
+# developer means to write this...
+test(b == true);
+
+# ...but accidentally writes this
+test(b = true);
+```
+
 # Namespaces
 
 ```
