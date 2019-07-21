@@ -24,6 +24,7 @@ a + b # This is another comment
 
 | Operator | Description               | Example           |
 |----------|---------------------------|-------------------|
+| `=`      | assignment                | `a = b`           |
 | `==`     | equal                     | `a == b`          |
 | `!=`     | not equal                 | `a != b`          |
 | `<`      | less than                 | `a < b`           |
