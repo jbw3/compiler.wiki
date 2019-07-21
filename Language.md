@@ -6,46 +6,6 @@ Comments start with `#` and continue to the end of the line.
 a + b # This is another comment
 ```
 
-# Keywords
-
-* `bool` - Boolean type
-* `else` - Start of else block
-* `false` - Boolean false literal
-* `fun` - Function definition
-* `i8` - Signed 8-bit integer type
-* `i16` - Signed 16-bit integer type
-* `i32` - Signed 32-bit integer type
-* `i64` - Signed 64-bit integer type
-* `if` - Start of if block
-* `true` - Boolean true literal
-* `var` - Declare a variable
-
-# Operators
-
-| Operator | Description               | Example           |
-|----------|---------------------------|-------------------|
-| `=`      | assignment                | `a = b`           |
-| `==`     | equal                     | `a == b`          |
-| `!=`     | not equal                 | `a != b`          |
-| `<`      | less than                 | `a < b`           |
-| `<=`     | less than or equal        | `a <= b`          |
-| `>`      | greater than              | `a > b`           |
-| `>=`     | greater than or equal     | `a >= b`          |
-| `+`      | addition                  | `a + b`           |
-| `-`      | negation (2's complement) | `-a`              |
-| `-`      | subtraction               | `a - b`           |
-| `*`      | multiplication            | `a * b`           |
-| `/`      | division                  | `a / b`           |
-| `%`      | modulo                    | `a % b`           |
-| `<<`     | shift left                | `a << b`          |
-| `>>`     | shift right               | `a >> b`          |
-| `!`      | 1's complement            | `!a`              |
-| `&`      | bitwise AND               | `a & b`           |
-| `^`      | bitwise XOR               | `a ^ b`           |
-| `\|`     | bitwise OR                | `a \| b`          |
-| `&&`     | logical AND               | `a && b`          |
-| `\|\|`   | logical OR                | `a \|\| b`        |
-
 # Integer Literals
 
 Integer literals can be specified in the following bases: binary, octal, decimal, and hexadecimal.
@@ -101,6 +61,21 @@ fun add(num1 i32, num2 i32) i32
 }
 ```
 
+# Variables
+
+Variables are declared using the `var` keyword.
+A variable declaration must include the variable's type and an initial value:
+```
+var <name> <type> = <value>;
+```
+
+Below are several examples:
+```
+var x i8 = 10;
+var y i32 = x * 2;
+var isEqual bool = (x == y);
+```
+
 # Branches
 
 Branches are created using the `if` and `else` keywords.
@@ -142,17 +117,42 @@ Notes:
 * Each branch's body must be surrounded in curly braces (`{` and `}`)
 * Each `if` and `else if` condition must evaluate to a boolean (`bool`) value
 
-# Variables
+# Keywords
 
-Variables are declared using the `var` keyword.
-A variable declaration must include the variable's type and an initial value:
-```
-var <name> <type> = <value>;
-```
+* `bool` - Boolean type
+* `else` - Start of else block
+* `false` - Boolean false literal
+* `fun` - Function definition
+* `i8` - Signed 8-bit integer type
+* `i16` - Signed 16-bit integer type
+* `i32` - Signed 32-bit integer type
+* `i64` - Signed 64-bit integer type
+* `if` - Start of if block
+* `true` - Boolean true literal
+* `var` - Declare a variable
 
-Below are several examples:
-```
-var x i8 = 10;
-var y i32 = x * 2;
-var isEqual bool = (x == y);
-```
+# Operators
+
+| Operator | Description               | Example           |
+|----------|---------------------------|-------------------|
+| `=`      | assignment                | `a = b`           |
+| `==`     | equal                     | `a == b`          |
+| `!=`     | not equal                 | `a != b`          |
+| `<`      | less than                 | `a < b`           |
+| `<=`     | less than or equal        | `a <= b`          |
+| `>`      | greater than              | `a > b`           |
+| `>=`     | greater than or equal     | `a >= b`          |
+| `+`      | addition                  | `a + b`           |
+| `-`      | negation (2's complement) | `-a`              |
+| `-`      | subtraction               | `a - b`           |
+| `*`      | multiplication            | `a * b`           |
+| `/`      | division                  | `a / b`           |
+| `%`      | modulo                    | `a % b`           |
+| `<<`     | shift left                | `a << b`          |
+| `>>`     | shift right               | `a >> b`          |
+| `!`      | 1's complement            | `!a`              |
+| `&`      | bitwise AND               | `a & b`           |
+| `^`      | bitwise XOR               | `a ^ b`           |
+| `\|`     | bitwise OR                | `a \| b`          |
+| `&&`     | logical AND               | `a && b`          |
+| `\|\|`   | logical OR                | `a \|\| b`        |
