@@ -117,6 +117,14 @@ Notes:
 * Each branch's body must be surrounded in curly braces (`{` and `}`)
 * Each `if` and `else if` condition must evaluate to a boolean (`bool`) value
 
+Since branches are expressions, they can be nested in other expressions:
+```
+var y i64 = 10 *
+    if x < 0 { -1 }
+    else if x == 0 { 0 }
+    else { 1 };
+```
+
 # Keywords
 
 * `bool` - Boolean type
