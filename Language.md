@@ -140,3 +140,18 @@ fun myFunction(x i32, y i32, z i32) i32
 Notes:
 * Each branch's body must be surrounded in curly braces (`{` and `}`)
 * Each `if` and `else if` condition must evaluate to a boolean (`bool`) value
+
+# Variables
+
+Variables are declared using the `var` keyword.
+A variable declaration must include the variable's type and an initial value:
+```
+var <name> <type> = <value>;
+```
+
+Below are several examples:
+```
+var x i8 = 10;
+var y i32 = x * 2;
+var isEqual bool = (x == y);
+```
