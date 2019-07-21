@@ -18,6 +18,7 @@ a + b # This is another comment
 * `i64` - Signed 64-bit integer type
 * `if` - Start of if block
 * `true` - Boolean true literal
+* `var` - Declare a variable
 
 # Operators
 
