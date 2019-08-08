@@ -125,6 +125,23 @@ var y i64 = 10 *
     else { 1 };
 ```
 
+# Loops
+
+While loops are created using the `while` keyword:
+```
+var num i32 = 1;
+var i i32 = 0;
+while i < 10
+{
+    num = num * 2;
+    i = i + 1;
+}
+```
+
+Notes:
+* Each loop's body must be surrounded in curly braces (`{` and `}`)
+* Each `while` condition must evaluate to a boolean (`bool`) value
+
 # Keywords
 
 * `bool` - Boolean type
@@ -138,6 +155,7 @@ var y i64 = 10 *
 * `if` - Start of if block
 * `true` - Boolean true literal
 * `var` - Declare a variable
+* `while` - Start of while loop
 
 # Operators
 
