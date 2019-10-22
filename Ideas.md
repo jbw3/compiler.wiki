@@ -28,6 +28,11 @@ Should `else if` be replaced with `elif`?
 
 # Operators
 
+## Modulus vs. Remainder
+
+Should the `%` operator calculate the modulus or the remainder (see [Stack Overflow question](https://stackoverflow.com/questions/13683563/whats-the-difference-between-mod-and-remainder))?
+I could make `%` the remainder and add another operator (e.g. `%%`) to calculate the modulus.
+
 ## Division
 
 I'm thinking about implementing division similar to Python 3.
