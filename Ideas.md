@@ -36,6 +36,12 @@ The `//` operator would be added to denote integer division.
 I think this would make division less error prone and the syntax more explicit.
 However, it's not obvious what type of floating point number should be returned by integer division (single or double precision).
 
+## Logical shift right
+
+Add an operator to logically shift right: `>>>`.
+What should the `>>` operator do when shifting an unsigned integer?
+Should it be an arithmetic or logical shift?
+
 ## Approximately equal operator
 
 I had an idea for an "approximately equal" operator.
