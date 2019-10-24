@@ -47,6 +47,14 @@ Add an operator to logically shift right: `>>>`.
 What should the `>>` operator do when shifting an unsigned integer?
 Should it be an arithmetic or logical shift?
 
+## Chaining comparisons
+
+Support chaining comparisons like
+[Python](https://docs.python.org/3/reference/expressions.html#comparisons)
+and
+[Julia](https://docs.julialang.org/en/v1/manual/mathematical-operations/index.html#Chaining-comparisons-1).
+For example, `x < y < z` would be similar to `(x < y) && (y < z)` except that `y` would only be evaluated once.
+
 ## Approximately equal operator
 
 I had an idea for an "approximately equal" operator.
