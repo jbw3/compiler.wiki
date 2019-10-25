@@ -154,6 +154,10 @@ Notes:
 * `i64` - Signed 64-bit integer type
 * `if` - Start of if block
 * `true` - Boolean true literal
+* `u8` - Unsigned 8-bit integer type
+* `u16` - Unsigned 16-bit integer type
+* `u32` - Unsigned 32-bit integer type
+* `u64` - Unsigned 64-bit integer type
 * `var` - Declare a variable
 * `while` - Start of while loop
 
