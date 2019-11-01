@@ -1,5 +1,3 @@
-## Remainder operator is incorrectly named modulus
-
 ## Operators `&&` and `||` have the same precedence
 
 Note: Need to research how precedence and associativity differs from order of evaluation.
