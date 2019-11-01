@@ -17,6 +17,11 @@ fun f(x i32)
 }
 ```
 
+## Numeric literals' sizes are not checked
+```
+var x i64 = 123456789123456789123456789;
+```
+
 ## Can't assign a numeric literal to an unsigned integer
 ```
 var x u32 = 12;
