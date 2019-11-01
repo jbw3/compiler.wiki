@@ -8,6 +8,7 @@ C++ links describing the 2:
 
 ## Can't call functions as statements
 ```
+# This will not compile
 fun f(x i32)
 {
     doStuff();
@@ -22,5 +23,28 @@ var x i64 = 123456789123456789123456789;
 
 ## Can't assign a numeric literal to an unsigned integer
 ```
+# This will not compile
 var x u32 = 12;
+```
+
+## Variables defined in blocks can be accessed outside of that scope
+```
+fun f(param1 i32) i32
+{
+    var x i32 =
+        if param1 < 0
+        {
+            var y i32 = -1;
+            y
+        }
+        else
+        {
+            var z i32 = 1;
+            z
+        };
+
+    # y and z are accessed outside their scope,
+    # but this will compile
+    x + y + z
+}
 ```
