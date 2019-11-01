@@ -177,7 +177,7 @@ Notes:
 | `-`      | subtraction               | `a - b`           |
 | `*`      | multiplication            | `a * b`           |
 | `/`      | division                  | `a / b`           |
-| `%`      | modulo                    | `a % b`           |
+| `%`      | remainder                 | `a % b`           |
 | `<<`     | shift left                | `a << b`          |
 | `>>`     | shift right               | `a >> b`          |
 | `!`      | 1's complement            | `!a`              |
