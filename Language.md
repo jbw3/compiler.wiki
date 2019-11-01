@@ -12,26 +12,26 @@ Integer literals can be specified in the following bases: binary, octal, decimal
 
 Binary integer literals have a `0b` or `0B` prefix followed by one or more of the following characters: `01`.
 ```
-x + 0b101
-y * 0B1100
+0b101
+0B1100
 ```
 
 Octal integer literals have a `0o` or `0O` prefix followed by one or more of the following characters: `01234567`.
 ```
-x + 0o026
-y * 0O37
+0o026
+0O37
 ```
 
 Decimal integer literals are a sequence of one or more of the following characters: `0123456789`.
 ```
-x + 1783
-y * 10456
+1783
+10456
 ```
 
 Hexadecimal integer literals have a `0x` or `0X` prefix followed by one or more of the following characters: `0123456789abcdefABCDEF`.
 ```
-x + 0x12AE8F
-y * 0Xf273b3
+0x12AE8F
+0Xf273b3
 ```
 
 # Functions
@@ -47,14 +47,16 @@ fun add(num1 i32, num2 i32) i32
 }
 ```
 
-Note that functions need not be defined before they are used within a file.
+Note that functions need not be defined before they are called within a file.
 Thus, the following is valid:
 ```
-fun add2(num i32) i32
+fun calculate(num i32) i32
 {
+    # function is called here...
     add(num, 2)
 }
 
+# ...but not defined until here
 fun add(num1 i32, num2 i32) i32
 {
     num1 + num2
