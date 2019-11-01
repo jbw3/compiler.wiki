@@ -8,3 +8,8 @@ fun f(x i32)
 ```
 
 ## Operators `&&` and `||` have the same precedence
+
+## Can't assign a numeric literal to an unsigned integer
+```
+var x u32 = 12;
+```
