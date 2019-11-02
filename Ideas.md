@@ -26,6 +26,22 @@ Support adding the type to the literal:
 
 Should `else if` be replaced with `elif`?
 
+# While Loop Default
+
+Rust has a feature where a `break` in a `loop` can
+[return a value](https://doc.rust-lang.org/1.22.1/reference/expressions/loop-expr.html).
+I could do something similar with a while loop if a default value could be specified for when the loop exited.
+```
+while i < 10
+default 100
+{
+    # ...
+    break 10;
+    # ...
+    i = i + 1;
+}
+```
+
 # Operators
 
 ## Modulus vs. Remainder
