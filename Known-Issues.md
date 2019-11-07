@@ -1,3 +1,17 @@
+## `!` operator can incorrectly be applied to unit type
+
+This code crashes the compiler:
+```
+fun f()
+{
+    !g()
+}
+
+fun g()
+{
+}
+```
+
 ## Operators `&&` and `||` have the same precedence
 
 Note: Need to research how precedence and associativity differs from order of evaluation.
