@@ -20,16 +20,6 @@ C++ links describing the 2:
 * [Precedence and Associativity](https://en.cppreference.com/w/cpp/language/operator_precedence)
 * [Order of Evaluation](https://en.cppreference.com/w/cpp/language/eval_order)
 
-## Can't call functions as statements
-```
-# This will not compile
-fun f(x i32)
-{
-    doStuff();
-    doOtherStuff();
-}
-```
-
 ## Numeric literals' sizes are not checked
 ```
 var x i64 = 123456789123456789123456789;
