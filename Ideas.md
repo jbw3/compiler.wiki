@@ -8,13 +8,6 @@ What should be the syntax for casting?
 
 # Integer Literals
 
-What character should be used as a separator? I'm leaning toward an underscore (`_`):
-```
-12_345
-0x1234_abcd
-0o_370_732
-```
-
 Support adding the type to the literal:
 ```
 123i32
