@@ -34,6 +34,13 @@ Hexadecimal integer literals have a `0x` or `0X` prefix followed by one or more 
 0Xf273b3
 ```
 
+An underscore (`_`) may be used as a separator:
+```
+12_345
+0x1234_abcd
+0o_370_732
+```
+
 # Functions
 
 Functions are defined with the `fun` keyword followed by the function name,
