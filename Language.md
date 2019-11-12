@@ -9,36 +9,25 @@ a + b # This is another comment
 # Integer Literals
 
 Integer literals can be specified in the following bases: binary, octal, decimal, and hexadecimal.
+Binary, octal, and hexadecimal integers have the respective prefixes `0b`, `0o`, and `0x`.
 
-Binary integer literals have a `0b` or `0B` prefix followed by one or more of the following characters: `01`.
+| Base | Prefix | Valid Characters          |
+|-----:|:------:|---------------------------|
+|   2  |  `0b`  | `0` and `1`               |
+|   8  |  `0o`  | `0`-`7`                   |
+|  10  |  none  | `0`-`9`                   |
+|  16  |  `0x`  | `0`-`9`, `a`-`f`, `A`-`F` |
+
+Also, an underscore (`_`) may be used as a separator.
+
+Examples:
 ```
 0b101
-0B1100
-```
-
-Octal integer literals have a `0o` or `0O` prefix followed by one or more of the following characters: `01234567`.
-```
+0b_1101_0101
 0o026
-0O37
-```
-
-Decimal integer literals are a sequence of one or more of the following characters: `0123456789`.
-```
 1783
-10456
-```
-
-Hexadecimal integer literals have a `0x` or `0X` prefix followed by one or more of the following characters: `0123456789abcdefABCDEF`.
-```
-0x12AE8F
-0Xf273b3
-```
-
-An underscore (`_`) may be used as a separator:
-```
 12_345
 0x1234_abcd
-0o_370_732
 ```
 
 # Functions
