@@ -19,6 +19,16 @@ Support adding the type to the literal:
 
 Should `else if` be replaced with `elif`?
 
+# Strings
+
+Strings are surrounded by double quotes: `"abc123"`.
+They are **not** null terminated.
+A backslash `\` is used as an escape character: `"He said, \"Hi!\""`.
+The following escape sequences can be specified: newline (`\n`), carriage return (`\r`), and tab (`\t`).
+A UTF-8 hex code can be specified with the `\x` prefix (e.g. `"\xcf80 = 3.14159"`).
+By default strings should be UTF-8, but binary (ASCII) strings can be specified with a `b` prefix: `b"abc"`.
+Raw strings can be specified with an `r` prefix and have no escape sequences: `r"C:\path\to\file.txt"`.
+
 # While Loop Default
 
 Rust has a feature where a `break` in a `loop` can
