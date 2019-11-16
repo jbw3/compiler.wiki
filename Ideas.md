@@ -26,7 +26,7 @@ Potential array syntax examples:
 Define array (use '[' and ']' or '{' and '}'?):
 ```
 var a1 i32[] = [10, 20, 30]; # 3-element array with initial values 10, 20, and 30
-var a2 i32[] = [5; 0]; # 5-element array with each element having an initial value of 0
+var a2 i32[] = [5; 0]; # 5-element array with initial values of 0
 ```
 
 The number of elements in an array can be accessed with the `Length` (or should I use `Size`?) property.
@@ -50,6 +50,13 @@ Ideas:
 ```
 fun f1(a u64[]) { } # immutable
 fun f2(a mut u64[]) { } # mutable?
+```
+
+I need to come up with a syntax for slicing an array.
+Ideas:
+```
+var a1 i32[] = [0, 1, 2, 3, 4];
+var a2 i32[] = a1[1:3]; # create slice of elements at indices 1 and 2
 ```
 
 # Strings
