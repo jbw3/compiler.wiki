@@ -3,7 +3,7 @@
 Comments start with `#` and continue to the end of the line.
 ```
 # This is a comment
-a + b # This is another comment
+x = a + b; # This is another comment
 ```
 
 # Integer Literals
@@ -30,16 +30,33 @@ Examples:
 0x1234_abcd
 ```
 
+# Variables
+
+Variables are declared using the `var` keyword.
+A variable declaration must include the variable's type and an initial value:
+```
+var <name> <type> = <value>;
+```
+
+Below are several examples:
+```
+var x i8 = 10;
+var y i32 = x * 2;
+var isEqual bool = (x == y);
+```
+
 # Functions
 
 Functions are defined with the `fun` keyword followed by the function name,
 an optional list of parameters in parenthesis, and the return type.
 Each parameter must have its type specified after the name.
 Function bodies are surrounded by curly braces.
+A functions return value is the last expression in the function body and does not have a trailing semicolon.
 ```
 fun add(num1 i32, num2 i32) i32
 {
-    num1 + num2
+    var sum i32 = num1 + num2;
+    sum
 }
 ```
 
@@ -57,21 +74,6 @@ fun add(num1 i32, num2 i32) i32
 {
     num1 + num2
 }
-```
-
-# Variables
-
-Variables are declared using the `var` keyword.
-A variable declaration must include the variable's type and an initial value:
-```
-var <name> <type> = <value>;
-```
-
-Below are several examples:
-```
-var x i8 = 10;
-var y i32 = x * 2;
-var isEqual bool = (x == y);
 ```
 
 # Branches
