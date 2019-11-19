@@ -94,7 +94,7 @@ fun myFunction(x i32, y i32, z i32) i32
 }
 ```
 
-Multiple branches may be added by using `else if` to specify more conditions.
+Multiple branches may be added by using `elif` to specify more conditions.
 ```
 fun myFunction(x i32, y i32, z i32) i32
 {
@@ -102,7 +102,7 @@ fun myFunction(x i32, y i32, z i32) i32
     {
         y + z
     }
-    else if x == 1
+    elif x == 1
     {
         y - z
     }
@@ -115,13 +115,13 @@ fun myFunction(x i32, y i32, z i32) i32
 
 Notes:
 * Each branch's body must be surrounded in curly braces (`{` and `}`)
-* Each `if` and `else if` condition must evaluate to a boolean (`bool`) value
+* Each `if` and `elif` condition must evaluate to a boolean (`bool`) value
 
 Since branches are expressions, they can be nested in other expressions:
 ```
 var y i64 = 10 *
     if x < 0 { -1 }
-    else if x == 0 { 0 }
+    elif x == 0 { 0 }
     else { 1 };
 ```
 
@@ -145,6 +145,7 @@ Notes:
 # Keywords
 
 * `bool` - Boolean type
+* `elif` - Start of else-if block
 * `else` - Start of else block
 * `false` - Boolean false literal
 * `fun` - Function definition
