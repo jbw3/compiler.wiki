@@ -15,10 +15,6 @@ Support adding the type to the literal:
 0b_1010_0101_i8
 ```
 
-# Branches
-
-Should `else if` be replaced with `elif`?
-
 # Arrays
 
 Potential array syntax examples:
