@@ -76,6 +76,11 @@ fun add(num1 i32, num2 i32) i32
 }
 ```
 
+Functions in C libraries may also be called by providing an `extern` function declaration:
+```
+extern fun myCFunction(x i32) i32;
+```
+
 # Branches
 
 Branches are created using the `if` and `else` keywords.
