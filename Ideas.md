@@ -193,13 +193,15 @@ namespace Level1.Level2
 # Multi-line comments
 
 Do we need multi-line comments?
-If so, what delimiters should we use?
-Thoughts:
-* `#!` and `!#`
-* `#<` and `>#`
-* `#(` and `)#`
+I'm thinking of using `#[` and `]#` for the delimiters.
+Nesting should be allowed.
 
 ```
-#! This is a
-multi-line comment !#
+#[
+    Multi-line comment
+    #[
+        Nested comment
+    ]#
+    Back in the outer comment
+]#
 ```
