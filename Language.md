@@ -152,6 +152,7 @@ Notes:
 * `bool` - Boolean type
 * `elif` - Start of else-if block
 * `else` - Start of else block
+* `extern` - External function declaration
 * `false` - Boolean false literal
 * `fun` - Function definition
 * `i8` - Signed 8-bit integer type
