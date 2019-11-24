@@ -17,6 +17,15 @@ var x i64 = 123456789123456789123456789;
 var x u32 = 12;
 ```
 
+## Cannot use an if statement by itself
+```
+# This will not compile
+if x < 0
+{
+    x = 0;
+}
+```
+
 ## Variables defined in blocks can be accessed outside of that scope
 ```
 fun f(param1 i32) i32
