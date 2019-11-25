@@ -205,3 +205,27 @@ Nesting should be allowed.
     Back in the outer comment
 ]#
 ```
+
+# Threading
+
+Add a keyword to run a function on another thread.
+This should create a `Task` object with a handle to the thread.
+The function's return value could be safely accessed through the task object.
+Examples:
+```
+# run doStuff() on a new thread
+run doStuff(1, 2, 3);
+
+var task Task<i32> = run doStuff(1, 2, 3);
+var x i32 = task.Result; # this will block until the thread completes
+```
+
+Keyword ideas:
+
+* launch
+* run
+* spawn
+* start
+* thread
+
+I like `start` as the keyword, but that could be a common variable name.
