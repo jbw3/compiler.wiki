@@ -25,25 +25,3 @@ if x < 0
     x = 0;
 }
 ```
-
-## Variables defined in blocks can be accessed outside of that scope
-```
-fun f(param1 i32) i32
-{
-    var x i32 =
-        if param1 < 0
-        {
-            var y i32 = -1;
-            y
-        }
-        else
-        {
-            var z i32 = 1;
-            z
-        };
-
-    # y and z are accessed outside their scope,
-    # but this will compile
-    x + y + z
-}
-```
