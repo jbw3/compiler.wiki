@@ -138,8 +138,8 @@ var num i32 = 1;
 var i i32 = 0;
 while i < 10
 {
-    num = num * 2;
-    i = i + 1;
+    num *= 2;
+    i += 1;
 }
 ```
 
@@ -195,3 +195,13 @@ Notes:
 | `\|`     | bitwise OR                | `a \| b`          |
 | `&&`     | logical AND               | `a && b`          |
 | `\|\|`   | logical OR                | `a \|\| b`        |
+| `+=`     | add and assign            | `a += b`          |
+| `-=`     | subtract and assign       | `a -= b`          |
+| `*=`     | multiply and assign       | `a *= b`          |
+| `/=`     | divide and assign         | `a /= b`          |
+| `%=`     | remainder and assign      | `a %= b`          |
+| `<<=`    | shift left and assign     | `a <<= b`         |
+| `>>=`    | shift right and assign    | `a >>= b`         |
+| `&=`     | bitwise AND and assign    | `a &= b`          |
+| `^=`     | bitwise XOR and assign    | `a ^= b`          |
+| `\|=`    | bitwise OR and assign     | `a \|= b`         |
