@@ -16,12 +16,3 @@ var x i64 = 123456789123456789123456789;
 # This will not compile
 var x u32 = 12;
 ```
-
-## Cannot use an if statement by itself
-```
-# This will not compile
-if x < 0
-{
-    x = 0;
-}
-```
