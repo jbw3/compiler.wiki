@@ -57,13 +57,10 @@ var a2 i32[] = a1[1:3]; # create slice of elements at indices 1 and 2
 
 # Strings
 
-Strings are surrounded by double quotes: `"abc123"`.
-They are **not** null terminated.
-A backslash `\` is used as an escape character: `"He said, \"Hi!\""`.
-The following escape sequences can be specified: newline (`\n`), carriage return (`\r`), and tab (`\t`).
-A UTF-8 hex code can be specified with the `\x` prefix (e.g. `"\xcf80 = 3.14159"`).
-By default strings should be UTF-8, but binary (ASCII) strings can be specified with a `b` prefix: `b"abc"`.
-Raw strings can be specified with an `r` prefix and have no escape sequences: `r"C:\path\to\file.txt"`.
+Add `\x`*xx*, `\u`*xxxx*, and `\U`*xxxxxxxx* escape sequences to support unicode code points (e.g. `"\u03c0 = 3.14159"`).
+Add binary (ASCII) strings that can be specified with a `b` prefix: `b"abc"`.
+Add raw strings that can be specified with an `r` prefix and have no escape sequences: `r"C:\path\to\file.txt"`.
+Should raw strings also support multi-line strings?
 
 # While Loop Default
 

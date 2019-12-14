@@ -30,6 +30,30 @@ Examples:
 0x1234_abcd
 ```
 
+# String Literals
+
+String literals are surrounded in double quotes (`"`) and may contain any valid UTF-8 code point.
+A backslash (`\`) is used to start an escape sequences. Escape sequences are listed below:
+
+| Escape Sequence | Description     |
+|-----------------|-----------------|
+| `\'`            | single quote    |
+| `\"`            | double quote    |
+| `\\`            | backslash       |
+| `\n`            | new line        |
+| `\r`            | carriage return |
+| `\t`            | horizontal tab  |
+
+Examples:
+
+```
+"abc"
+"$1.00 ÷ 2 = 50¢"
+"line 1\nline 2\nline 3"
+```
+
+Note that, unlike C/C++, strings are *not* null terminated.
+
 # Variables
 
 Variables are declared using the `var` keyword.
@@ -161,6 +185,7 @@ Notes:
 * `i64` - Signed 64-bit integer type
 * `if` - Start of if block
 * `isize` - Signed pointer-size integer type
+* `str` - String literal type
 * `true` - Boolean true literal
 * `u8` - Unsigned 8-bit integer type
 * `u16` - Unsigned 16-bit integer type
