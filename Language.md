@@ -43,13 +43,17 @@ A backslash (`\`) is used to start an escape sequences. Escape sequences are lis
 | `\n`            | new line        |
 | `\r`            | carriage return |
 | `\t`            | horizontal tab  |
+| `\u{}`          | unicode         |
+| `\x`            | byte            |
 
 Examples:
 
 ```
 "abc"
 "$1.00 ÷ 2 = 50¢"
-"line 1\nline 2\nline 3"
+"line 1\nline 2\nline 3\n"
+"\x41\x42\x43"
+"\u{03c0} = 3.14159"
 ```
 
 Note that, unlike C/C++, strings are *not* null terminated.

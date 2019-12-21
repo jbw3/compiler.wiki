@@ -57,7 +57,6 @@ var a2 i32[] = a1[1:3]; # create slice of elements at indices 1 and 2
 
 # Strings
 
-Add `\x`*xx*, `\u`*xxxx*, and `\U`*xxxxxxxx* escape sequences to support unicode code points (e.g. `"\u03c0 = 3.14159"`).
 Add binary (ASCII) strings that can be specified with a `b` prefix: `b"abc"`.
 Add raw strings that can be specified with an `r` prefix and have no escape sequences: `r"C:\path\to\file.txt"`.
 Should raw strings also support multi-line strings?
@@ -74,7 +73,7 @@ default 100
     # ...
     break 10;
     # ...
-    i = i + 1;
+    i += 1;
 }
 ```
 
