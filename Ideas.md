@@ -15,6 +15,38 @@ Support adding the type to the literal:
 0b_1010_0101_i8
 ```
 
+# Enums
+
+Enum values start at 0 and increment by one unless explicitly set with the `=` (or `:`?) operator.
+
+```
+enum Animal
+{
+    Chicken, # = 0
+    Cow = 5,
+    Dog, # = 6
+    Platypus = 12,
+    Zebra = 7,
+}
+```
+
+# Structs
+
+Declaring a struct (should `type` be used instead of `struct`?):
+```
+struct MyStruct
+{
+    name str,
+    x i32,
+    y i32,
+}
+```
+
+Instantiating a struct:
+```
+var s MyStruct = MyStruct { name: "Al", x: 42, y: -17 };
+```
+
 # Arrays
 
 Potential array syntax examples:
