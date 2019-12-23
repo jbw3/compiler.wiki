@@ -6,6 +6,13 @@ C++ links describing the 2:
 * [Precedence and Associativity](https://en.cppreference.com/w/cpp/language/operator_precedence)
 * [Order of Evaluation](https://en.cppreference.com/w/cpp/language/eval_order)
 
+## Variable can be used in its own definition
+
+This will compile even though it should not:
+```
+var x i32 = x + 1;
+```
+
 ## Numeric literals' sizes are not checked
 ```
 var x i64 = 123456789123456789123456789;
