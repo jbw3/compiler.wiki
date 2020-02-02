@@ -95,7 +95,27 @@ Add binary (ASCII) strings that can be specified with a `b` prefix: `b"abc"`.
 Add raw strings that can be specified with an `r` prefix and have no escape sequences: `r"C:\path\to\file.txt"`.
 Should raw strings also support multi-line strings?
 
-# While Loop Default
+# Loops
+
+## For Loop
+
+Basic `for` loop:
+```
+for i in 0..3
+{
+    # i will be 0, 1, and 2
+}
+```
+
+Possible range syntax for inclusive upper bound (like Rust):
+```
+for i in 0..=3
+{
+    # i will be 0, 1, 2, and 3
+}
+```
+
+## While Loop Default
 
 Rust has a feature where a `break` in a `loop` can
 [return a value](https://doc.rust-lang.org/1.22.1/reference/expressions/loop-expr.html).
