@@ -23,5 +23,3 @@ var x i64 = 123456789123456789123456789;
 # This will not compile
 var x u32 = 12;
 ```
-
-## C header printer should print uintptr_t and intptr_t for usize and isize, respectively
