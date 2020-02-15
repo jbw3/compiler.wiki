@@ -201,36 +201,38 @@ Notes:
 
 # Operators
 
-| Operator | Description               | Example           |
-|----------|---------------------------|-------------------|
-| `=`      | assignment                | `a = b`           |
-| `==`     | equal                     | `a == b`          |
-| `!=`     | not equal                 | `a != b`          |
-| `<`      | less than                 | `a < b`           |
-| `<=`     | less than or equal        | `a <= b`          |
-| `>`      | greater than              | `a > b`           |
-| `>=`     | greater than or equal     | `a >= b`          |
-| `+`      | addition                  | `a + b`           |
-| `-`      | negation (2's complement) | `-a`              |
-| `-`      | subtraction               | `a - b`           |
-| `*`      | multiplication            | `a * b`           |
-| `/`      | division                  | `a / b`           |
-| `%`      | remainder                 | `a % b`           |
-| `<<`     | shift left                | `a << b`          |
-| `>>`     | shift right               | `a >> b`          |
-| `!`      | 1's complement            | `!a`              |
-| `&`      | bitwise AND               | `a & b`           |
-| `^`      | bitwise XOR               | `a ^ b`           |
-| `\|`     | bitwise OR                | `a \| b`          |
-| `&&`     | logical AND               | `a && b`          |
-| `\|\|`   | logical OR                | `a \|\| b`        |
-| `+=`     | add and assign            | `a += b`          |
-| `-=`     | subtract and assign       | `a -= b`          |
-| `*=`     | multiply and assign       | `a *= b`          |
-| `/=`     | divide and assign         | `a /= b`          |
-| `%=`     | remainder and assign      | `a %= b`          |
-| `<<=`    | shift left and assign     | `a <<= b`         |
-| `>>=`    | shift right and assign    | `a >>= b`         |
-| `&=`     | bitwise AND and assign    | `a &= b`          |
-| `^=`     | bitwise XOR and assign    | `a ^= b`          |
-| `\|=`    | bitwise OR and assign     | `a \|= b`         |
+| Operator | Description                       | Example    |
+|----------|-----------------------------------|------------|
+| `=`      | assignment                        | `a = b`    |
+| `==`     | equal                             | `a == b`   |
+| `!=`     | not equal                         | `a != b`   |
+| `<`      | less than                         | `a < b`    |
+| `<=`     | less than or equal                | `a <= b`   |
+| `>`      | greater than                      | `a > b`    |
+| `>=`     | greater than or equal             | `a >= b`   |
+| `+`      | addition                          | `a + b`    |
+| `-`      | negation (2's complement)         | `-a`       |
+| `-`      | subtraction                       | `a - b`    |
+| `*`      | multiplication                    | `a * b`    |
+| `/`      | division                          | `a / b`    |
+| `%`      | remainder                         | `a % b`    |
+| `<<`     | shift left                        | `a << b`   |
+| `>>`     | arithmetic shift right            | `a >> b`   |
+| `>>>`    | logical shift right               | `a >>> b`  |
+| `!`      | 1's complement                    | `!a`       |
+| `&`      | bitwise AND                       | `a & b`    |
+| `^`      | bitwise XOR                       | `a ^ b`    |
+| `\|`     | bitwise OR                        | `a \| b`   |
+| `&&`     | logical AND                       | `a && b`   |
+| `\|\|`   | logical OR                        | `a \|\| b` |
+| `+=`     | add and assign                    | `a += b`   |
+| `-=`     | subtract and assign               | `a -= b`   |
+| `*=`     | multiply and assign               | `a *= b`   |
+| `/=`     | divide and assign                 | `a /= b`   |
+| `%=`     | remainder and assign              | `a %= b`   |
+| `<<=`    | shift left and assign             | `a <<= b`  |
+| `>>=`    | arithmetic shift right and assign | `a >>= b`  |
+| `>>>=`   | logical shift right and assign    | `a >>>= b` |
+| `&=`     | bitwise AND and assign            | `a &= b`   |
+| `^=`     | bitwise XOR and assign            | `a ^= b`   |
+| `\|=`    | bitwise OR and assign             | `a \|= b`  |
