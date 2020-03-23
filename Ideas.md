@@ -32,11 +32,11 @@ enum Animal
 }
 ```
 
-# Structs
+# Complex Types
 
-Declaring a struct (should `type` be used instead of `struct`?):
+Declaring a new type:
 ```
-struct MyStruct
+type MyType
 {
     name str,
     x i32,
@@ -44,9 +44,9 @@ struct MyStruct
 }
 ```
 
-Instantiating a struct:
+Instantiating an object:
 ```
-var s MyStruct = MyStruct { name: "Al", x: 42, y: -17 };
+var s MyType = MyType { name: "Al", x: 42, y: -17 };
 ```
 
 # Arrays
