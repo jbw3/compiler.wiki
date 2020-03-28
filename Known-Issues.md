@@ -23,3 +23,5 @@ var x i64 = 123456789123456789123456789;
 # This will not compile
 var x u32 = 12;
 ```
+
+Should syntax tree nodes have a `CanConvert()` method to check if their value can be converted to another type?
