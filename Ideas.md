@@ -2,11 +2,35 @@ I like a lot of the syntax/features in [Astro](https://github.com/astrolang/astr
 
 # Types
 
-Should all the signed integer types (`i8`, `i16`, etc.) be changed to start with an `s` instead of an `i` (e.g. `s8`, `s16`, etc.)?
+## Casting
 
 What should be the syntax for casting?
 * `as`: `x as i16`
 * `cast<>()`: `cast<i16>(x)`
+
+## Tuples
+
+```
+# initializing a tuple
+var t1 (i32, str, bool) = (19, "Joe", false);
+
+# initializing a tuple with some named fields
+var t2 (age i32, name str, bool) = (22, "Jack", true);
+
+# fields can be accessed by index or name
+var age1 i32 = t1.0;
+var age2 i32 = t2.age;
+
+# unpacking a tuple
+var (i, s, b) = t1;
+```
+
+## Anonymous Types
+
+Do we need anonymous types if we have tuples?
+```
+var a = { x: 12, y: 13 };
+```
 
 # Integer Literals
 
@@ -19,16 +43,16 @@ Support adding the type to the literal:
 
 # Enums
 
-Enum values start at 0 and increment by one unless explicitly set with the `=` (or `:`?) operator.
+Enum values start at 0 and increment by one unless explicitly set with the `:` (or `=`?) operator.
 
 ```
 enum Animal
 {
-    Chicken, # = 0
-    Cow = 5,
-    Dog, # = 6
-    Platypus = 12,
-    Zebra = 7,
+    Chicken, # : 0
+    Cow: 5,
+    Dog, # : 6
+    Platypus: 12,
+    Zebra: 7,
 }
 ```
 
