@@ -78,7 +78,7 @@ var isEqual bool = (x == y);
 Functions are defined with the `fun` keyword followed by the function name,
 an optional list of parameters in parenthesis, and the return type.
 Each parameter must have its type specified after the name.
-Function bodies are surrounded by curly braces.
+Function bodies are surrounded by curly braces (`{` and `}`).
 A functions return value is the last expression in the function body and does not have a trailing semicolon.
 ```
 fun add(num1 i32, num2 i32) i32
@@ -175,6 +175,50 @@ Notes:
 * Each loop's body must be surrounded in curly braces (`{` and `}`)
 * Each `while` condition must evaluate to a boolean (`bool`) value
 
+# Defining Types
+
+New types are defined with the `type` keyword followed by the type name.
+The type's members are defined in curly braces (`{` and `}`).
+```
+type MyType
+{
+    name str,
+    x i32,
+    y i32,
+}
+```
+
+Types are initialized as follows:
+```
+var t MyType =
+    MyType
+    {
+        name: "Al",
+        x: 42,
+        y: -17
+    };
+```
+
+All members must be initialized when initializing a type.
+
+Note that types need not be defined before they are called within a file.
+Thus, the following is valid:
+```
+type Line
+{
+    # Point type is used here...
+    p1 Point,
+    p2 Point,
+}
+
+# ...but not defined until here
+type Point
+{
+    x i32,
+    y i32,
+}
+```
+
 # Keywords
 
 * `bool` - Boolean type
@@ -191,6 +235,7 @@ Notes:
 * `isize` - Signed pointer-size integer type
 * `str` - String literal type
 * `true` - Boolean true literal
+* `type` - Type definition
 * `u8` - Unsigned 8-bit integer type
 * `u16` - Unsigned 16-bit integer type
 * `u32` - Unsigned 32-bit integer type

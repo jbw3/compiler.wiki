@@ -32,23 +32,6 @@ enum Animal
 }
 ```
 
-# Complex Types
-
-Declaring a new type:
-```
-type MyType
-{
-    name str,
-    x i32,
-    y i32,
-}
-```
-
-Instantiating an object:
-```
-var s MyType = MyType { name: "Al", x: 42, y: -17 };
-```
-
 # Arrays
 
 Potential array syntax examples:
