@@ -241,22 +241,6 @@ namespace Level1.Level2
 }
 ```
 
-# Multi-line comments
-
-Do we need multi-line comments?
-I'm thinking of using `#[` and `]#` for the delimiters.
-Nesting should be allowed.
-
-```
-#[
-    Multi-line comment
-    #[
-        Nested comment
-    ]#
-    Back in the outer comment
-]#
-```
-
 # Threading
 
 Add a keyword to run a function on another thread.

@@ -1,9 +1,21 @@
 # Comments
 
-Comments start with `#` and continue to the end of the line.
+Line comments start with `#` and continue to the end of the line.
 ```
 # This is a comment
 x = a + b; # This is another comment
+```
+
+Block comments start with `#!` and end with `!#`.
+Block comments can be nested.
+```
+#!
+    Multi-line comment
+    #!
+        Nested comment
+    !#
+    Back in the outer comment
+!#
 ```
 
 # Integer Literals
