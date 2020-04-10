@@ -213,7 +213,7 @@ var t MyType =
 
 All members must be initialized when initializing a type.
 
-Note that types need not be defined before they are called within a file.
+Note that types need not be defined before they are referenced within a file.
 Thus, the following is valid:
 ```
 type Line
