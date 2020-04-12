@@ -102,7 +102,7 @@ Add binary (ASCII) strings that can be specified with a `b` prefix: `b"abc"`.
 Add raw strings that can be specified with an `r` prefix and have no escape sequences: `r"C:\path\to\file.txt"`.
 Should raw strings also support multi-line strings?
 
-# Loops
+# Control Flow
 
 ## For Loop
 
@@ -135,6 +135,54 @@ default 100
     break 10;
     # ...
     i += 1;
+}
+```
+
+## Match
+
+A few different ideas for syntax are below:
+
+Rust style:
+```
+match x
+{
+    1 => "a",
+    2 => "b",
+    _ => "x",
+}
+```
+
+C#-ish style
+```
+match x
+{
+    case 1: "a",
+    case 2: "b",
+    default: "x",
+}
+```
+
+This one involves less typing, but I would need to figure out how to deconflict
+it with type initialization.
+```
+match x
+{
+    1: "a",
+    2: "b",
+    _: "x",
+}
+```
+
+Multiple values:
+```
+match x
+{
+             1: 10, # match 1
+          2, 3: 20, # match 2 or 3
+          5..8: 30, # match 5, 6, or 7
+       10..=13: 40, # match 10, 11, 12, or 13
+    20, 30..33: 50, # match 20, 30, 31, or 32
+             _:  0,
 }
 ```
 
