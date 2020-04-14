@@ -8,6 +8,18 @@ What should be the syntax for casting?
 * `as`: `x as i16`
 * `cast<>()`: `cast<i16>(x)`
 
+Casting rules:
+* Value to its own type does nothing
+* Boolean to an integer results in `0` or `1`
+* Integer to a boolean results in `false` if the integer is `0`, otherwise `true`
+* Integer to a larger integer:
+    * Both signed: sign extension
+    * Both unsigned: zero extension
+    * Signed cast to unsigned: zero extension
+    * Unsigned cast to signed: zero extension
+* Integer to a smaller integer: truncate
+* Any other cast results in a compile error
+
 ## Tuples
 
 ```
