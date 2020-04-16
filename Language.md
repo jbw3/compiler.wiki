@@ -72,16 +72,18 @@ Note that, unlike C/C++, strings are *not* null terminated.
 
 # Variables
 
-Variables are declared using the `var` keyword.
-A variable declaration must include the variable's type and an initial value:
+Variables are declared using the `var` keyword followed by the variable name.
+They must be defined when they are declared.
+The variable's type may optionally follow its name.
+Otherwise, the type will be deduced from the expression being assigned.
 ```
-var <name> <type> = <value>;
+var <name> [type] = <expression>;
 ```
 
 Below are several examples:
 ```
-var x i8 = 10;
-var y i32 = x * 2;
+var x i32 = 10;
+var y = x * 2;
 var isEqual bool = (x == y);
 ```
 
@@ -95,7 +97,7 @@ A functions return value is the last expression in the function body and does no
 ```
 fun add(num1 i32, num2 i32) i32
 {
-    var sum i32 = num1 + num2;
+    var sum = num1 + num2;
     sum
 }
 ```
