@@ -9,7 +9,7 @@ What should be the syntax for casting?
 * `cast<>()`: `cast<i16>(x)`
 
 Casting rules:
-* Value to its own type does nothing
+* Any value to its own type does nothing
 * Boolean to an integer results in `0` or `1`
 * Integer to a boolean results in `false` if the integer is `0`, otherwise `true`
 * Integer to a larger integer:
@@ -39,7 +39,8 @@ var (i, s, b) = t1;
 
 ## Anonymous Types
 
-Do we need anonymous types if we have tuples?
+Do we need anonymous types?
+It seems like tuples have all the functionality of anonymous types and more.
 ```
 var a = { x: 12, y: 13 };
 ```
