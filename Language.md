@@ -276,8 +276,8 @@ type Point
 | `/`      | division                          | `a / b`    |
 | `%`      | remainder                         | `a % b`    |
 | `<<`     | shift left                        | `a << b`   |
-| `>>`     | arithmetic shift right            | `a >> b`   |
-| `>>>`    | logical shift right               | `a >>> b`  |
+| `>>`     | logical shift right               | `a >> b`   |
+| `>>>`    | arithmetic shift right            | `a >>> b`  |
 | `!`      | 1's complement                    | `!a`       |
 | `&`      | bitwise AND                       | `a & b`    |
 | `^`      | bitwise XOR                       | `a ^ b`    |
@@ -290,8 +290,8 @@ type Point
 | `/=`     | divide and assign                 | `a /= b`   |
 | `%=`     | remainder and assign              | `a %= b`   |
 | `<<=`    | shift left and assign             | `a <<= b`  |
-| `>>=`    | arithmetic shift right and assign | `a >>= b`  |
-| `>>>=`   | logical shift right and assign    | `a >>>= b` |
+| `>>=`    | logical shift right and assign    | `a >>= b`  |
+| `>>>=`   | arithmetic shift right and assign | `a >>>= b` |
 | `&=`     | bitwise AND and assign            | `a &= b`   |
 | `^=`     | bitwise XOR and assign            | `a ^= b`   |
 | `\|=`    | bitwise OR and assign             | `a \|= b`  |
