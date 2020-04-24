@@ -189,12 +189,12 @@ Notes:
 * Each loop's body must be surrounded in curly braces (`{` and `}`)
 * Each `while` condition must evaluate to a boolean (`bool`) value
 
-# Defining Types
+# Structs
 
-New types are defined with the `type` keyword followed by the type name.
-The type's members are defined in curly braces (`{` and `}`).
+Structs are defined with the `struct` keyword followed by the struct name.
+The struct's members are defined in curly braces (`{` and `}`).
 ```
-type MyType
+struct MyStruct
 {
     name str,
     x i32,
@@ -202,10 +202,10 @@ type MyType
 }
 ```
 
-Types are initialized as follows:
+Structs are initialized as follows:
 ```
-var t MyType =
-    MyType
+var t MyStruct =
+    MyStruct
     {
         name: "Al",
         x: 42,
@@ -213,20 +213,20 @@ var t MyType =
     };
 ```
 
-All members must be initialized when initializing a type.
+All members must be initialized when initializing a struct.
 
-Note that types need not be defined before they are referenced within a file.
+Note that structs need not be defined before they are referenced within a file.
 Thus, the following is valid:
 ```
-type Line
+struct Line
 {
-    # Point type is used here...
+    # Point struct is used here...
     p1 Point,
     p2 Point,
 }
 
 # ...but not defined until here
-type Point
+struct Point
 {
     x i32,
     y i32,
@@ -249,7 +249,7 @@ type Point
 * `isize` - Signed pointer-size integer type
 * `str` - String literal type
 * `true` - Boolean true literal
-* `type` - Type definition
+* `struct` - Struct definition
 * `u8` - Unsigned 8-bit integer type
 * `u16` - Unsigned 16-bit integer type
 * `u32` - Unsigned 32-bit integer type
