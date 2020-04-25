@@ -1,4 +1,16 @@
-I like a lot of the syntax/features in [Astro](https://github.com/astrolang/astro).
+# Other Language References
+
+Some interesting languages to get ideas from:
+* [Astro](https://github.com/astrolang/astro)
+* [D](https://tour.dlang.org)
+* [Go](https://tour.golang.org/list)
+* [Julia](https://docs.julialang.org/en/v1)
+* [Nim](https://nim-lang.org)
+* [Rust](https://doc.rust-lang.org/book)
+* [Swift](https://swift.org/documentation)
+* [V](https://vlang.io)
+
+Wikipedia's list of [programming languages](https://en.wikipedia.org/wiki/List_of_programming_languages).
 
 # Types
 
