@@ -2,8 +2,10 @@
 
 Some interesting languages to get ideas from:
 * [Astro](https://github.com/astrolang/astro)
+* [Beef](https://www.beeflang.org)
 * [D](https://tour.dlang.org)
 * [Go](https://tour.golang.org/list)
+* [Jai](https://www.youtube.com/playlist?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
 * [Julia](https://docs.julialang.org/en/v1)
 * [Nim](https://nim-lang.org)
 * [Rust](https://doc.rust-lang.org/book)
