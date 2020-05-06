@@ -11,6 +11,7 @@ Some interesting languages to get ideas from:
 * [Rust](https://doc.rust-lang.org/book)
 * [Swift](https://swift.org/documentation)
 * [V](https://vlang.io)
+* [Zig](https://ziglang.org)
 
 Wikipedia's list of [programming languages](https://en.wikipedia.org/wiki/List_of_programming_languages).
 
