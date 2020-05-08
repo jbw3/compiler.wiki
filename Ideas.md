@@ -134,19 +134,36 @@ Should raw strings also support multi-line strings?
 
 ## For Loop
 
-Basic `for` loop:
+`for` loop (inclusive range):
 ```
 for i in 0..3
 {
-    # i will be 0, 1, and 2
+    # i is 0, 1, 2, and 3
 }
 ```
 
-Possible range syntax for inclusive upper bound (like Rust):
+`for` loop (exclusive range):
 ```
-for i in 0..=3
+for i in 0..<3
 {
-    # i will be 0, 1, 2, and 3
+    # i is 0, 1, and 2
+}
+```
+
+`for` loop over array:
+```
+for x in array
+{
+    # x is each element in array
+}
+```
+
+`for` loop over array with index:
+```
+for x, i in array
+{
+    # x is each element in array
+    # i is 0, 1, ..., n-1 where n is the number of elements in the array
 }
 ```
 
