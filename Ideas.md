@@ -15,6 +15,12 @@ Some interesting languages to get ideas from:
 
 Wikipedia's list of [programming languages](https://en.wikipedia.org/wiki/List_of_programming_languages).
 
+# Interesting Articles/Videos
+
+* [Mike Acton "Data-Oriented Design and C++"](https://www.youtube.com/watch?v=rX0ItVEVjHc)
+* [Jonathan Blow "Discussion: Making Programming Language Parsers"](https://www.youtube.com/watch?v=MnctEW1oL-E)
+* [Chandler Carruth, "Optimizing the Emergent Structures of C++"](http://youtube.com/watch?v=eR34r7HOU14)
+
 # Types
 
 ## Names
