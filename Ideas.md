@@ -17,6 +17,13 @@ Wikipedia's list of [programming languages](https://en.wikipedia.org/wiki/List_o
 
 # Types
 
+## Names
+
+Change `i8`, `i16`, etc. to `s8`, `s16`, etc.
+
+Add `int` and `uint` as aliases to `s32` and `u32`, respectively.
+Maybe add aliases for `s64` and `u64` (`long` and `ulong`?).
+
 ## Casting
 
 What should be the syntax for casting?
