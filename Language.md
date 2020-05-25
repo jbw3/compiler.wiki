@@ -75,7 +75,7 @@ Note that, unlike C/C++, strings are *not* null terminated.
 Variables are declared using the `var` keyword followed by the variable name.
 They must be defined when they are declared.
 The variable's type may optionally follow its name.
-Otherwise, the type will be deduced from the expression being assigned.
+Otherwise, the type will be inferred from the expression being assigned.
 ```
 var <name> [type] = <expression>;
 ```
