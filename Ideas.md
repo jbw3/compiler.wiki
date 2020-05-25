@@ -370,3 +370,30 @@ Keyword ideas:
 * thread
 
 I like `start` as the keyword, but that could be a common variable name.
+
+# Random Thoughts
+
+* Multiple function implementations?
+* Do we need RAII?
+* Multiple memory allocators
+* `defer` keyword (Go, Jai)
+* Run code a compile time (e.g. `#run` directive) (D, Jai)
+* Static assert
+* Pack `bool`s in `struct`s
+* Option to init arrays [Jai](https://www.youtube.com/watch?v=-UPFH0eWHEI&list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&index=5&t=12s)
+* Add `int` and `uint`
+* Set size of array index? [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=1868)
+* `for` loop iterate over value and index: [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2209)
+* `for` loop iterate by pointer: [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2255)
+* Loop non-local `break`/`continue` by specifying iterator [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2579)
+* Enums [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2681)
+* Force functions to be inline [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=3035)
+* Re-write C, C++, etc. in WIP?
+* Use composition instead of inheritance. Add syntax (`using`?) to decrease typing? [Jai](https://youtu.be/ZHqFrNyLlpA?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
+* Struct data hot/cold [Jai](https://youtu.be/ZHqFrNyLlpA?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2574)
+* AOS (arrays of structures) vs. SOA (structure of arrays) [Jai](https://youtu.be/ZHqFrNyLlpA?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2858)
+* Embedded assembly
+* Importing `import only a, b, c` or `import except x, y, z`
+* Pass context into all functions with logger, allocator, etc.? [Jai](https://youtu.be/ciGQCP6HgqI)
+* Named return values? [Jai](https://youtu.be/CttIYXCUeVY)
+* Loop over varargs [Jai](https://youtu.be/CttIYXCUeVY)
