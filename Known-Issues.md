@@ -11,10 +11,14 @@ C++ links describing the 2:
 var x i64 = 123456789123456789123456789;
 ```
 
-## Can't assign a numeric literal to an unsigned integer
+## Unary expressions are not evaluated for integer literals
 ```
 # This will not compile
-var x u32 = 12;
+var a i8 = !200;
 ```
 
-Should syntax tree nodes have a `CanConvert()` method to check if their value can be converted to another type?
+## Cannot assign min signed integer value
+```
+# This will not compile
+var err i8 = -128;
+```
