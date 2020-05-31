@@ -395,5 +395,9 @@ I like `start` as the keyword, but that could be a common variable name.
 * Embedded assembly
 * Importing `import only a, b, c` or `import except x, y, z`
 * Pass context into all functions with logger, allocator, etc.? [Jai](https://youtu.be/ciGQCP6HgqI)
+* Multiple return values [Jai](https://youtu.be/CttIYXCUeVY)
 * Named return values? [Jai](https://youtu.be/CttIYXCUeVY)
 * Loop over varargs [Jai](https://youtu.be/CttIYXCUeVY)
+* Expand array into varargs
+* Efficient template code generation [Jai](https://youtu.be/BwqeFrlSpuI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
+* "Baking" template functions [Jai](https://youtu.be/BwqeFrlSpuI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
