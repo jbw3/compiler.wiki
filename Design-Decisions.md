@@ -1,5 +1,3 @@
-# Design Decisions
-
 Below are some major language design decisions and the reasoning behind them.
 
 ## No null pointers
