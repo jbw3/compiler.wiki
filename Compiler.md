@@ -8,6 +8,7 @@ The following options are supported:
 ```
 -h, --help             Print help message
 --arch <value>         Assembly architecture
+-d, --debug-info       Generate debug info
 --llvm                 Output LLVM IR
 --out-type <value>     Type of output: assembly, c-header, tokens, tree
 -O <value>             Optimization level: 0, 1, 2
@@ -29,6 +30,10 @@ Compile `test.wip` to an object file:
 Compile `test.wip` to an object file with optimization enabled:
 
 `wip test.wip -O 2`
+
+Compile `test.wip` to an object file with debug info:
+
+`wip test.wip -d`
 
 Output a C/C++ header for `test.wip`:
 
