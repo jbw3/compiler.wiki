@@ -22,3 +22,8 @@ var a i8 = !200;
 # This will not compile
 var err i8 = -128;
 ```
+
+## Scope requires semicolon
+
+A nested scope currently requires a semicolon at the end.
+This should not be necessary.
