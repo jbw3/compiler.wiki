@@ -295,3 +295,5 @@ struct Point
 | `&=`     | bitwise AND and assign            | `a &= b`   |
 | `^=`     | bitwise XOR and assign            | `a ^= b`   |
 | `\|=`    | bitwise OR and assign             | `a \|= b`  |
+| `..`     | inclusive range                   | `a..b`     |
+| `..<`    | exclusive range                   | `a..<b`    |
