@@ -35,6 +35,8 @@ Maybe add aliases for `s64` and `u64` (`long` and `ulong`?).
 What should be the syntax for casting?
 * `as`: `x as i16`
 * `cast<>()`: `cast<i16>(x)`
+* `cast$$()`: `cast$i16$(x)`
+* `cast''()`: `cast'i16'(x)`
 
 Casting rules:
 * Any value to its own type does nothing
@@ -43,7 +45,7 @@ Casting rules:
 * Integer to a larger integer:
     * Both signed: sign extension
     * Both unsigned: zero extension
-    * Signed cast to unsigned: zero extension
+    * Signed cast to unsigned: sign extension
     * Unsigned cast to signed: zero extension
 * Integer to a smaller integer: truncate
 * Any other cast results in a compile error
