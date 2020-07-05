@@ -21,14 +21,14 @@ Block comments can be nested.
 # Integer Literals
 
 Integer literals can be specified in the following bases: binary, octal, decimal, and hexadecimal.
-Binary, octal, and hexadecimal integers have the respective prefixes `0b`, `0o`, and `0x`.
+Binary, octal, and hexadecimal integers have the respective prefixes `0b`, `0o`, and `0h`.
 
 | Base | Prefix | Valid Characters          |
 |-----:|:------:|---------------------------|
 |   2  |  `0b`  | `0` and `1`               |
 |   8  |  `0o`  | `0`-`7`                   |
 |  10  |  none  | `0`-`9`                   |
-|  16  |  `0x`  | `0`-`9`, `a`-`f`, `A`-`F` |
+|  16  |  `0h`  | `0`-`9`, `a`-`f`, `A`-`F` |
 
 Also, an underscore (`_`) may be used as a separator.
 
@@ -39,7 +39,7 @@ Examples:
 0o026
 1783
 12_345
-0x1234_abcd
+0h1234_abcd
 ```
 
 # String Literals

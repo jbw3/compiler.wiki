@@ -77,12 +77,6 @@ var a = { x: 12, y: 13 };
 
 # Integer Literals
 
-Change hex prefix to `0h`?
-```
-0hA5
-0h_0123_abcd
-```
-
 Would it be useful to have
 [Base32](https://en.wikipedia.org/wiki/Base32)
 and/or
