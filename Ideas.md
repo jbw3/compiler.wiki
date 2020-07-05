@@ -77,7 +77,23 @@ var a = { x: 12, y: 13 };
 
 # Integer Literals
 
-Support adding the type to the literal:
+Change hex prefix to `0h`?
+```
+0hA5
+0h_0123_abcd
+```
+
+Would it be useful to have
+[Base32](https://en.wikipedia.org/wiki/Base32)
+and/or
+[Base64](https://en.wikipedia.org/wiki/Base64)
+literals?
+```
+0tAB27
+0sAbXz
+```
+
+Support adding the type to the literal?
 ```
 123i32
 100_i16
