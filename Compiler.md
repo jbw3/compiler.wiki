@@ -9,12 +9,18 @@ The following options are supported:
 -h, --help             Print help message
 --arch <value>         Assembly architecture
 -d, --debug-info       Generate debug info
---llvm                 Output LLVM IR
---out-type <value>     Type of output: assembly, c-header, tokens, tree
+--emit <value>         Output type: asm, c-header, llvm, tokens, tree
 -O <value>             Optimization level: 0, 1, 2
 -o, --output <file>    Specify name of output file
--S                     Output assembly as text
+-t, --text             Output assembly as text
 ```
+
+The `--emit` option is used to specify the type of file to emit:
+* `asm` - Assembly file (the default)
+* `c-header` - C/C++ header file
+* `llvm` - LLVM IR
+* `tokens` - List of tokens
+* `tree` - Abstract Syntax Tree (AST) in JSON format
 
 The `-O` option is used to specify one of the following optimization levels:
 * `0` - No optimization (the default)
@@ -37,8 +43,8 @@ Compile `test.wip` to an object file with debug info:
 
 Output a C/C++ header for `test.wip`:
 
-`wip test.wip --out-type c-header`
+`wip test.wip --emit c-header`
 
-Output LLVM IR for `test.wip`:
+Output LLVM IR as text for `test.wip`:
 
-`wip test.wip --llvm`
+`wip test.wip --emit llvm -t`
