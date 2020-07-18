@@ -189,6 +189,38 @@ Notes:
 * Each loop's body must be surrounded in curly braces (`{` and `}`)
 * Each `while` condition must evaluate to a boolean (`bool`) value
 
+For loops are created with the `for` and `in` keywords.
+The iterator type can be explicitly specified.
+Otherwise, it will be inferred from the range type,
+
+`for` loop (inclusive range):
+```
+for i in 0..3
+{
+    # i is 0, 1, 2, and 3
+}
+```
+
+`for` loop (exclusive range):
+```
+for i in 0..<3
+{
+    # i is 0, 1, and 2
+}
+```
+
+`for` loop with explicitly specified iterator type:
+```
+for i u32 in 0..3
+{
+    # ...
+}
+```
+
+Notes:
+* Each loop's body must be surrounded in curly braces (`{` and `}`)
+* For loops can currently only iterate over range expressions
+
 # Structs
 
 Structs are defined with the `struct` keyword followed by the struct name.

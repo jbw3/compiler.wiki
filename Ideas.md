@@ -174,22 +174,6 @@ Should raw strings also support multi-line strings?
 
 ## For Loop
 
-`for` loop (inclusive range):
-```
-for i in 0..3
-{
-    # i is 0, 1, 2, and 3
-}
-```
-
-`for` loop (exclusive range):
-```
-for i in 0..<3
-{
-    # i is 0, 1, and 2
-}
-```
-
 `for` loop over array:
 ```
 for x in array
