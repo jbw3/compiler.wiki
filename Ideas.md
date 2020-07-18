@@ -13,7 +13,7 @@ Some interesting languages to get ideas from:
 * [V](https://vlang.io)
 * [Zig](https://ziglang.org)
 
-Wikipedia's list of [programming languages](https://en.wikipedia.org/wiki/List_of_programming_languages).
+Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wiki/List_of_programming_languages).
 
 # Interesting Articles/Videos
 
@@ -49,6 +49,21 @@ Casting rules:
     * Unsigned cast to signed: zero extension
 * Integer to a smaller integer: truncate
 * Any other cast results in a compile error
+
+## Pointers
+
+Use `&` before a type to denote it's a pointer.
+Use `&` before a variable to get its address.
+```
+var x u32 = 123;
+var ptrToInt &u32 = &x;
+var ptrToPtrToInt &&u32 = &ptrToInt;
+```
+
+Use `*` to dereference a pointer.
+```
+var x u32 = *ptr;
+```
 
 ## Tuples
 
@@ -413,3 +428,4 @@ I like `start` as the keyword, but that could be a common variable name.
 * Expand array into varargs
 * Efficient template code generation [Jai](https://youtu.be/BwqeFrlSpuI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
 * "Baking" template functions [Jai](https://youtu.be/BwqeFrlSpuI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
+* Debug module for attaching debugger and setting breakpoint
