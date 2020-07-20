@@ -34,7 +34,7 @@ wip fact.wip
 This will produce an object file named `fact.o`.
 Now create a C++ header file for `fact.wip`:
 ```
-wip fact.wip --out-type c-header
+wip fact.wip --emit c-header
 ```
 This will produce a file named `fact.h`.
 
