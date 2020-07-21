@@ -65,6 +65,18 @@ Use `*` to dereference a pointer.
 var x u32 = *ptr;
 ```
 
+## Structs
+
+Alternative struct initialization using `(` and `)` instead of `{` and `}`.
+This would prevent ambiguous situations.
+```
+var s = MyStruct
+(
+    name: "Al",
+    age: 32,
+);
+```
+
 ## Tuples
 
 ```
@@ -166,9 +178,29 @@ var a2 i32[] = a1[1:3]; # create slice of elements at indices 1 and 2
 
 # Strings
 
+## Binary Strings
+
 Add binary (ASCII) strings that can be specified with a `b` prefix: `b"abc"`.
+
+## Raw Strings
+
 Add raw strings that can be specified with an `r` prefix and have no escape sequences: `r"C:\path\to\file.txt"`.
 Should raw strings also support multi-line strings?
+
+*OR*
+
+A raw string starts with an `r` followed by any number of double quotes (`"`).
+It ends with an equal number of double quotes and another `r`.
+It has no escape sequences.
+It supports multi-line strings.
+
+```
+r"He said, "How are you?""r
+```
+
+```
+r"C:\path\to\file.txt"r
+```
 
 # Control Flow
 
