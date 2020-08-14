@@ -8,12 +8,19 @@ The following options are supported:
 ```
 -h, --help             Print help message
 --arch <value>         Assembly architecture
+--color <value>        Whether to color output messages: auto, true, false
 -d, --debug-info       Generate debug info
 --emit <value>         Output type: asm, c-header, llvm, tokens, tree
 -O <value>             Optimization level: 0, 1, 2
 -o, --output <file>    Specify name of output file
 -t, --text             Output assembly as text
 ```
+
+The `--color` option is used to specify whether output messages
+(e.g. errors and warnings) should be colored:
+* `auto` - Color if printing to a terminal but not otherwise (the default)
+* `true` - Color output messages
+* `false` - Do not color output messages
 
 The `--emit` option is used to specify the type of file to emit:
 * `asm` - Assembly file (the default)
