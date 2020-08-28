@@ -289,6 +289,33 @@ match x
 
 # Operators
 
+## Declare and Assign
+
+Potential new declare-and-assign syntax (similar to Go).
+
+Variables:
+```
+x i32 := 123;
+```
+
+Constants:
+```
+x i32 ::= 123;
+```
+
+Does this lead to any ambiguous cases for more complex type names?
+If so, I could use a similar syntax to Jai:
+
+Variables:
+```
+x : i32 = 123;
+```
+
+Constants:
+```
+x : i32 : 123;
+```
+
 ## Modulus vs. Remainder
 
 Should the `%` operator calculate the modulus or the remainder (see [Stack Overflow question](https://stackoverflow.com/questions/13683563/whats-the-difference-between-mod-and-remainder))?
@@ -325,6 +352,23 @@ I'm not sure if this is cool or just awkward.
 Maybe it would be better to have a standard library function to do this.
 
 # Functions
+
+## Function Definition
+
+Make function definition more consistent with variable definition:
+```
+# without type
+add ::= fun(x i32, y i32) i32
+{
+    x + y
+}
+
+# with type
+add fun(x i32, y i32) i32 ::= fun(x i32, y i32) i32
+{
+    x + y
+}
+```
 
 ## Default Parameters
 
