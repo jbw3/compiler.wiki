@@ -221,6 +221,20 @@ Notes:
 * Each loop's body must be surrounded in curly braces (`{` and `}`)
 * For loops can currently only iterate over range expressions
 
+# Pointers
+
+A pointer type is created by prepending `&` to the type it points to.
+The `&` operator is used to get the pointer to a value.
+```
+var x i32 = 123;
+var ptr &i32 = &x; # create a pointer to x
+```
+
+A pointer is dereferenced with the `*` operator.
+```
+*ptr = 10;
+```
+
 # Structs
 
 Structs are defined with the `struct` keyword followed by the struct name.
@@ -265,6 +279,18 @@ struct Point
 }
 ```
 
+Struct members are accessed with the `.` operator.
+```
+var point = Point { x: 1, y: 2 };
+point.x += 3;
+```
+
+Note that `.` also works with struct pointers.
+```
+var ptr = &point;
+ptr.x += 3;
+```
+
 # Keywords
 
 * `bool` - Boolean type
@@ -294,6 +320,10 @@ struct Point
 
 | Operator | Description                       | Example    |
 |----------|-----------------------------------|------------|
+| `-`      | negation (2's complement)         | `-a`       |
+| `!`      | 1's complement                    | `!a`       |
+| `&`      | address of                        | `&a`       |
+| `*`      | dereference                       | `*a`       |
 | `=`      | assignment                        | `a = b`    |
 | `==`     | equal                             | `a == b`   |
 | `!=`     | not equal                         | `a != b`   |
@@ -302,7 +332,6 @@ struct Point
 | `>`      | greater than                      | `a > b`    |
 | `>=`     | greater than or equal             | `a >= b`   |
 | `+`      | addition                          | `a + b`    |
-| `-`      | negation (2's complement)         | `-a`       |
 | `-`      | subtraction                       | `a - b`    |
 | `*`      | multiplication                    | `a * b`    |
 | `/`      | division                          | `a / b`    |
@@ -310,7 +339,6 @@ struct Point
 | `<<`     | shift left                        | `a << b`   |
 | `>>`     | logical shift right               | `a >> b`   |
 | `>>>`    | arithmetic shift right            | `a >>> b`  |
-| `!`      | 1's complement                    | `!a`       |
 | `&`      | bitwise AND                       | `a & b`    |
 | `^`      | bitwise XOR                       | `a ^ b`    |
 | `\|`     | bitwise OR                        | `a \| b`   |
@@ -329,3 +357,4 @@ struct Point
 | `\|=`    | bitwise OR and assign             | `a \|= b`  |
 | `..`     | inclusive range                   | `a..b`     |
 | `..<`    | exclusive range                   | `a..<b`    |
+| `.`      | member access                     | `a.b`      |
