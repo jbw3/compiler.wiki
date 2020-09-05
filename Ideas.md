@@ -50,21 +50,6 @@ Casting rules:
 * Integer to a smaller integer: truncate
 * Any other cast results in a compile error
 
-## Pointers
-
-Use `&` before a type to denote it's a pointer.
-Use `&` before a variable to get its address.
-```
-var x u32 = 123;
-var ptrToInt &u32 = &x;
-var ptrToPtrToInt &&u32 = &ptrToInt;
-```
-
-Use `*` to dereference a pointer.
-```
-var x u32 = *ptr;
-```
-
 ## Structs
 
 Alternative struct initialization using `(` and `)` instead of `{` and `}`.
