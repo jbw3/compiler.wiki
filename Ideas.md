@@ -52,6 +52,8 @@ Casting rules:
 
 ## Structs
 
+### Initialization
+
 Alternative struct initialization using `(` and `)` instead of `{` and `}`.
 This would prevent ambiguous situations.
 ```
@@ -61,6 +63,77 @@ var s = MyStruct
     age: 32,
 );
 ```
+
+### Using
+
+Use `using` to directly access nested struct members:
+```
+struct A
+{
+    x i32,
+}
+
+struct B
+{
+    a using A,
+    y i32,
+}
+
+var b1 = B { x: 1, y: 2 };
+var b2 = B { a: A { x: 1 }, y: 2 };
+
+b1.x += 2;
+b1.a.x += 2;
+
+```
+
+### Views
+
+Add a way to access the same memory in different ways.
+All members in a view must have the same size.
+
+Syntax idea:
+```
+struct Address { a u8, b u8, c u8, d u8, }
+
+struct IPv4
+{
+    view
+    {
+        n u32,
+        a []u8,
+        s Address,
+    }
+}
+```
+
+## Methods
+
+A struct method can be any function where the first parameter is a pointer
+(or value?) of that type.
+Can be called on pointers or values.
+
+```
+struct S
+{
+    a i32,
+    b i32,
+}
+
+fun add(self &S, c i32) &S
+{
+    self.a += c;
+    self.b += c;
+    self
+}
+
+fun test()
+{
+    var s = S { a: 1, b: 2 };
+    s.add(2);
+}
+```
+
 
 ## Tuples
 
@@ -125,16 +198,16 @@ enum Animal
 
 Potential array syntax examples:
 
-Define array (use `[` and `]` or `{` and `}`?):
+Define arrays using `[` and `]`:
 ```
-var a1 i32[] = [10, 20, 30]; # 3-element array with initial values 10, 20, and 30
-var a2 i32[] = [5; 0]; # 5-element array with initial values of 0
+var a1 []i32 = [10, 20, 30]; # 3-element array with initial values 10, 20, and 30
+var a2 []i32 = [5; 0]; # 5-element array with initial values of 0
 ```
 
 The number of elements in an array can be accessed with the `Length` (or should I use `Size`?) property.
 This property has the type `usize`.
 ```
-var a1 i32[] = [100; 0];
+var a1 []i32 = [100; 0];
 var len usize = a1.Length;
 ```
 
@@ -145,20 +218,27 @@ x = a1[2]; # get element at index 2
 a1[4] = 123; # set element at index 4 to 123
 ```
 
-Arrays declared on the stack **cannot** be returned from a function.
+Arrays declared on the stack **should not** be returned from a function.
 Arrays will be passed by reference.
 I need to come up with a syntax to denote passing mutable vs. immutable references.
 Ideas:
 ```
-fun f1(a u64[]) { } # immutable
-fun f2(a mut u64[]) { } # mutable?
+fun f1(a []u64) { } # immutable
+fun f2(a mut []u64) { } # mutable?
 ```
 
-I need to come up with a syntax for slicing an array.
+Create sub-arrays using ranges:
+```
+var a1 []i32 = [0, 1, 2, 3, 4];
+var a2 []i32 = a1[1..<3]; # create slice of elements at indices 1 and 2
+var a3 []i32 = a1[1..3]; # create slice of elements at indices 1 and 3
+```
+
+What should be the syntax for multi-dimensional arrays?
 Ideas:
 ```
-var a1 i32[] = [0, 1, 2, 3, 4];
-var a2 i32[] = a1[1:3]; # create slice of elements at indices 1 and 2
+var a1 [,]i32 = ...; # 2D array
+var a2 [,,]i32 = ...; # 3D array
 ```
 
 # Strings
@@ -185,6 +265,13 @@ r"He said, "How are you?""r
 
 ```
 r"C:\path\to\file.txt"r
+```
+
+## Null escape sequence
+
+Add `\0` escape sequence for null char?
+```
+var s = "abc\0";
 ```
 
 # Control Flow
