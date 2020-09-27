@@ -529,6 +529,12 @@ struct MyStruct
 ```
 
 How should attributes be declared?
+Options:
+```
+attribute @Deprecated(message str)
+att @Deprecated(message str)
+def @Deprecated(message str)
+```
 
 # Namespaces
 
@@ -575,7 +581,7 @@ I like `start` as the keyword, but that could be a common variable name.
 * Do we need RAII?
 * Multiple memory allocators
 * `defer` keyword (Go, Jai)
-* Run code a compile time (e.g. `#run` directive) (D, Jai)
+* Run code at compile time (e.g. `#run` directive) (D, Jai)
 * Static assert
 * Pack `bool`s in `struct`s
 * Option to init arrays [Jai](https://www.youtube.com/watch?v=-UPFH0eWHEI&list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&index=5&t=12s)
