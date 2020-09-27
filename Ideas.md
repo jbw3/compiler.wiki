@@ -59,8 +59,8 @@ This would prevent ambiguous situations.
 ```
 var s = MyStruct
 (
-    name: "Al",
-    age: 32,
+    name = "Al",
+    age = 32,
 );
 ```
 
@@ -134,7 +134,6 @@ fun test()
 }
 ```
 
-
 ## Tuples
 
 ```
@@ -157,7 +156,7 @@ var (i, s, b) = t1;
 Do we need anonymous types?
 It seems like tuples have all the functionality of anonymous types and more.
 ```
-var a = { x: 12, y: 13 };
+var a = { x = 12, y = 13 };
 ```
 
 # Integer Literals
@@ -181,16 +180,16 @@ Support adding the type to the literal?
 
 # Enums
 
-Enum values start at 0 and increment by one unless explicitly set with the `:` (or `=`?) operator.
+Enum values start at 0 and increment by one unless explicitly set with the `=` (or `:`?) operator.
 
 ```
 enum Animal
 {
-    Chicken, # : 0
-    Cow: 5,
-    Dog, # : 6
-    Platypus: 12,
-    Zebra: 7,
+    Chicken, # = 0
+    Cow = 5,
+    Dog, # = 6
+    Platypus = 12,
+    Zebra = 7,
 }
 ```
 
@@ -261,6 +260,21 @@ It supports multi-line strings.
 
 ```
 r"He said, "How are you?""r
+```
+
+```
+r"C:\path\to\file.txt"r
+```
+
+*OR*
+
+A raw string starts with one or more `r` followed by a double quote (`"`).
+It ends with a double quote and an equal number of `r`.
+It has no escape sequences.
+It supports multi-line strings.
+
+```
+rrr"He said, "How are you?""rrr
 ```
 
 ```
@@ -490,6 +504,31 @@ test(b == true);
 # ...but accidentally writes this
 test(b = true);
 ```
+
+# Attributes
+
+Attributes start with `@` followed by a valid identifier and optionally
+parenthesis and arguments.
+Attributes can precede functions, structs, or struct members.
+Multiple attributes may be specified.
+
+```
+@Deprecated("Do not use this!")
+fun old_function() { }
+
+@XmlSerializable
+@JsonSerializable
+struct MyStruct
+{
+    x i32,
+    y bool,
+
+    @NoSerialize
+    z str,
+}
+```
+
+How should attributes be declared?
 
 # Namespaces
 
