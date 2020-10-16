@@ -11,6 +11,7 @@ The following options are supported:
 --color <value>        Whether to color output messages: auto, true, false
 -d, --debug-info       Generate debug info
 -e, --emit <value>     Output type: asm, c-header, llvm, tokens, tree
+--no-bounds-check      Disable array index bounds checking
 -O <value>             Optimization level: 0, 1, 2
 -o, --output <file>    Specify name of output file
 -t, --text             Output assembly as text

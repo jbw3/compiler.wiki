@@ -42,7 +42,24 @@ Examples:
 0h1234_abcd
 ```
 
-# String Literals
+# Variables
+
+Variables are declared using the `var` keyword followed by the variable name.
+They must be defined when they are declared.
+The variable's type may optionally follow its name.
+Otherwise, the type will be inferred from the expression being assigned.
+```
+var <name> [type] = <expression>;
+```
+
+Below are several examples:
+```
+var x i32 = 10;
+var y = x * 2;
+var isEqual bool = (x == y);
+```
+
+# Strings
 
 String literals are surrounded in double quotes (`"`) and may contain any valid UTF-8 code point.
 A backslash (`\`) is used to start an escape sequences. Escape sequences are listed below:
@@ -70,21 +87,10 @@ Examples:
 
 Note that, unlike C/C++, strings are *not* null terminated.
 
-# Variables
-
-Variables are declared using the `var` keyword followed by the variable name.
-They must be defined when they are declared.
-The variable's type may optionally follow its name.
-Otherwise, the type will be inferred from the expression being assigned.
+Individual bytes in a string can be accessed with the subscript (`[]`) operator.
 ```
-var <name> [type] = <expression>;
-```
-
-Below are several examples:
-```
-var x i32 = 10;
-var y = x * 2;
-var isEqual bool = (x == y);
+var s = "Hello!";
+var b u8 = s[4]; # get byte "o" at index 4
 ```
 
 # Functions
@@ -358,3 +364,4 @@ ptr.x += 3;
 | `..`     | inclusive range                   | `a..b`     |
 | `..<`    | exclusive range                   | `a..<b`    |
 | `.`      | member access                     | `a.b`      |
+| `[]`     | subscript                         | `a[b]`     |
