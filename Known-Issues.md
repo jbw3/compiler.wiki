@@ -27,3 +27,9 @@ var err i8 = -128;
 
 A nested scope currently requires a semicolon at the end.
 This should not be necessary.
+
+## Some syntax tree nodes should not be expressions
+
+* break
+* continue
+* var
