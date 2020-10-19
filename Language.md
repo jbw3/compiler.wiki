@@ -227,6 +227,10 @@ Notes:
 * Each loop's body must be surrounded in curly braces (`{` and `}`)
 * For loops can currently only iterate over range expressions
 
+The `break` and `continue` keywords can be used in both `while` and `for` loops.
+`break` terminates the loop.
+`continue` jumps back to the start of the loop.
+
 # Pointers
 
 A pointer type is created by prepending `&` to the type it points to.
@@ -300,16 +304,20 @@ ptr.x += 3;
 # Keywords
 
 * `bool` - Boolean type
+* `break` - Break out of a loop
+* `continue` - Jump to the start of a loop
 * `elif` - Start of else-if block
 * `else` - Start of else block
 * `extern` - External function declaration
 * `false` - Boolean false literal
+* `for` - Start of for loop
 * `fun` - Function definition
 * `i8` - Signed 8-bit integer type
 * `i16` - Signed 16-bit integer type
 * `i32` - Signed 32-bit integer type
 * `i64` - Signed 64-bit integer type
 * `if` - Start of if block
+* `in` - Used in for loops between the iterator variable and expression
 * `isize` - Signed pointer-size integer type
 * `str` - String literal type
 * `true` - Boolean true literal
