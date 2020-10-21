@@ -5,7 +5,10 @@ I'm calling the language WIP (Work In Progress) until I think of a better name.
 
 # Syntax Highlighting
 
-Syntax highlighting extensions are available for [Visual Studio Code](https://github.com/jbw3/wip-vscode) and [Vim](https://github.com/jbw3/wip-vim).
+Syntax highlighting extensions are available for these editors:
+* [Sublime Text](https://github.com/jbw3/wip-sublime-text)
+* [Vim](https://github.com/jbw3/wip-vim)
+* [Visual Studio Code](https://github.com/jbw3/wip-vscode)
 
 # Getting Started
 
