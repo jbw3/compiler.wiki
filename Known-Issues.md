@@ -32,4 +32,19 @@ This should not be necessary.
 
 * break
 * continue
+* return
 * var
+
+## Dereference operator after branch is treated as binary operator
+
+```
+fun error(a i32, p &i32)
+{
+    if a < 0
+    {
+        return;
+    }
+
+    *p = a;
+}
+```
