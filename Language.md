@@ -99,12 +99,19 @@ Functions are defined with the `fun` keyword followed by the function name,
 an optional list of parameters in parenthesis, and the return type.
 Each parameter must have its type specified after the name.
 Function bodies are surrounded by curly braces (`{` and `}`).
-A functions return value is the last expression in the function body and does not have a trailing semicolon.
+A function's return value is the last expression in the function body and does not have a trailing semicolon.
+Alternatively, the `return` keyword can be used to return a value from a function.
 ```
 fun add(num1 i32, num2 i32) i32
 {
     var sum = num1 + num2;
     sum
+}
+
+fun sub(num1 i32, num2 i32) i32
+{
+    var diff = num1 - num2;
+    return diff;
 }
 ```
 
@@ -319,6 +326,7 @@ ptr.x += 3;
 * `if` - Start of if block
 * `in` - Used in for loops between the iterator variable and expression
 * `isize` - Signed pointer-size integer type
+* `return` - Return from a function
 * `str` - String literal type
 * `true` - Boolean true literal
 * `struct` - Struct definition
