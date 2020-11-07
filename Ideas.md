@@ -505,6 +505,19 @@ test(b == true);
 test(b = true);
 ```
 
+## Variadic Functions
+
+Ideas for variadic function syntax:
+```
+fun option1(param1 i32, param2 i32, params... i32);
+
+fun option2(param1 i32, param2 i32, params... []i32);
+
+fun option3(param1 i32, param2 i32, params i32...);
+
+fun option4(param1 i32, param2 i32, params []i32...);
+```
+
 # Attributes
 
 Attributes start with `@` followed by a valid identifier and optionally
