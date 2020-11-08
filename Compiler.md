@@ -8,22 +8,27 @@ The following options are supported:
 ```
 -h, --help             Print help message
 --arch <value>         Assembly architecture
+--bounds-check <value> Whether to perform array bounds checking: true, false
 --color <value>        Whether to color output messages: auto, true, false
 -d, --debug-info       Generate debug info
 -e, --emit <value>     Output type: asm, c-header, llvm, tokens, tree
---no-bounds-check      Disable array index bounds checking
 -O <value>             Optimization level: 0, 1, 2
 -o, --output <file>    Specify name of output file
 -t, --text             Output assembly as text
 ```
 
-The `--color` option is used to specify whether output messages
+The `--bounds-check` option specifies whether array index bounds checking
+should be performed:
+* `true` - Perform bounds checking (the default)
+* `false` - Do not perform bounds checking
+
+The `--color` option specifies whether output messages
 (e.g. errors and warnings) should be colored:
 * `auto` - Color if printing to a terminal but not otherwise (the default)
 * `true` - Color output messages
 * `false` - Do not color output messages
 
-The `--emit` option is used to specify the type of file to emit:
+The `--emit` option specifies the type of file to emit:
 * `asm` - Assembly file (the default)
 * `c-header` - C/C++ header file
 * `llvm` - LLVM IR
