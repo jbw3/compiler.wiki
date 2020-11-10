@@ -518,6 +518,45 @@ fun option3(param1 i32, param2 i32, params i32...);
 fun option4(param1 i32, param2 i32, params []i32...);
 ```
 
+# Trusted
+
+Add the `trusted` keyword to enable more error-prone features.
+Ideas for `trusted` features:
+
+1. Calling an `extern` function.
+An `extern` function must be called in a `trusted` block unless `trusted` is added to its declaration
+```
+extern fun e1();
+extern trusted fun e2();
+
+fun f()
+{
+    trusted
+    {
+        e1();
+    }
+
+    e2();
+}
+```
+
+2. Pointer math.
+This includes assigning an integer literal to a pointer, and
+performing arithmetic and bit operations on a pointer (e.g. `+`, `-`, `<<`, etc.)
+```
+fun f(p1 &i32) &i32
+{
+    var p2 &i32 = p1;
+
+    trusted
+    {
+        p2 += 4;
+    }
+
+    return p2;
+}
+```
+
 # Attributes
 
 Attributes start with `@` followed by a valid identifier and optionally
