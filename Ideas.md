@@ -9,6 +9,7 @@ Some interesting languages to get ideas from:
 * [Jai](https://www.youtube.com/playlist?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
 * [Julia](https://docs.julialang.org/en/v1)
 * [Nim](https://nim-lang.org)
+* [Odin](http://odin-lang.org)
 * [Rust](https://doc.rust-lang.org/book)
 * [Swift](https://swift.org/documentation)
 * [V](https://vlang.io)
