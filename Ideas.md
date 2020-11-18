@@ -42,6 +42,7 @@ alias IntPtr = &i32;
 ## Casting
 
 What should be the syntax for casting?
+* `()`: `i16(x)`
 * `as`: `x as i16`
 * `cast<>()`: `cast<i16>(x)`
 * `cast$$()`: `cast$i16$(x)`
