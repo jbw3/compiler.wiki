@@ -32,6 +32,13 @@ Change `i8`, `i16`, etc. to `s8`, `s16`, etc.
 Add `int` and `uint` as aliases to `s32` and `u32`, respectively.
 Maybe add aliases for `s64` and `u64` (`long` and `ulong`?).
 
+## Type Aliases
+
+Add syntax to create a type alias.
+```
+alias IntPtr = &i32;
+```
+
 ## Casting
 
 What should be the syntax for casting?
