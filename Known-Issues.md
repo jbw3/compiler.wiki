@@ -17,6 +17,11 @@ var x i64 = 123456789123456789123456789;
 var a i8 = !200;
 ```
 
+## Nested arrays of integer literals do not work
+```
+var err [[i32]] = [[1, 2], [3, 4]];
+```
+
 ## Cannot assign min signed integer value
 ```
 # This will not compile
