@@ -205,42 +205,23 @@ enum Animal
 
 # Arrays
 
-Potential array syntax examples:
-
-Define arrays using `[` and `]`:
-```
-var a1 []i32 = [10, 20, 30]; # 3-element array with initial values 10, 20, and 30
-var a2 []i32 = [5; 0]; # 5-element array with initial values of 0
-```
-
-The number of elements in an array can be accessed with the `Length` (or should I use `Size`?) property.
-This property has the type `usize`.
-```
-var a1 []i32 = [100; 0];
-var len usize = a1.Length;
-```
-
-Arrays have 0-based indexing.
-Getting/setting array elements:
-```
-x = a1[2]; # get element at index 2
-a1[4] = 123; # set element at index 4 to 123
-```
+Should arrays have sizes declared at compile time?
+If so, I should rename what are currently called "arrays" to "slices".
 
 Arrays declared on the stack **should not** be returned from a function.
 Arrays will be passed by reference.
 I need to come up with a syntax to denote passing mutable vs. immutable references.
 Ideas:
 ```
-fun f1(a []u64) { } # immutable
-fun f2(a mut []u64) { } # mutable?
+fun f1(a [u64]) { } # immutable
+fun f2(a mut [u64]) { } # mutable?
 ```
 
 Create sub-arrays using ranges:
 ```
-var a1 []i32 = [0, 1, 2, 3, 4];
-var a2 []i32 = a1[1..<3]; # create slice of elements at indices 1 and 2
-var a3 []i32 = a1[1..3]; # create slice of elements at indices 1 and 3
+var a1 [i32] = [0, 1, 2, 3, 4];
+var a2 [i32] = a1[1..<3]; # create slice of elements at indices 1 and 2
+var a3 [i32] = a1[1..3]; # create slice of elements at indices 1 and 3
 ```
 
 What should be the syntax for multi-dimensional arrays?

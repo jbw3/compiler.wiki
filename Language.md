@@ -308,6 +308,30 @@ var ptr = &point;
 ptr.x += 3;
 ```
 
+# Arrays
+
+An array type is created by enclosing the array element type in square brackets (`[` and `]`).
+For example, `[i32]` is an array of `i32` integers.
+
+Arrays are initialized in one of two ways: a multi-value expression or a size-value expression.
+```
+var a1 [i32] = [10, 20, 30]; # 3-element multi-value expression with initial values 10, 20, and 30
+var a2 [i32] = [5; 0]; # 5-element size-value expression with initial values of 0
+```
+
+The number of elements in an array can be accessed with the `Size` property which has the type `usize`.
+```
+var a1 [i32] = [100; 0];
+var len usize = a1.Length; # len will be 100
+```
+
+Arrays have 0-based indexing.
+Examples of getting/setting array elements:
+```
+x = a1[2]; # get element at index 2
+a1[4] = 123; # set element at index 4 to 123
+```
+
 # Keywords
 
 * `bool` - Boolean type
