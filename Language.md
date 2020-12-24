@@ -204,7 +204,7 @@ Notes:
 
 For loops are created with the `for` and `in` keywords.
 The iterator type can be explicitly specified.
-Otherwise, it will be inferred from the range type,
+Otherwise, it will be inferred from the iterable expression.
 
 `for` loop (inclusive range):
 ```
@@ -230,9 +230,18 @@ for i u32 in 0..3
 }
 ```
 
+`for` loop iterating over array:
+```
+var array [i32] = [10, 20, 30];
+for x in array
+{
+    # ...
+}
+```
+
 Notes:
 * Each loop's body must be surrounded in curly braces (`{` and `}`)
-* For loops can currently only iterate over range expressions
+* For loops can iterate over ranges or arrays
 
 The `break` and `continue` keywords can be used in both `while` and `for` loops.
 `break` terminates the loop.
