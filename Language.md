@@ -341,6 +341,14 @@ x = a1[2]; # get element at index 2
 a1[4] = 123; # set element at index 4 to 123
 ```
 
+Arrays may be sliced with the subscript operator (`[]`) and a range.
+A slice is, itself, an array.
+```
+var a1 = [0, 1, 2, 3, 4];
+var a2 = a1[1..<3]; # a2 = [1, 2]
+var a3 = a1[1..3];  # a3 = [1, 2, 3];
+```
+
 # Keywords
 
 * `bool` - Boolean type

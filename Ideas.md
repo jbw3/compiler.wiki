@@ -217,13 +217,6 @@ fun f1(a [u64]) { } # immutable
 fun f2(a mut [u64]) { } # mutable?
 ```
 
-Create sub-arrays using ranges:
-```
-var a1 [i32] = [0, 1, 2, 3, 4];
-var a2 [i32] = a1[1..<3]; # create slice of elements at indices 1 and 2
-var a3 [i32] = a1[1..3]; # create slice of elements at indices 1 and 3
-```
-
 What should be the syntax for multi-dimensional arrays?
 Ideas:
 ```
