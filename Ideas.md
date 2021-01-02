@@ -277,20 +277,27 @@ var s = "abc\0";
 
 ## For Loop
 
-`for` loop over array:
+`for` loop over array with pointer:
 ```
-for x in array
+for x & in array
 {
-    # x is each element in array
+    # x is a pointer to each element in array
 }
 ```
 
-`for` loop over array with index:
+`break` and `continue` with labels:
 ```
-for x, i in array
+outer:
+for x in array1
 {
-    # x is each element in array
-    # i is 0, 1, ..., n-1 where n is the number of elements in the array
+    inner:
+    for y in array2
+    {
+        if x == y
+        {
+            break outer;
+        }
+    }
 }
 ```
 
