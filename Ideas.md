@@ -47,6 +47,7 @@ What should be the syntax for casting?
 * `cast<>()`: `cast<i16>(x)`
 * `cast$$()`: `cast$i16$(x)`
 * `cast''()`: `cast'i16'(x)`
+* `cast()`: `cast(i16)x` or `cast(i16, x)`
 
 Casting rules:
 * Any value to its own type does nothing
@@ -541,6 +542,15 @@ fun f(p1 &i32) &i32
 }
 ```
 
+3. Casting pointers
+```
+var p1 &i32 = &x;
+trusted
+{
+    var p2 &i8 = cast(&i8, p1);
+}
+```
+
 # Attributes
 
 Attributes start with `@` followed by a valid identifier and optionally
@@ -642,3 +652,4 @@ I like `start` as the keyword, but that could be a common variable name.
 * Efficient template code generation [Jai](https://youtu.be/BwqeFrlSpuI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
 * "Baking" template functions [Jai](https://youtu.be/BwqeFrlSpuI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
 * Debug module for attaching debugger and setting breakpoint
+* `transmute` operator [Odin](http://odin-lang.org/docs/overview/#type-conversion)
