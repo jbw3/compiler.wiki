@@ -230,12 +230,22 @@ for i u32 in 0..3
 }
 ```
 
-`for` loop iterating over array:
+`for` loops can also be used to iterate over arrays:
 ```
 var array [i32] = [10, 20, 30];
 for x in array
 {
     # ...
+}
+```
+
+An index variable can also be added to a `for` loop:
+```
+var array [i32] = [10, 20, 30];
+for x, i in array
+{
+    # x will be 10, 20, 30
+    # i will be 0, 1, 2
 }
 ```
 
