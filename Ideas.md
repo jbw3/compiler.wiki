@@ -551,6 +551,11 @@ trusted
 }
 ```
 
+4. Uninitialized arrays
+```
+var array [i32] = [1_024; trusted];
+```
+
 # Attributes
 
 Attributes start with `@` followed by a valid identifier and optionally
