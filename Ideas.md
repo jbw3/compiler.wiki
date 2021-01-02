@@ -587,6 +587,12 @@ att @Deprecated(message str)
 def @Deprecated(message str)
 ```
 
+Potential builtin attributes:
+* `Deprecated(message str)`:
+Marks a function/struct as deprecated and prints a compiler warning if it's used
+* `Test(name str)`:
+Marks a function as an automated test (unit test, regression test, etc.)
+
 # Namespaces
 
 ```
