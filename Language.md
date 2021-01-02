@@ -206,7 +206,7 @@ For loops are created with the `for` and `in` keywords.
 The iterator type can be explicitly specified.
 Otherwise, it will be inferred from the iterable expression.
 
-`for` loop (inclusive range):
+`for` loop (closed interval range):
 ```
 for i in 0..3
 {
@@ -214,7 +214,7 @@ for i in 0..3
 }
 ```
 
-`for` loop (exclusive range):
+`for` loop (half-open interval range):
 ```
 for i in 0..<3
 {
@@ -428,7 +428,7 @@ var a3 = a1[1..3];  # a3 = [1, 2, 3];
 | `&=`     | bitwise AND and assign            | `a &= b`   |
 | `^=`     | bitwise XOR and assign            | `a ^= b`   |
 | `\|=`    | bitwise OR and assign             | `a \|= b`  |
-| `..`     | inclusive range                   | `a..b`     |
-| `..<`    | exclusive range                   | `a..<b`    |
+| `..`     | closed interval range             | `a..b`     |
+| `..<`    | half-open interval range          | `a..<b`    |
 | `.`      | member access                     | `a.b`      |
 | `[]`     | subscript                         | `a[b]`     |
