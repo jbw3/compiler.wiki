@@ -118,6 +118,58 @@ struct IPv4
 }
 ```
 
+## Optional
+
+Create an optional type from any type by prepending `?`.
+```
+var int1 ?i32 = 123;
+var int2 ?i32 = None(i32);
+var string ?str = "";
+```
+
+What should be the syntax for `None`?
+Options:
+* `None`
+* `None(i32)`
+* `None'i32'`
+* `?i32.None`
+
+Optional type properties:
+* `HasValue` - Boolean for whether or not a value exists
+* `Value` - Get the value if one exists; otherwise, aborts
+
+The `?.` operator returns the member value as an optional if the left-hand operand
+is not `None`; otherwise, it returns `None`.
+```
+fun getName(person ?&Person) ?str
+{
+    person?.Name
+}
+```
+
+The `??` operator returns the left-hand operand if it is not `None`;
+otherwise, it returns the right-hand operand.
+```
+fun numOrZero(num ?i32) i32
+{
+    num ?? 0
+}
+
+# the function above is equivalent to the following
+
+fun numOrZero2(num ?i32) i32
+{
+    if num.HasValue
+    {
+        num.Value
+    }
+    else
+    {
+        0
+    }
+}
+```
+
 ## Methods
 
 A struct method can be any function where the first parameter is a pointer
