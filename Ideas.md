@@ -39,28 +39,6 @@ Add syntax to create a type alias.
 alias IntPtr = &i32;
 ```
 
-## Casting
-
-What should be the syntax for casting?
-* `()`: `i16(x)`
-* `as`: `x as i16`
-* `cast<>()`: `cast<i16>(x)`
-* `cast$$()`: `cast$i16$(x)`
-* `cast''()`: `cast'i16'(x)`
-* `cast()`: `cast(i16)x` or `cast(i16, x)`
-
-Casting rules:
-* Any value to its own type does nothing
-* Boolean to an integer results in `0` or `1`
-* Integer to a boolean results in `false` if the integer is `0`, otherwise `true`
-* Integer to a larger integer:
-    * Both signed: sign extension
-    * Both unsigned: zero extension
-    * Signed cast to unsigned: sign extension
-    * Unsigned cast to signed: zero extension
-* Integer to a smaller integer: truncate
-* Any other cast results in a compile error
-
 ## Structs
 
 ### Initialization

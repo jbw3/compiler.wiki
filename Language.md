@@ -356,8 +356,27 @@ A slice is, itself, an array.
 ```
 var a1 = [0, 1, 2, 3, 4];
 var a2 = a1[1..<3]; # a2 = [1, 2]
-var a3 = a1[1..3];  # a3 = [1, 2, 3];
+var a3 = a1[1..3];  # a3 = [1, 2, 3]
 ```
+
+# Casting
+
+Use `cast(<type>, <expression>)` to cast expressions.
+
+Example:
+```
+var x i32 = 123;
+var y i8 = cast(i8, x);
+```
+
+Casting rules:
+* Boolean to an integer results in `0` if the boolean is `false`, otherwise `1`
+* Integer to a boolean results in `false` if the integer is `0`, otherwise `true`
+* Integer to a larger integer:
+    * If expression is signed: sign extension
+    * If expression is unsigned: zero extension
+* Integer to a smaller integer: truncate
+* Integer to another integer of the same size: no change
 
 # Keywords
 
