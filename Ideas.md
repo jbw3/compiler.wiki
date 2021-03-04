@@ -625,6 +625,8 @@ def @Deprecated(message str)
 ```
 
 Potential builtin attributes:
+* `Debug`:
+Creates a `toString()` function for the marked struct
 * `Deprecated(message str)`:
 Marks a function/struct as deprecated and prints a compiler warning if it's used
 * `Test(name str)`:
