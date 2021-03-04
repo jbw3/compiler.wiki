@@ -32,6 +32,26 @@ Change `i8`, `i16`, etc. to `s8`, `s16`, etc.
 Add `int` and `uint` as aliases to `s32` and `u32`, respectively.
 Maybe add aliases for `s64` and `u64` (`long` and `ulong`?).
 
+## Floats
+
+Types: `f32` (single precision) and `f64` (double precision).
+
+Unary op: `-`
+Binary ops: `=`, `+`, `-`, `*`, `/`, `==`, `!=`, `<`, `>`, `<=`, `>=`, `+=`, `-=`, `*=`, `/=`
+
+Casting rules:
+* Boolean to a float results in `0` if the boolean is `false`, otherwise `1`
+* Float to a boolean results in `false` if the float is `0`, otherwise `true`
+* Float to integer: truncate
+* Float to larger float: resize
+* Float to smaller float: truncate
+
+Questions:
+* Should `f32` implicitly cast to `f64`?
+* Should integers implicitly cast to floats?
+* Should `f32` literals have to have a `f` suffix (e.g. `1.23f`)?
+* Should `cast(bool, -0.0)` return `false`?
+
 ## Type Aliases
 
 Add syntax to create a type alias.
