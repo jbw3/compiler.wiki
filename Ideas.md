@@ -723,3 +723,5 @@ I like `start` as the keyword, but that could be a common variable name.
 * "Baking" template functions [Jai](https://youtu.be/BwqeFrlSpuI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO)
 * Debug module for attaching debugger and setting breakpoint
 * `transmute` operator [Odin](http://odin-lang.org/docs/overview/#type-conversion)
+* `try` to return errors [Zig](https://youtu.be/Gv2I7qTux7g?t=1443)
+* `catch unreachable` [Zig](https://youtu.be/Gv2I7qTux7g?t=1626)
