@@ -2,7 +2,7 @@
 
 The compiler executable is `wip`.
 
-Usage: `wip <filename> [options]`
+Usage: `wip <filenames> [options]`
 
 The following options are supported:
 ```
