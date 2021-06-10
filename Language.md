@@ -59,6 +59,30 @@ var y = x * 2;
 var isEqual bool = (x == y);
 ```
 
+# Constants
+
+Constants are declared using the `const` keyword followed by the constant name.
+They must be defined when they are declared.
+The constant's type may optionally follow its name.
+Otherwise, the type will be inferred from the expression being assigned.
+```
+const <name> [type] = <expression>;
+```
+
+The assigned expression must be a constant expression.
+Constant expressions are one of the following:
+* A boolean literal (i.e. `true` or `false`)
+* An integer literal (e.g. `123`, `0xA5`)
+* A string literal (e.g. `"abc"`)
+* Another constant
+
+Below are several examples:
+```
+const x i32 = 10;
+const y bool = true;
+const s = "abc";
+```
+
 # Strings
 
 String literals are surrounded in double quotes (`"`) and may contain any valid UTF-8 code point.
@@ -383,6 +407,7 @@ Casting rules:
 * `bool` - Boolean type
 * `break` - Break out of a loop
 * `cast` - Cast an expression
+* `const` - Declare a constant
 * `continue` - Jump to the start of a loop
 * `elif` - Start of else-if block
 * `else` - Start of else block
