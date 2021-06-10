@@ -382,6 +382,7 @@ Casting rules:
 
 * `bool` - Boolean type
 * `break` - Break out of a loop
+* `cast` - Cast an expression
 * `continue` - Jump to the start of a loop
 * `elif` - Start of else-if block
 * `else` - Start of else block
