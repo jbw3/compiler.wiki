@@ -10,6 +10,7 @@ Some interesting languages to get ideas from:
 * [Julia](https://docs.julialang.org/en/v1)
 * [Nim](https://nim-lang.org)
 * [Odin](http://odin-lang.org)
+* [Pony](https://tutorial.ponylang.io)
 * [Rust](https://doc.rust-lang.org/book)
 * [Swift](https://swift.org/documentation)
 * [V](https://vlang.io)
