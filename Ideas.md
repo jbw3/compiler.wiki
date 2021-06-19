@@ -25,13 +25,6 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 # Types
 
-## Names
-
-Change `i8`, `i16`, etc. to `s8`, `s16`, etc.
-
-Add `int` and `uint` as aliases to `s32` and `u32`, respectively.
-Maybe add aliases for `s64` and `u64` (`long` and `ulong`?).
-
 ## Floats
 
 Types: `f32` (single precision) and `f64` (double precision).
@@ -52,14 +45,25 @@ Questions:
 * Should `f32` literals have to have a `f` suffix (e.g. `1.23f`)?
 * Should `cast(bool, -0.0)` return `false`?
 
-## Type Aliases
+## Type Expressions
 
-Add syntax to create a type alias.
+Add a `type` type and make types expressions.
 ```
-alias IntPtr = &i32;
+const IntPtr type = &i32;
 ```
 
 ## Structs
+
+### Struct Declaration
+
+Change struct declaration syntax:
+```
+const MyStruct = struct
+{
+    name str,
+    age u8,
+};
+```
 
 ### Initialization
 
@@ -316,6 +320,18 @@ rrr"He said, "How are you?""rrr
 r"C:\path\to\file.txt"r
 ```
 
+*OR*
+
+A raw string starts with one or more backticks.
+It ends with the same number of backticks.
+````
+var s1 = `raw string`;
+var s2 =
+```
+raw string
+```
+````
+
 ## Null escape sequence
 
 Add `\0` escape sequence for null char?
@@ -408,9 +424,9 @@ match x
 {
              1: 10, # match 1
           2, 3: 20, # match 2 or 3
-          5..8: 30, # match 5, 6, or 7
-       10..=13: 40, # match 10, 11, 12, or 13
-    20, 30..33: 50, # match 20, 30, 31, or 32
+          5..<8: 30, # match 5, 6, or 7
+       10..13: 40, # match 10, 11, 12, or 13
+    20, 30..<33: 50, # match 20, 30, 31, or 32
              _:  0,
 }
 ```
