@@ -77,6 +77,7 @@ Constant expressions are one of the following:
 * Another constant
 * The following unary operators with a constant operand: `-`, `!`
 * The following binary operators with constant operands: `==`, `!=`, `<`, `<=`, `>`, `>=`, `+`, `-`, `*`, `/`, `%`, `<<`, `>>`, `>>>`, `&`, `^`, `|`
+* A `cast` with a constant argument
 
 Below are several examples:
 ```
