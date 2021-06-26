@@ -75,14 +75,17 @@ Constant expressions are one of the following:
 * An integer literal (e.g. `123`, `0xA5`)
 * A string literal (e.g. `"abc"`)
 * Another constant
+* A struct initialization where all members are initialized to constant expressions
 * The following unary operators with a constant operand: `-`, `!`
 * The following binary operators with constant operands: `==`, `!=`, `<`, `<=`, `>`, `>=`, `+`, `-`, `*`, `/`, `%`, `<<`, `>>`, `>>>`, `&`, `^`, `|`
 * A `cast` with a constant argument
+* A member expression where the expression is constant
 
 Below are several examples:
 ```
-const x i32 = 10;
-const y bool = true;
+const n1 i32 = 10;
+const n2 = n1 * 2;
+const b bool = true;
 const s = "abc";
 ```
 
