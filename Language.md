@@ -77,9 +77,10 @@ Constant expressions are one of the following:
 * Another constant
 * A struct initialization where all members are initialized to constant expressions
 * The following unary operators with a constant operand: `-`, `!`
-* The following binary operators with constant operands: `==`, `!=`, `<`, `<=`, `>`, `>=`, `+`, `-`, `*`, `/`, `%`, `<<`, `>>`, `>>>`, `&`, `^`, `|`
+* The following binary operators with constant operands: `==`, `!=`, `<`, `<=`, `>`, `>=`, `+`, `-`, `*`, `/`, `%`, `<<`, `>>`, `>>>`, `&`, `^`, `|`, `..`, `..<`, `[]`
 * A `cast` with a constant argument
-* A member expression where the expression is constant
+* A member expression where the struct expression is constant
+* An array expression where all array element expressions are constant
 
 Below are several examples:
 ```
@@ -87,6 +88,8 @@ const n1 i32 = 10;
 const n2 = n1 * 2;
 const b bool = true;
 const s = "abc";
+const a1 [i32] = [n1, n2, 30, 40, 50];
+const a2 = a1[1..3];
 ```
 
 # Strings
