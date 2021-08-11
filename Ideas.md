@@ -24,6 +24,34 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 * [Jonathan Blow "Discussion: Making Programming Language Parsers"](https://www.youtube.com/watch?v=MnctEW1oL-E)
 * [Chandler Carruth, "Optimizing the Emergent Structures of C++"](http://youtube.com/watch?v=eR34r7HOU14)
 
+# Tasks
+
+## Features
+
+* Function types
+* New function definition syntax
+* "type" type
+* Optional
+* Attributes
+* Function overloading
+* Default function arguments
+* Named function arguments
+* Enums
+* Floating-point numbers
+* For loop pointer iterator?
+* "trusted"
+* Add "methods"
+
+## Cleanup
+
+* Create TypeRegistry class
+* Consolidate objects into CompilerContext class
+* Assignment operators should not be binary expressions
+* Use 'void' instead of 'UnitType'?
+* Const x = z != 0 && y / z == 2;
+* Allow constants to be declared in any order?
+* Print global constants in CHeaderPrinter?
+
 # Types
 
 ## Floats
@@ -40,10 +68,27 @@ Casting rules:
 * Float to larger float: resize
 * Float to smaller float: truncate
 
+Tasks:
+* new types: `f32` and `f64`
+* C header
+* debug info
+* source gen
+* operator: `=`
+* unary op: `-`
+* bin ops: `+`, `-`, `*`, `/`, `==`, `!=`, `<`, `<=`, `>`, `>=`
+* ops: `+=`, `-=`, `*=`, `/=`
+* explicit cast
+* literals
+* constants
+* implicit cast
+* tests
+* syntax highlighting
+* docs
+
 Questions:
 * Should `f32` implicitly cast to `f64`?
 * Should integers implicitly cast to floats?
-* Should `f32` literals have to have a `f` suffix (e.g. `1.23f`)?
+* Should `f32` literals have to have an `f` suffix (e.g. `1.23f`)?
 * Should `cast(bool, -0.0)` return `false`?
 
 ## Type Expressions
