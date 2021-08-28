@@ -29,8 +29,9 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 ## Features
 
 * Function types
-* New function definition syntax
 * "type" type
+* New struct definition syntax
+* New function definition syntax
 * Optional
 * Attributes
 * Function overloading
@@ -58,7 +59,7 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 Types: `f32` (single precision) and `f64` (double precision).
 
-Unary op: `-`
+Unary op: `-` \
 Binary ops: `=`, `+`, `-`, `*`, `/`, `==`, `!=`, `<`, `>`, `<=`, `>=`, `+=`, `-=`, `*=`, `/=`
 
 Casting rules:
@@ -729,6 +730,8 @@ namespace Level1.Level2
 }
 ```
 
+Or maybe do something completely different: Jon Blow's [opinion](https://youtu.be/3TwEaRZ4H3w?t=3065).
+
 # Threading
 
 Add a keyword to run a function on another thread.
@@ -787,3 +790,4 @@ I like `start` as the keyword, but that could be a common variable name.
 * `transmute` operator [Odin](http://odin-lang.org/docs/overview/#type-conversion)
 * `try` to return errors [Zig](https://youtu.be/Gv2I7qTux7g?t=1443)
 * `catch unreachable` [Zig](https://youtu.be/Gv2I7qTux7g?t=1626)
+* Why C++ namespaces are bad [Jai](https://youtu.be/3TwEaRZ4H3w?t=3065)
