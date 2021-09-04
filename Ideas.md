@@ -20,16 +20,18 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 # Interesting Articles/Videos
 
+* [Programming Languages Subreddit](https://www.reddit.com/r/ProgrammingLanguages)
 * [Mike Acton "Data-Oriented Design and C++"](https://www.youtube.com/watch?v=rX0ItVEVjHc)
 * [Jonathan Blow "Discussion: Making Programming Language Parsers"](https://www.youtube.com/watch?v=MnctEW1oL-E)
 * [Chandler Carruth, "Optimizing the Emergent Structures of C++"](http://youtube.com/watch?v=eR34r7HOU14)
+* [Andrew Kelley, Zig Overview](https://www.youtube.com/watch?v=Gv2I7qTux7g)
 
 # Tasks
 
 ## Features
 
-* Function types
 * "type" type
+* Function types
 * New struct definition syntax
 * New function definition syntax
 * Optional
@@ -791,3 +793,5 @@ I like `start` as the keyword, but that could be a common variable name.
 * `try` to return errors [Zig](https://youtu.be/Gv2I7qTux7g?t=1443)
 * `catch unreachable` [Zig](https://youtu.be/Gv2I7qTux7g?t=1626)
 * Why C++ namespaces are bad [Jai](https://youtu.be/3TwEaRZ4H3w?t=3065)
+* `inline while` [Zig](https://ziglang.org/documentation/0.8.0/#inline-while)
+* Function parameters [Zig](https://ziglang.org/documentation/0.8.0/#Pass-by-value-Parameters)
