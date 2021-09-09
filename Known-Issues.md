@@ -28,6 +28,8 @@ var err i8 = -128;
 A nested scope currently requires a semicolon at the end.
 This should not be necessary.
 
+Solution: Don't allow a block expression to be at the beginning of a statement.
+
 ## Some syntax tree nodes should not be expressions
 
 * break
@@ -48,3 +50,5 @@ fun error(a i32, p &i32)
     *p = a;
 }
 ```
+
+Solution: Don't allow a branch expression to be at the beginning of a statement.

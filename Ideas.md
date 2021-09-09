@@ -30,7 +30,8 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Features
 
-* "type" type
+* Change array type from `[i32]` to `[]i32`
+* `type` type
 * Function types
 * New struct definition syntax
 * New function definition syntax
@@ -42,7 +43,7 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 * Enums
 * Floating-point numbers
 * For loop pointer iterator?
-* "trusted"
+* `trusted`
 * Add "methods"
 
 ## Cleanup
@@ -50,12 +51,21 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 * Create TypeRegistry class
 * Consolidate objects into CompilerContext class
 * Assignment operators should not be binary expressions
-* Use 'void' instead of 'UnitType'?
+* Use 'void' instead of 'UnitType' in LLVM IR?
 * Const x = z != 0 && y / z == 2;
 * Allow constants to be declared in any order?
 * Print global constants in CHeaderPrinter?
 
 # Types
+
+## Integer Literal Type Inference
+
+Disallow type inference for integer literals:
+```
+var a i32 = 123; # This is OK
+var b = a;       # This is OK
+var c = 123;     # This should be an error
+```
 
 ## Floats
 
