@@ -48,13 +48,26 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Cleanup
 
-* Create TypeRegistry class
+* Create TypeRegistry class?
 * Consolidate objects into CompilerContext class
 * Assignment operators should not be binary expressions
 * Use 'void' instead of 'UnitType' in LLVM IR?
 * Const x = z != 0 && y / z == 2;
 * Allow constants to be declared in any order?
 * Print global constants in CHeaderPrinter?
+
+# Compiler Options
+
+Create verb commands for the compiler similar to git. Ideas:
+
+* `build` - Compile
+* `complete` - Auto-complete for shells
+* `doc` - Build documentation
+* `help` - Print help for commands
+* `init` - Initialize a new project
+* `run` - Build and run the executable (maybe make this a sub-option to `build` like in the Zig compiler)
+* `test` - Run tests
+* `version` - Print the version
 
 # Types
 
@@ -85,13 +98,13 @@ Tasks:
 * new types: `f32` and `f64`
 * C header
 * debug info
-* source gen
 * operator: `=`
 * unary op: `-`
 * bin ops: `+`, `-`, `*`, `/`, `==`, `!=`, `<`, `<=`, `>`, `>=`
 * ops: `+=`, `-=`, `*=`, `/=`
 * explicit cast
 * literals
+* source gen
 * constants
 * implicit cast
 * tests
@@ -561,13 +574,13 @@ Maybe it would be better to have a standard library function to do this.
 Make function definition more consistent with variable definition:
 ```
 # without type
-add ::= fun(x i32, y i32) i32
+const add = fun(x i32, y i32) i32
 {
     x + y
 }
 
 # with type
-add fun(x i32, y i32) i32 ::= fun(x i32, y i32) i32
+const add fun(x i32, y i32) i32 = fun(x i32, y i32) i32
 {
     x + y
 }
@@ -683,9 +696,33 @@ trusted
 }
 ```
 
-4. Uninitialized arrays
+4. Uninitialized variables
+```
+var x i32 = trusted;
+```
+
+It seems a little odd to use `trusted` here.
+Maybe `undef` would be better?
+
+5. Uninitialized arrays
 ```
 var array [i32] = [1_024; trusted];
+```
+
+6. Setting string members
+```
+fun f(chars []u8) str
+{
+    trusted
+    {
+        var s str = trusted;
+
+        s.Data = chars;
+        s.Size = chars.Size;
+
+        return s;
+    }
+}
 ```
 
 # Attributes
