@@ -169,6 +169,13 @@ Functions in C libraries may also be called by providing an `extern` function de
 extern fun myCFunction(x i32) i32;
 ```
 
+Function types start with the `fun` keyword followed by
+an optional list of parameters in parenthesis and the return type.
+For example, a function pointer variable can be defined like so:
+```
+var funPtr fun(a i32, b i32) i32 = add;
+```
+
 # Branches
 
 Branches are created using the `if` and `else` keywords.
