@@ -30,7 +30,6 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Features
 
-* Change array type from `[i32]` to `[]i32`
 * `type` type
 * New struct definition syntax
 * New function definition syntax
@@ -339,8 +338,8 @@ Arrays will be passed by reference.
 I need to come up with a syntax to denote passing mutable vs. immutable references.
 Ideas:
 ```
-fun f1(a [u64]) { } # immutable
-fun f2(a mut [u64]) { } # mutable?
+fun f1(a []u64) { } # immutable
+fun f2(a mut []u64) { } # mutable?
 ```
 
 What should be the syntax for multi-dimensional arrays?
@@ -705,7 +704,7 @@ Maybe `undef` would be better?
 
 5. Uninitialized arrays
 ```
-var array [i32] = [1_024; trusted];
+var array []i32 = [1_024; trusted];
 ```
 
 6. Setting string members

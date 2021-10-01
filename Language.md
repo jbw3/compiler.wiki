@@ -88,7 +88,7 @@ const n1 i32 = 10;
 const n2 = n1 * 2;
 const b bool = true;
 const s = "abc";
-const a1 [i32] = [n1, n2, 30, 40, 50];
+const a1 []i32 = [n1, n2, 30, 40, 50];
 const a2 = a1[1..3];
 ```
 
@@ -272,7 +272,7 @@ for i u32 in 0..3
 
 `for` loops can also be used to iterate over arrays:
 ```
-var array [i32] = [10, 20, 30];
+var array []i32 = [10, 20, 30];
 for x in array
 {
     # ...
@@ -281,7 +281,7 @@ for x in array
 
 An index variable can also be added to a `for` loop:
 ```
-var array [i32] = [10, 20, 30];
+var array []i32 = [10, 20, 30];
 for x, i in array
 {
     # x will be 10, 20, 30
@@ -369,18 +369,18 @@ ptr.x += 3;
 
 # Arrays
 
-An array type is created by enclosing the array element type in square brackets (`[` and `]`).
-For example, `[i32]` is an array of `i32` integers.
+An array type is created by prepending the array element type with square brackets (`[]`).
+For example, `[]i32` is an array of `i32` integers.
 
 Arrays are initialized in one of two ways: a multi-value expression or a size-value expression.
 ```
-var a1 [i32] = [10, 20, 30]; # 3-element multi-value expression with initial values 10, 20, and 30
-var a2 [i32] = [5; 0]; # 5-element size-value expression with initial values of 0
+var a1 []i32 = [10, 20, 30]; # 3-element multi-value expression with initial values 10, 20, and 30
+var a2 []i32 = [5; 0]; # 5-element size-value expression with initial values of 0
 ```
 
 The number of elements in an array can be accessed with the `Size` property which has the type `usize`.
 ```
-var a1 [i32] = [100; 0];
+var a1 []i32 = [100; 0];
 var len usize = a1.Length; # len will be 100
 ```
 
