@@ -32,16 +32,15 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 * Change array type from `[i32]` to `[]i32`
 * `type` type
-* Function types
 * New struct definition syntax
 * New function definition syntax
+* Floating-point numbers
 * Optional
 * Attributes
 * Function overloading
 * Default function arguments
 * Named function arguments
 * Enums
-* Floating-point numbers
 * For loop pointer iterator?
 * `trusted`
 * Add "methods"
