@@ -48,6 +48,7 @@ Variables are declared using the `var` keyword followed by the variable name.
 They must be defined when they are declared.
 The variable's type may optionally follow its name.
 Otherwise, the type will be inferred from the expression being assigned.
+Note that the type must be specified when assigning an integer literal.
 ```
 var <name> [type] = <expression>;
 ```
@@ -65,6 +66,7 @@ Constants are declared using the `const` keyword followed by the constant name.
 They must be defined when they are declared.
 The constant's type may optionally follow its name.
 Otherwise, the type will be inferred from the expression being assigned.
+Note that the type must be specified when assigning an integer literal.
 ```
 const <name> [type] = <expression>;
 ```
@@ -245,10 +247,11 @@ Notes:
 For loops are created with the `for` and `in` keywords.
 The iterator type can be explicitly specified.
 Otherwise, it will be inferred from the iterable expression.
+Note that the type must be specified when assigning a range or array of integer literals.
 
 `for` loop (closed interval range):
 ```
-for i in 0..3
+for i i32 in 0..3
 {
     # i is 0, 1, 2, and 3
 }
@@ -256,17 +259,9 @@ for i in 0..3
 
 `for` loop (half-open interval range):
 ```
-for i in 0..<3
+for i i32 in 0..<3
 {
     # i is 0, 1, and 2
-}
-```
-
-`for` loop with explicitly specified iterator type:
-```
-for i u32 in 0..3
-{
-    # ...
 }
 ```
 
@@ -394,7 +389,7 @@ a1[4] = 123; # set element at index 4 to 123
 Arrays may be sliced with the subscript operator (`[]`) and a range.
 A slice is, itself, an array.
 ```
-var a1 = [0, 1, 2, 3, 4];
+var a1 []i32 = [0, 1, 2, 3, 4];
 var a2 = a1[1..<3]; # a2 = [1, 2]
 var a3 = a1[1..3];  # a3 = [1, 2, 3]
 ```
