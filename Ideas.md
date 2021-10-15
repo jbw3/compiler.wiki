@@ -2,6 +2,7 @@
 
 Some interesting languages to get ideas from:
 * [Astro](https://github.com/astrolang/astro)
+* [Ballerina](https://ballerina.io)
 * [Beef](https://www.beeflang.org)
 * [Crystal](https://crystal-lang.org)
 * [D](https://tour.dlang.org)
