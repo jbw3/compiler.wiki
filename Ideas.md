@@ -68,6 +68,11 @@ Create verb commands for the compiler similar to git. Ideas:
 * `test` - Run tests
 * `version` - Print the version
 
+`build` and/or `run` should have an option to compile a program and run it:
+```
+wip run -c 'print("Hi!");'
+```
+
 # Types
 
 ## Integer Literal Type Inference
