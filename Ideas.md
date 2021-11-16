@@ -44,11 +44,11 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 * For loop pointer iterator?
 * `trusted`
 * Add "methods"
+* Don't require `var` (and `const`?) to be defined when declared
 
 ## Cleanup
 
 * Create TypeRegistry class?
-* Consolidate objects into CompilerContext class
 * Assignment operators should not be binary expressions
 * Use 'void' instead of 'UnitType' in LLVM IR?
 * Const x = z != 0 && y / z == 2;
