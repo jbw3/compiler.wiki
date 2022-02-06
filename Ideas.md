@@ -31,10 +31,9 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Features
 
-* `type` type
+* Floating-point numbers
 * New struct definition syntax
 * New function definition syntax
-* Floating-point numbers
 * Optional
 * Attributes
 * Function overloading

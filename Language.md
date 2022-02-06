@@ -435,8 +435,9 @@ Casting rules:
 * `isize` - Signed pointer-size integer type
 * `return` - Return from a function
 * `str` - String literal type
-* `true` - Boolean true literal
 * `struct` - Struct definition
+* `true` - Boolean true literal
+* `type` - Type type
 * `u8` - Unsigned 8-bit integer type
 * `u16` - Unsigned 16-bit integer type
 * `u32` - Unsigned 32-bit integer type
