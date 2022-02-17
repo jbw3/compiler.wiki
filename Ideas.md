@@ -47,12 +47,11 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Cleanup
 
-* Create TypeRegistry class?
+* Allow global constants to be declared in any order
 * Assignment operators should not be binary expressions
-* Use 'void' instead of 'UnitType' in LLVM IR?
 * Const x = z != 0 && y / z == 2;
-* Allow constants to be declared in any order?
 * Print global constants in CHeaderPrinter?
+* Use 'void' instead of 'UnitType' in LLVM IR?
 
 # Compiler Options
 
@@ -73,15 +72,6 @@ wip run -c 'print("Hi!");'
 ```
 
 # Types
-
-## Integer Literal Type Inference
-
-Disallow type inference for integer literals:
-```
-var a i32 = 123; # This is OK
-var b = a;       # This is OK
-var c = 123;     # This should be an error
-```
 
 ## Floats
 
@@ -119,13 +109,6 @@ Questions:
 * Should integers implicitly cast to floats?
 * Should `f32` literals have to have an `f` suffix (e.g. `1.23f`)?
 * Should `cast(bool, -0.0)` return `false`?
-
-## Type Expressions
-
-Add a `type` type and make types expressions.
-```
-const IntPtr type = &i32;
-```
 
 ## Structs
 
@@ -820,7 +803,6 @@ I like `start` as the keyword, but that could be a common variable name.
 * Option to init arrays [Jai](https://www.youtube.com/watch?v=-UPFH0eWHEI&list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&index=5&t=12s)
 * Add `int` and `uint`
 * Set size of array index? [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=1868)
-* `for` loop iterate over value and index: [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2209)
 * `for` loop iterate by pointer: [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2255)
 * Loop non-local `break`/`continue` by specifying iterator [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2579)
 * Enums [Jai](https://youtu.be/-UPFH0eWHEI?list=PLmV5I2fxaiCKfxMBrNsU1kgKJXD3PkyxO&t=2681)
