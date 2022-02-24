@@ -135,6 +135,29 @@ var s = MyStruct
 );
 ```
 
+### Layout
+
+Add an attribute to allow users to specify the layout of struct members:
+```
+@Layout("Packed")
+struct S
+{
+    a i32,
+    b bool,
+    c f64,
+    d bool,
+}
+```
+
+Options for struct layout:
+* Smallest (default) - Members are laid out to make the struct's memory footprint as small as possible
+* Manual - Members are laid out in the order specified in the struct definition and aligned
+* Packed - Members are laid out in the order specified in the struct definition but are not aligned
+
+Questions:
+* For the "Smallest" option, should bools be combined into a bitfield?
+* Should nested struct members be re-arranged inside the parent struct?
+
 ### Using
 
 Use `using` to directly access nested struct members:
