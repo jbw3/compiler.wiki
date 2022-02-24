@@ -770,6 +770,8 @@ Potential builtin attributes:
 Creates a `toString()` function for the marked struct
 * `Deprecated(message str)`:
 Marks a function/struct as deprecated and prints a compiler warning if it's used
+* `Layout(layoutType str)`:
+See description [here](https://github.com/jbw3/compiler/wiki/Ideas#layout)
 * `Test(name str)`:
 Marks a function as an automated test (unit test, regression test, etc.)
 
