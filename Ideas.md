@@ -52,6 +52,7 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 * Const x = z != 0 && y / z == 2;
 * Print global constants in CHeaderPrinter?
 * Use 'void' instead of 'UnitType' in LLVM IR?
+* Should integers implicitly cast to floats?
 
 # Compiler Options
 
@@ -72,43 +73,6 @@ wip run -c 'print("Hi!");'
 ```
 
 # Types
-
-## Floats
-
-Types: `f32` (single precision) and `f64` (double precision).
-
-Unary op: `-` \
-Binary ops: `=`, `+`, `-`, `*`, `/`, `==`, `!=`, `<`, `>`, `<=`, `>=`, `+=`, `-=`, `*=`, `/=`
-
-Casting rules:
-* Boolean to a float results in `0` if the boolean is `false`, otherwise `1`
-* Float to a boolean results in `false` if the float is `0`, otherwise `true`
-* Float to integer: truncate
-* Float to larger float: resize
-* Float to smaller float: truncate
-
-Tasks:
-* new types: `f32` and `f64`
-* C header
-* debug info
-* operator: `=`
-* unary op: `-`
-* bin ops: `+`, `-`, `*`, `/`, `==`, `!=`, `<`, `<=`, `>`, `>=`
-* ops: `+=`, `-=`, `*=`, `/=`
-* explicit cast
-* literals
-* source gen
-* constants
-* implicit cast
-* tests
-* syntax highlighting
-* docs
-
-Questions:
-* Should `f32` implicitly cast to `f64`?
-* Should integers implicitly cast to floats?
-* Should `f32` literals have to have an `f` suffix (e.g. `1.23f`)?
-* Should `cast(bool, -0.0)` return `false`?
 
 ## Structs
 

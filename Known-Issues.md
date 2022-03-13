@@ -40,3 +40,10 @@ const SPtr = &S;
 # This will not compile
 var s = StructTypes[0] { };
 ```
+
+## LLVM folds constants differently than the compiler
+Evaluate constants instead of generating IR
+```
+# This prints 0 instead of -46
+printi(cast(i8, 1234.0));
+```

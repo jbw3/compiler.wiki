@@ -42,6 +42,19 @@ Examples:
 0x1234_abcd
 ```
 
+# Floating-point Literals
+
+Floating-point literals can be specified by using a decimal point (`.`), an exponent (after `e`), or both.
+An underscore (`_`) may be used as a separator.
+
+Examples:
+```
+1.23
+2e-8
+1_234.567_890
+1e1_000
+```
+
 # Variables
 
 Variables are declared using the `var` keyword followed by the variable name.
@@ -406,12 +419,18 @@ var y i8 = cast(i8, x);
 
 Casting rules:
 * Boolean to an integer results in `0` if the boolean is `false`, otherwise `1`
+* Boolean to a float results in `0.0` if the boolean is `false`, otherwise `1.0`
 * Integer to a boolean results in `false` if the integer is `0`, otherwise `true`
 * Integer to a larger integer:
     * If expression is signed: sign extension
     * If expression is unsigned: zero extension
 * Integer to a smaller integer: truncate
 * Integer to another integer of the same size: no change
+* Integer to float: truncate if necessary
+* Float to a boolean results in `false` if the float is `0.0` or `-0.0`, otherwise `true`
+* Float to integer: truncate
+* Float to larger float: resize
+* Float to smaller float: truncate
 
 # Keywords
 
@@ -423,6 +442,8 @@ Casting rules:
 * `elif` - Start of else-if block
 * `else` - Start of else block
 * `extern` - External function declaration
+* `f32` - 32-bit floating-point type
+* `f64` - 64-bit floating-point type
 * `false` - Boolean false literal
 * `for` - Start of for loop
 * `fun` - Function definition
