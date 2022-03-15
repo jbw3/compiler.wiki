@@ -31,8 +31,8 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Features
 
-* Floating-point numbers
 * New struct definition syntax
+* `trusted`
 * New function definition syntax
 * Optional
 * Attributes
@@ -41,7 +41,6 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 * Named function arguments
 * Enums
 * For loop pointer iterator?
-* `trusted`
 * Add "methods"
 * Don't require `var` (and `const`?) to be defined when declared
 
@@ -163,6 +162,18 @@ struct IPv4
         s Address,
     }
 }
+```
+
+## Unions
+
+Use enum to designate which member is active like [Zig](https://ziglang.org/documentation/master/#Tagged-union).
+
+```
+const U = union
+{
+    i i32,
+    f f64,
+};
 ```
 
 ## Optional
