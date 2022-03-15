@@ -459,7 +459,7 @@ match x
 {
     1: "a",
     2: "b",
-    _: "x",
+    else: "x",
 }
 ```
 
@@ -467,12 +467,12 @@ Multiple values:
 ```
 match x
 {
-             1: 10, # match 1
-          2, 3: 20, # match 2 or 3
+              1: 10, # match 1
+           2, 3: 20, # match 2 or 3
           5..<8: 30, # match 5, 6, or 7
-       10..13: 40, # match 10, 11, 12, or 13
+         10..13: 40, # match 10, 11, 12, or 13
     20, 30..<33: 50, # match 20, 30, 31, or 32
-             _:  0,
+           else:  0,
 }
 ```
 
@@ -525,20 +525,6 @@ Support chaining comparisons like
 and
 [Julia](https://docs.julialang.org/en/v1/manual/mathematical-operations/index.html#Chaining-comparisons-1).
 For example, `x < y < z` would be similar to `(x < y) && (y < z)` except that `y` would only be evaluated once.
-
-## Approximately equal operator
-
-I had an idea for an "approximately equal" operator.
-The main use case would be for comparing floating-point numbers to see if they are close to being equal within some small value (usually denoted epsilon).
-The intent is to replace expressions like `fabs(x - y) < 0.001` that are common in C.
-The thing that would make this operator slightly odd is that it would need 3 operators:
-the two numbers being compared and the epsilon.
-I'm thinking the syntax would somewhat resemble C's ternary operator:
-```
-x ~= y : 0.001
-```
-I'm not sure if this is cool or just awkward.
-Maybe it would be better to have a standard library function to do this.
 
 # Functions
 
