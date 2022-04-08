@@ -32,6 +32,7 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 ## Features
 
 * New struct definition syntax
+* Cast ints to pointers
 * `trusted`
 * New function definition syntax
 * Optional
