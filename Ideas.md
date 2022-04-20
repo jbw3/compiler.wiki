@@ -49,7 +49,7 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 * Allow global constants to be declared in any order
 * Assignment operators should not be binary expressions
-* Const x = z != 0 && y / z == 2;
+* Const `x = z != 0 && y / z == 2;`
 * Print global constants in CHeaderPrinter?
 * Use 'void' instead of 'UnitType' in LLVM IR?
 * Should integers implicitly cast to floats?
@@ -103,14 +103,13 @@ var s = MyStruct
 
 Add an attribute to allow users to specify the layout of struct members:
 ```
-@Layout("Packed")
-struct S
+const S = struct @Layout("Packed")
 {
     a i32,
     b bool,
     c f64,
     d bool,
-}
+};
 ```
 
 Options for struct layout:
@@ -126,23 +125,22 @@ Questions:
 
 Use `using` to directly access nested struct members:
 ```
-struct A
+const A = struct
 {
     x i32,
-}
+};
 
-struct B
+const B = struct
 {
     a using A,
     y i32,
-}
+};
 
 var b1 = B { x: 1, y: 2 };
 var b2 = B { a: A { x: 1 }, y: 2 };
 
 b1.x += 2;
 b1.a.x += 2;
-
 ```
 
 ### Views
@@ -152,9 +150,9 @@ All members in a view must have the same size.
 
 Syntax idea:
 ```
-struct Address { a u8, b u8, c u8, d u8, }
+const Address = struct { a u8, b u8, c u8, d u8, };
 
-struct IPv4
+const IPv4 = struct
 {
     view
     {
@@ -162,7 +160,7 @@ struct IPv4
         a []u8,
         s Address,
     }
-}
+};
 ```
 
 ## Unions
@@ -236,11 +234,11 @@ A struct method can be any function where the first parameter is a pointer
 Can be called on pointers or values.
 
 ```
-struct S
+const S = struct
 {
     a i32,
     b i32,
-}
+};
 
 fun add(self &S, c i32) &S
 {
@@ -305,14 +303,14 @@ Support adding the type to the literal?
 Enum values start at 0 and increment by one unless explicitly set with the `=` (or `:`?) operator.
 
 ```
-enum Animal
+const Animal = enum
 {
     Chicken, # = 0
     Cow = 5,
     Dog, # = 6
     Platypus = 12,
     Zebra = 7,
-}
+};
 ```
 
 # Arrays
@@ -586,7 +584,7 @@ fun test(a i32, b i32, c bool) i32
     # ...
 }
 
-test(10, c: false, b: 42);
+test(10, c = false, b = 42);
 ```
 
 Should `:` be used (like C#) or `=` (like Python)?
@@ -610,13 +608,13 @@ test(b = true);
 
 Ideas for variadic function syntax:
 ```
-fun option1(param1 i32, param2 i32, params... i32);
+fun option1(param1 i32, param2 i32, params... []i32); # I prefer this one
 
-fun option2(param1 i32, param2 i32, params... []i32);
+fun option2(param1 i32, param2 i32, params... i32);
 
-fun option3(param1 i32, param2 i32, params i32...);
+fun option3(param1 i32, param2 i32, params []i32...);
 
-fun option4(param1 i32, param2 i32, params []i32...);
+fun option4(param1 i32, param2 i32, params i32...);
 ```
 
 # Trusted
@@ -709,14 +707,14 @@ fun old_function() { }
 
 @XmlSerializable
 @JsonSerializable
-struct MyStruct
+const MyStruct = struct
 {
     x i32,
     y bool,
 
     @NoSerialize
     z str,
-}
+};
 ```
 
 How should attributes be declared?
@@ -812,5 +810,5 @@ I like `start` as the keyword, but that could be a common variable name.
 * `try` to return errors [Zig](https://youtu.be/Gv2I7qTux7g?t=1443)
 * `catch unreachable` [Zig](https://youtu.be/Gv2I7qTux7g?t=1626)
 * Why C++ namespaces are bad [Jai](https://youtu.be/3TwEaRZ4H3w?t=3065)
-* `inline while` [Zig](https://ziglang.org/documentation/0.8.0/#inline-while)
-* Function parameters [Zig](https://ziglang.org/documentation/0.8.0/#Pass-by-value-Parameters)
+* `inline while` [Zig](https://ziglang.org/documentation/0.9.1/#inline-while)
+* Function parameters [Zig](https://ziglang.org/documentation/0.9.1/#Pass-by-value-Parameters)
