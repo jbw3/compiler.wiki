@@ -183,23 +183,23 @@ const U = union
 Create an optional type from any type by prepending `?`.
 ```
 var int1 ?i32 = 123;
-var int2 ?i32 = None(i32);
+var int2 ?i32 = none;
 var string ?str = "";
 ```
 
-What should be the syntax for `None`?
+What should be the syntax for `none`?
 Options:
-* `None`
-* `None(i32)`
-* `None'i32'`
-* `?i32.None`
+* `none`
+* `none(i32)`
+* `none'i32'`
+* `?i32.none`
 
 Optional type properties:
 * `HasValue` - Boolean for whether or not a value exists
 * `Value` - Get the value if one exists; otherwise, aborts
 
 The `?.` operator returns the member value as an optional if the left-hand operand
-is not `None`; otherwise, it returns `None`.
+is not `none`; otherwise, it returns `none`.
 ```
 fun getName(person ?&Person) ?str
 {
@@ -207,7 +207,7 @@ fun getName(person ?&Person) ?str
 }
 ```
 
-The `??` operator returns the left-hand operand if it is not `None`;
+The `??` operator returns the left-hand operand if it is not `none`;
 otherwise, it returns the right-hand operand.
 ```
 fun numOrZero(num ?i32) i32
