@@ -119,6 +119,7 @@ Options for struct layout:
 
 Questions:
 * For the "Smallest" option, should bools be combined into a bitfield?
+  How will taking the address of a bool member be handled?
 * Should nested struct members be re-arranged inside the parent struct?
 
 ### Using
