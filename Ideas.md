@@ -123,6 +123,7 @@ Questions:
 * For the "Smallest" option, should bools be combined into a bitfield?
   How will taking the address of a bool member be handled?
 * Should nested struct members be re-arranged inside the parent struct?
+* Should there be an option to pack bits into a bit field?
 
 ### Using
 
@@ -737,6 +738,81 @@ Marks a function/struct as deprecated and prints a compiler warning if it's used
 See description [here](https://github.com/jbw3/compiler/wiki/Ideas#layout)
 * `Test(name str)`:
 Marks a function as an automated test (unit test, regression test, etc.)
+
+# Compiler Functions
+
+Maybe should combine this with [Attributes](#attributes).
+
+## `@bitCast(t type, value any) t`
+
+* Cast ints <-> pointers
+* Cast ints <-> floats
+
+Types must be of the same size.
+
+## `@cast(t type, value any) t`
+
+Replace current `cast` with this.
+
+## `@error(message str)`
+
+Trigger a compiler error.
+
+## `@max(values... any) any`
+
+Returns the maximum of the given values.
+
+## `@min(values... any) any`
+
+Returns the minimum of the given values.
+
+## `@rotLeft(value: int) int`
+
+Bit rotate left.
+
+## `@rotRight(value: int) int`
+
+Bit rotate right.
+
+## `@sizeOf(value any) usize`
+
+Return the size in bytes (or bits?) of an identifier, struct member, or type.
+
+## `@sourceInfo() SourceInfo`
+
+The source code info where this function is called.
+Returns the following struct:
+```
+const SourceInfo = struct
+{
+    Filename str,
+    Line usize,
+};
+```
+
+## `@typeInfo(t type) TypeInfo`
+
+Called on a type and returns the following struct:
+```
+const TypeInfo = struct
+{
+    Name str,
+    Size usize, # size in bytes
+    IsInt bool,
+    IsSignedInt bool,
+    IsUnsignedInt bool,
+    IsFloat bool,
+    IsPointer bool,
+    IsStruct bool,
+    IsArray bool,
+    InnerType ?type,
+};
+```
+
+## `@typeOf(value any) type`
+
+Return the type of an expression.
+Should there be an restrictions on what kind of expression this can be called on?
 
 # Namespaces
 
