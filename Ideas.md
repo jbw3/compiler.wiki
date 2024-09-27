@@ -739,9 +739,18 @@ See description [here](https://github.com/jbw3/compiler/wiki/Ideas#layout)
 * `Test(name str)`:
 Marks a function as an automated test (unit test, regression test, etc.)
 
-# Compiler Functions
+# Built-In Functions
 
 Maybe should combine this with [Attributes](#attributes).
+
+## `@abs(n int|float)`
+
+Absolute value of int or float.
+
+## `@assert(value bool, message str)`
+
+Run-time assert that `value` is `true`.
+Otherwise, print `message` and abort.
 
 ## `@bitCast(t type, value any) t`
 
@@ -753,6 +762,11 @@ Types must be of the same size.
 ## `@cast(t type, value any) t`
 
 Replace current `cast` with this.
+
+## `@compileAssert(value bool, message str)`
+
+Compile-time assert that `value` is `true`.
+Otherwise, print `message` and abort compiling.
 
 ## `@error(message str)`
 
@@ -766,11 +780,19 @@ Returns the maximum of the given values.
 
 Returns the minimum of the given values.
 
-## `@rotLeft(value: int) int`
+## `@ones(t type) int`
+
+Returns a value of all ones for the given integer type.
+
+## `@popCount(value int) int`
+
+Returns the population count (number of 1s) in the given int.
+
+## `@rotLeft(value int) int`
 
 Bit rotate left.
 
-## `@rotRight(value: int) int`
+## `@rotRight(value int) int`
 
 Bit rotate right.
 
