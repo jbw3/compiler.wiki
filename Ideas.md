@@ -743,7 +743,7 @@ Marks a function as an automated test (unit test, regression test, etc.)
 
 Maybe should combine this with [Attributes](#attributes).
 
-## `@abs(n int|float)`
+## `@abs(n int|float) int|float`
 
 Absolute value of int or float.
 
@@ -756,6 +756,7 @@ Otherwise, print `message` and abort.
 
 * Cast ints <-> pointers
 * Cast ints <-> floats
+* Cast ints <-> ints
 
 Types must be of the same size.
 
@@ -811,6 +812,22 @@ const SourceInfo = struct
     Line usize,
 };
 ```
+
+## `@sqrt(n float) float`
+
+Calculates the square root of a float.
+
+## `@sin(n float) float`
+
+Calculates the sine of a float.
+
+## `@cos(n float) float`
+
+Calculates the cosine of a float.
+
+## `@tan(n float) float`
+
+Calculates the tangent of a float.
 
 ## `@typeInfo(t type) TypeInfo`
 
