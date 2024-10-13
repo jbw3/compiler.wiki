@@ -34,11 +34,11 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 ## Features
 
 * New struct definition syntax
+* Built-in functions
 * Cast ints to pointers
+* Optional
 * `trusted`
 * New function definition syntax
-* Optional
-* Attributes
 * Function overloading
 * Default function arguments
 * Named function arguments
@@ -698,61 +698,87 @@ fun f(chars []u8) str
 }
 ```
 
-# Attributes
+# Built-In Functions
 
-Attributes start with `@` followed by a valid identifier and optionally
-parenthesis and arguments.
-Attributes can precede functions, structs, or struct members.
-Multiple attributes may be specified.
+Built-in functions start with `@`.
+
+Built-in functions can precede functions, structs, or struct members.
+
+Should we have a way for users to write built-in functions?
 
 ```
-@Deprecated("Do not use this!")
-fun old_function() { }
-
-@XmlSerializable
-@JsonSerializable
 const MyStruct = struct
+@XmlSerializable()
+@JsonSerializable()
 {
     x i32,
     y bool,
 
-    @NoSerialize
+    @NoSerialize()
     z str,
 };
 ```
 
-How should attributes be declared?
-Options:
-```
-attribute @Deprecated(message str)
-att @Deprecated(message str)
-def @Deprecated(message str)
-```
+## Math
 
-Potential builtin attributes:
-* `Debug`:
-Creates a `toString()` function for the marked struct
-* `Deprecated(message str)`:
-Marks a function/struct as deprecated and prints a compiler warning if it's used
-* `Layout(layoutType str)`:
-See description [here](https://github.com/jbw3/compiler/wiki/Ideas#layout)
-* `Test(name str)`:
-Marks a function as an automated test (unit test, regression test, etc.)
-
-# Built-In Functions
-
-Maybe should combine this with [Attributes](#attributes).
-
-## `@abs(n int|float) int|float`
+### `@abs(n int|float) int|float`
 
 Absolute value of int or float.
 
-## `@assert(value bool, message str)`
+### `@max(values... any) any`
+
+Returns the maximum of the given values.
+
+### `@min(values... any) any`
+
+Returns the minimum of the given values.
+
+### `@sqrt(n float) float`
+
+Calculates the square root of a float.
+
+### `@pow(n float, e float) float`
+
+Calculate `n` raised to the `e` power.
+
+### `@sin(n float) float`
+
+Calculates the sine of a float.
+
+### `@cos(n float) float`
+
+Calculates the cosine of a float.
+
+### `@tan(n float) float`
+
+Calculates the tangent of a float.
+
+## Bit Manipulation
+
+### `@ones(t type) int`
+
+Returns a value of all ones for the given integer type.
+
+### `@popCount(value int) int`
+
+Returns the population count (number of 1s) in the given int.
+
+### `@rotLeft(value int) int`
+
+Bit rotate left.
+
+### `@rotRight(value int) int`
+
+Bit rotate right.
+
+## Other
+
+### `@assert(value bool, message str)`
 
 Run-time assert that `value` is `true`.
 Otherwise, print `message` and abort.
 
-## `@bitCast(t type, value any) t`
+### `@bitCast(t type, value any) t`
 
 * Cast ints <-> pointers
 * Cast ints <-> floats
@@ -760,48 +786,24 @@ Otherwise, print `message` and abort.
 
 Types must be of the same size.
 
-## `@cast(t type, value any) t`
+### `@cast(t type, value any) t`
 
 Replace current `cast` with this.
 
-## `@compileAssert(value bool, message str)`
+### `@compileAssert(value bool, message str)`
 
 Compile-time assert that `value` is `true`.
 Otherwise, print `message` and abort compiling.
 
-## `@error(message str)`
+### `@error(message str)`
 
 Trigger a compiler error.
 
-## `@max(values... any) any`
-
-Returns the maximum of the given values.
-
-## `@min(values... any) any`
-
-Returns the minimum of the given values.
-
-## `@ones(t type) int`
-
-Returns a value of all ones for the given integer type.
-
-## `@popCount(value int) int`
-
-Returns the population count (number of 1s) in the given int.
-
-## `@rotLeft(value int) int`
-
-Bit rotate left.
-
-## `@rotRight(value int) int`
-
-Bit rotate right.
-
-## `@sizeOf(value any) usize`
+### `@sizeOf(value any) usize`
 
 Return the size in bytes (or bits?) of an identifier, struct member, or type.
 
-## `@sourceInfo() SourceInfo`
+### `@sourceInfo() SourceInfo`
 
 The source code info where this function is called.
 Returns the following struct:
@@ -813,23 +815,7 @@ const SourceInfo = struct
 };
 ```
 
-## `@sqrt(n float) float`
-
-Calculates the square root of a float.
-
-## `@sin(n float) float`
-
-Calculates the sine of a float.
-
-## `@cos(n float) float`
-
-Calculates the cosine of a float.
-
-## `@tan(n float) float`
-
-Calculates the tangent of a float.
-
-## `@typeInfo(t type) TypeInfo`
+### `@typeInfo(t type) TypeInfo`
 
 Called on a type and returns the following struct:
 ```
@@ -848,10 +834,31 @@ const TypeInfo = struct
 };
 ```
 
-## `@typeOf(value any) type`
+### `@typeOf(value any) type`
 
 Return the type of an expression.
 Should there be an restrictions on what kind of expression this can be called on?
+
+### `@Debug()`
+
+Creates a `ToString()` function for the marked struct.
+
+### `@Deprecated(message str)`
+
+Marks a function/struct as deprecated and prints a compiler warning if it's used.
+
+```
+@Deprecated("Do not use this!")
+fun old_function() { }
+```
+
+### `@Layout(layoutType str)`
+
+See description [here](https://github.com/jbw3/compiler/wiki/Ideas#layout).
+
+### `@Test(name str)`
+
+Marks a function as an automated test (unit test, regression test, etc.).
 
 # Namespaces
 
