@@ -698,28 +698,35 @@ fun f(chars []u8) str
 }
 ```
 
-# Built-In Functions
+# Built-Ins
 
-Built-in functions start with `@`.
-
-Built-in functions can precede functions, structs, or struct members.
+Built-ins start with `@`.
+They can precede functions, structs, or struct members.
 
 Should we have a way for users to write built-in functions?
 
 ```
 const MyStruct = struct
-@XmlSerializable()
-@JsonSerializable()
+@XmlSerializable
+@JsonSerializable
 {
     x i32,
     y bool,
 
-    @NoSerialize()
+    @NoSerialize
     z str,
 };
 ```
 
 ## Math
+
+### `@pi`
+
+The mathematical constant *π* (3.14159...).
+
+### `@e`
+
+The mathematical constant *e* (2.71828...).
 
 ### `@abs(n int|float) int|float`
 
@@ -733,6 +740,10 @@ Returns the maximum of the given values.
 
 Returns the minimum of the given values.
 
+### `@fma(x float, y float, z float) float`
+
+Calculates fused multiply-add (x * y + z).
+
 ### `@sqrt(n float) float`
 
 Calculates the square root of a float.
@@ -740,6 +751,18 @@ Calculates the square root of a float.
 ### `@pow(n float, e float) float`
 
 Calculate `n` raised to the `e` power.
+
+### `@log(n float, base float) float`
+
+Calculate the logarithm of `n` with base `base`.
+
+### `@toDegrees(n float) float`
+
+Converts from radians to degrees.
+
+### `@toRadians(n float) float`
+
+Converts from degrees to radians.
 
 ### `@sin(n float) float`
 
@@ -839,7 +862,7 @@ const TypeInfo = struct
 Return the type of an expression.
 Should there be an restrictions on what kind of expression this can be called on?
 
-### `@Debug()`
+### `@Debug`
 
 Creates a `ToString()` function for the marked struct.
 
