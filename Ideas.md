@@ -118,12 +118,12 @@ const S = struct @Layout("Packed")
 ```
 
 Options for struct layout:
-* Smallest (default) - Members are laid out to make the struct's memory footprint as small as possible
+* SmallAligned (default) - Members are laid out to make the struct's memory footprint as small as possible while still being aligned
 * Manual - Members are laid out in the order specified in the struct definition and aligned
 * Packed - Members are laid out in the order specified in the struct definition but are not aligned
 
 Questions:
-* For the "Smallest" option, should bools be combined into a bitfield?
+* For the "SmallAligned" option, should bools be combined into a bitfield?
   How will taking the address of a bool member be handled?
 * Should nested struct members be re-arranged inside the parent struct?
 * Should there be an option to pack bits into a bit field?
@@ -284,25 +284,6 @@ Do we need anonymous types?
 It seems like tuples have all the functionality of anonymous types and more.
 ```
 var a = { x = 12, y = 13 };
-```
-
-# Integer Literals
-
-Would it be useful to have
-[Base32](https://en.wikipedia.org/wiki/Base32)
-and/or
-[Base64](https://en.wikipedia.org/wiki/Base64)
-literals?
-```
-0tAB27
-0sAbXz
-```
-
-Support adding the type to the literal?
-```
-123i32
-100_i16
-0b_1010_0101_i8
 ```
 
 # Enums
