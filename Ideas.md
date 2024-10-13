@@ -38,18 +38,21 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 * Cast ints to pointers
 * Optional
 * `trusted`
+* Don't require `var` (and `const`?) to be defined when declared
+* Enums
 * New function definition syntax
 * Function overloading
 * Default function arguments
 * Named function arguments
-* Enums
 * For loop pointer iterator?
 * Add "methods"
-* Don't require `var` (and `const`?) to be defined when declared
 
 ## Cleanup
 
 * Allow global constants to be declared in any order
+* Require `()` for `if`/`elif`, `while`, and `for` condition expressions
+* Use `=` instead of `:` for initializing struct members
+* Make function parameters immutable
 * Assignment operators should not be binary expressions
 * Const `x = z != 0 && y / z == 2;`
 * Print global constants in CHeaderPrinter?
