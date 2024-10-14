@@ -760,6 +760,23 @@ Calculates the cosine of a float.
 
 Calculates the tangent of a float.
 
+### `@asin(x float) float`
+
+Calculates the arcsine of `x`.
+
+### `@acos(x float) float`
+
+Calculates the arccosine of `x`.
+
+### `@atan(x float) float`
+
+Calculates the arctangent of `x`.
+
+### `@atan2(y float, x float) float`
+
+Calculates the arctangent of `y` / `x`.
+I might combine this with `@atan()`.
+
 ## Bit Manipulation
 
 ### `@ones(t type) int`
