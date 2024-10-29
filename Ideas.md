@@ -170,6 +170,18 @@ const IPv4 = struct
 };
 ```
 
+### `Self`
+
+Add the `Self` keyword which will be an alias for a struct's type in its definition.
+
+```
+const ListNode = struct
+{
+    prev &Self,
+    next &Self,
+};
+```
+
 ## Unions
 
 Use enum to designate which member is active like [Zig](https://ziglang.org/documentation/master/#Tagged-union).
@@ -855,6 +867,7 @@ const TypeInfo = struct
     IsStruct bool,
     IsArray bool,
     InnerType ?type,
+    InnerTypeInfo ?TypeInfo,
 };
 ```
 
