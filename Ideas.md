@@ -799,13 +799,13 @@ Returns a value of all ones for the given integer type.
 
 Returns the population count (number of 1s) in the given int.
 
-### `@rotLeft(value int) int`
+### `@rotLeft(value int, n int) int`
 
-Bit rotate left.
+Rotate `value` left by `n` bits.
 
-### `@rotRight(value int) int`
+### `@rotRight(value int, n int) int`
 
-Bit rotate right.
+Rotate `value` right by `n` bits.
 
 ## Other
 
