@@ -104,6 +104,18 @@ var s = MyStruct
 );
 ```
 
+*- OR -*
+
+Use `:` after the struct type expression.
+Would this prevent all ambiguous situations?
+```
+var s = MyStruct:
+{
+    name = "Al",
+    age = 32,
+};
+```
+
 ### Layout
 
 Add an attribute to allow users to specify the layout of struct members:
@@ -552,6 +564,18 @@ const add = fun(x i32, y i32) i32
 const add fun(x i32, y i32) i32 = fun(x i32, y i32) i32
 {
     x + y
+}
+```
+
+## Type Syntax
+
+Should I add `->` before the return type?
+Would this prevent ambiguous parsing situations?
+
+```
+fun sum(a i32, b i32) -> i32
+{
+    return a + b;
 }
 ```
 
