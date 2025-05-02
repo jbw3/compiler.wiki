@@ -740,13 +740,17 @@ const MyStruct = struct
 
 ## Math
 
+### `@e`
+
+The mathematical constant *e* (2.71828...).
+
 ### `@pi`
 
 The mathematical constant *π* (3.14159...).
 
-### `@e`
+### `@tau`
 
-The mathematical constant *e* (2.71828...).
+The mathematical constant *τ* (2π or 6.28318...).
 
 ### `@abs(n int|float) int|float`
 
@@ -833,10 +837,10 @@ Rotate `value` right by `n` bits.
 
 ## Other
 
-### `@assert(value bool, message str)`
+### `@assert(value bool, errorMessage str)`
 
 Run-time assert that `value` is `true`.
-Otherwise, print `message` and abort.
+Otherwise, print `errorMessage` and exit.
 
 ### `@bitCast(t type, value any) t`
 
@@ -850,10 +854,10 @@ Types must be of the same size.
 
 Replace current `cast` with this.
 
-### `@compileAssert(value bool, message str)`
+### `@compileAssert(value bool, errorMessage str)`
 
 Compile-time assert that `value` is `true`.
-Otherwise, print `message` and abort compiling.
+Otherwise, causes a compile error and prints `errorMessage`.
 
 ### `@error(message str)`
 
