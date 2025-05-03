@@ -4,6 +4,7 @@ Some interesting languages to get ideas from:
 * [Astro](https://github.com/astrolang/astro)
 * [Ballerina](https://ballerina.io)
 * [Beef](https://www.beeflang.org)
+* [C3](https://c3-lang.org)
 * [Crystal](https://crystal-lang.org)
 * [Cyclone](https://thelanguage.org/wiki/User%20Manual)
 * [D](https://tour.dlang.org)
