@@ -860,6 +860,10 @@ Replace current `cast` with this.
 Compile-time assert that `value` is `true`.
 Otherwise, causes a compile error and prints `errorMessage`.
 
+### `embedFile(filename str) []u8`
+
+Embed a file in the binary.
+
 ### `@error(message str)`
 
 Trigger a compiler error.
