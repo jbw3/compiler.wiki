@@ -321,15 +321,15 @@ A pointer is dereferenced with the `*` operator.
 
 # Structs
 
-Structs are defined with the `struct` keyword followed by the struct name.
+Structs are defined with the `struct` keyword.
 The struct's members are defined in curly braces (`{` and `}`).
 ```
-struct MyStruct
+const MyStruct = struct
 {
     name str,
     x i32,
     y i32,
-}
+};
 ```
 
 Structs are initialized as follows:
@@ -348,19 +348,19 @@ All members must be initialized when initializing a struct.
 Note that structs need not be defined before they are referenced within a file.
 Thus, the following is valid:
 ```
-struct Line
+const Line = struct
 {
     # Point struct is used here...
     p1 Point,
     p2 Point,
-}
+};
 
 # ...but not defined until here
-struct Point
+const Point = struct
 {
     x i32,
     y i32,
-}
+};
 ```
 
 Struct members are accessed with the `.` operator.

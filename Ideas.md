@@ -82,17 +82,6 @@ wip run -c 'print("Hi!");'
 
 ## Structs
 
-### Struct Declaration
-
-Change struct declaration syntax:
-```
-const MyStruct = struct
-{
-    name str,
-    age u8,
-};
-```
-
 ### Initialization
 
 Alternative struct initialization using `(` and `)` instead of `{` and `}`.
