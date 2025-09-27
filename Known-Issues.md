@@ -23,24 +23,6 @@ var a i8 = !200;
 var err i8 = -128;
 ```
 
-## Empty `for` loop will not compile
-```
-for i in r { }
-```
-
-## Struct types cannot be used in global constants
-```
-# This will not compile
-struct S { }
-const SPtr = &S;
-```
-
-## Cannot use a type expression when initializing a struct
-```
-# This will not compile
-var s = StructTypes[0] { };
-```
-
 ## LLVM folds constants differently than the compiler
 Evaluate constants instead of generating IR
 ```
