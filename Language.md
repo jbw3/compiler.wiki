@@ -335,11 +335,11 @@ const MyStruct = struct
 Structs are initialized as follows:
 ```
 var t MyStruct =
-    MyStruct
+    MyStruct:
     {
-        name: "Al",
-        x: 42,
-        y: -17
+        name = "Al",
+        x = 42,
+        y = -17
     };
 ```
 
@@ -365,7 +365,7 @@ const Point = struct
 
 Struct members are accessed with the `.` operator.
 ```
-var point = Point { x: 1, y: 2 };
+var point = Point: { x = 1, y = 2 };
 point.x += 3;
 ```
 

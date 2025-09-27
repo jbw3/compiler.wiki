@@ -82,30 +82,6 @@ wip run -c 'print("Hi!");'
 
 ## Structs
 
-### Initialization
-
-Alternative struct initialization using `(` and `)` instead of `{` and `}`.
-This would prevent ambiguous situations.
-```
-var s = MyStruct
-(
-    name = "Al",
-    age = 32,
-);
-```
-
-*- OR -*
-
-Use `:` after the struct type expression.
-Would this prevent all ambiguous situations?
-```
-var s = MyStruct:
-{
-    name = "Al",
-    age = 32,
-};
-```
-
 ### Layout
 
 Add an attribute to allow users to specify the layout of struct members:
