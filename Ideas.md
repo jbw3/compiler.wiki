@@ -821,7 +821,7 @@ Replace current `cast` with this.
 Compile-time assert that `value` is `true`.
 Otherwise, causes a compile error and prints `errorMessage`.
 
-### `embedFile(filename str) []u8`
+### `@embedFile(filename str) []u8`
 
 Embed a file in the binary.
 
@@ -868,7 +868,7 @@ const TypeInfo = struct
 ### `@typeOf(value any) type`
 
 Return the type of an expression.
-Should there be an restrictions on what kind of expression this can be called on?
+Should there be restrictions on what kind of expression this can be called on?
 
 ### `@Debug`
 
