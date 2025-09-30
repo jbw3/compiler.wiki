@@ -35,17 +35,18 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 ## Features
 
 * Built-in functions
+* `unchecked`
+* Cast ints to pointers
 * Optional
 * Enums
-* `trusted`
-* Cast ints to pointers
+* Default struct member values
+* Default function arguments
+* Named function arguments
 * Don't require `var` (and `const`?) to be defined when declared
 * New function definition syntax
 * Function overloading
-* Default function arguments
-* Named function arguments
-* For loop pointer iterator?
 * Add "methods"
+* For loop pointer iterator?
 
 ## Cleanup
 
@@ -55,6 +56,7 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 * Print global constants in CHeaderPrinter?
 * Use 'void' instead of 'UnitType' in LLVM IR?
 * Should integers implicitly cast to floats?
+* Get rid of scopes being able to return values
 
 # Compiler Options
 
@@ -156,6 +158,33 @@ const ListNode = struct
 };
 ```
 
+### Methods
+
+A struct method can be any function where the first parameter is a pointer
+(or value?) of that type.
+Can be called on pointers or values.
+
+```
+const S = struct
+{
+    a i32,
+    b i32,
+};
+
+fun add(self &S, c i32) &S
+{
+    self.a += c;
+    self.b += c;
+    self
+}
+
+fun test()
+{
+    var s = S { a: 1, b: 2 };
+    s.add(2);
+}
+```
+
 ## Unions
 
 Use enum to designate which member is active like [Zig](https://ziglang.org/documentation/master/#Tagged-union).
@@ -220,33 +249,6 @@ fun numOrZero2(num ?i32) i32
 }
 ```
 
-## Methods
-
-A struct method can be any function where the first parameter is a pointer
-(or value?) of that type.
-Can be called on pointers or values.
-
-```
-const S = struct
-{
-    a i32,
-    b i32,
-};
-
-fun add(self &S, c i32) &S
-{
-    self.a += c;
-    self.b += c;
-    self
-}
-
-fun test()
-{
-    var s = S { a: 1, b: 2 };
-    s.add(2);
-}
-```
-
 ## Tuples
 
 ```
@@ -272,7 +274,7 @@ It seems like tuples have all the functionality of anonymous types and more.
 var a = { x = 12, y = 13 };
 ```
 
-# Enums
+## Enums
 
 Enum values start at 0 and increment by one unless explicitly set with the `=` (or `:`?) operator.
 
@@ -287,7 +289,7 @@ const Animal = enum
 };
 ```
 
-# Arrays
+## Arrays
 
 Should arrays have sizes declared at compile time?
 If so, I should rename what are currently called "arrays" to "slices".
@@ -308,13 +310,13 @@ var a1 [,]i32 = ...; # 2D array
 var a2 [,,]i32 = ...; # 3D array
 ```
 
-# Strings
+## Strings
 
-## Binary Strings
+### Binary Strings
 
 Add binary (ASCII) strings that can be specified with a `b` prefix: `b"abc"`.
 
-## Raw Strings
+### Raw Strings
 
 Add raw strings that can be specified with an `r` prefix and have no escape sequences: `r"C:\path\to\file.txt"`.
 Should raw strings also support multi-line strings?
@@ -361,7 +363,7 @@ raw string
 ```
 ````
 
-## Null escape sequence
+### Null escape sequence
 
 Add `\0` escape sequence for null char?
 ```
@@ -436,8 +438,7 @@ match x
 }
 ```
 
-This one involves less typing, but I would need to figure out how to deconflict
-it with type initialization.
+This one involves less typing, but would I need to figure out how to deconflict it with struct initialization?
 ```
 match x
 {
@@ -462,33 +463,6 @@ match x
 
 # Operators
 
-## Declare and Assign
-
-Potential new declare-and-assign syntax (similar to Go).
-
-Variables:
-```
-x i32 := 123;
-```
-
-Constants:
-```
-x i32 ::= 123;
-```
-
-Does this lead to any ambiguous cases for more complex type names?
-If so, I could use a similar syntax to Jai:
-
-Variables:
-```
-x : i32 = 123;
-```
-
-Constants:
-```
-x : i32 : 123;
-```
-
 ## Modulus vs. Remainder
 
 Should the `%` operator calculate the modulus or the remainder (see [Stack Overflow question](https://stackoverflow.com/questions/13683563/whats-the-difference-between-mod-and-remainder))?
@@ -502,7 +476,7 @@ The `//` operator would be added to denote integer division.
 I think this would make division less error prone and the syntax more explicit.
 However, it's not obvious what type of floating point number should be returned by integer division (single or double precision).
 
-## Chaining comparisons
+## Chaining Comparisons
 
 Support chaining comparisons like
 [Python](https://docs.python.org/3/reference/expressions.html#comparisons)
@@ -603,20 +577,20 @@ fun option3(param1 i32, param2 i32, params []i32...);
 fun option4(param1 i32, param2 i32, params i32...);
 ```
 
-# Trusted
+# Unchecked
 
-Add the `trusted` keyword to enable more error-prone features.
-Ideas for `trusted` features:
+Add the `unchecked` keyword to enable more error-prone features.
+Ideas for `unchecked` features:
 
 1. Calling an `extern` function.
-An `extern` function must be called in a `trusted` block unless `trusted` is added to its declaration
+An `extern` function must be called in a `unchecked` block unless `unchecked` is added to its declaration
 ```
 extern fun e1();
-extern trusted fun e2();
+extern unchecked fun e2();
 
 fun f()
 {
-    trusted
+    unchecked
     {
         e1();
     }
@@ -633,7 +607,7 @@ fun f(p1 &i32) &i32
 {
     var p2 &i32 = p1;
 
-    trusted
+    unchecked
     {
         p2 += 4;
     }
@@ -645,32 +619,32 @@ fun f(p1 &i32) &i32
 3. Casting pointers
 ```
 var p1 &i32 = &x;
-trusted
+unchecked
 {
-    var p2 &i8 = cast(&i8, p1);
+    var p2 &i8 = @bitCast(&i8, p1);
 }
 ```
 
 4. Uninitialized variables
 ```
-var x i32 = trusted;
+var x i32 = unchecked;
 ```
 
-It seems a little odd to use `trusted` here.
+It seems a little odd to use `unchecked` here.
 Maybe `undef` would be better?
 
 5. Uninitialized arrays
 ```
-var array []i32 = [1_024; trusted];
+var array []i32 = [1_024; unchecked];
 ```
 
 6. Setting string members
 ```
 fun f(chars []u8) str
 {
-    trusted
+    unchecked
     {
-        var s str = trusted;
+        var s str = unchecked;
 
         s.Data = chars;
         s.Size = chars.Size;
