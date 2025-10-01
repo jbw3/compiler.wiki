@@ -78,6 +78,30 @@ wip run -c 'print("Hi!");'
 
 # Types
 
+## Ranges
+
+### Name
+
+What should be the type name for ranges?
+Options:
+
+* `HalfOpenRange(i32)` and `ClosedRange(i32)`
+* `Range(i32, RangeType.HalfOpen)` and `Range(i32, RangeType.Closed)`
+* `Range(i32)` and `Range(i32, closed=true)`
+
+### Casting
+
+Should you be able to implicitly cast ranges?
+If so, should you be able to explicitly cast ranges?
+
+```
+var x i8 = 10;
+for i i32 in 1..x
+{
+    # ...
+}
+```
+
 ## Structs
 
 ### Layout
