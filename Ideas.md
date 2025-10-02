@@ -58,7 +58,9 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 * Should integers implicitly cast to floats?
 * Get rid of scopes being able to return values
 
-# Compiler Options
+# Compiler
+
+## Commands
 
 Create verb commands for the compiler similar to git. Ideas:
 
@@ -75,6 +77,54 @@ Create verb commands for the compiler similar to git. Ideas:
 ```
 wip run -c 'print("Hi!");'
 ```
+
+## Build Config
+
+`build.wip`:
+```
+const BuildConfig = struct
+{
+    Name str,
+    Optimize bool,
+    DebugInfo bool,
+    BoundsCheck bool,
+    Custom CustomConfig,
+};
+
+const CustomConfig = struct
+{
+    # Add custom build config here
+};
+
+const BuildConfigs []BuildConfig = [
+    BuildConfig:
+    {
+        Name = "Debug",
+        Optimize = false,
+        DebugInfo = true,
+        BoundsCheck = true,
+        Custom = CustomConfig: { },
+    },
+    BuildConfig:
+    {
+        Name = "Release",
+        Optimize = true,
+        DebugInfo = false,
+        BoundsCheck = false,
+        Custom = CustomConfig: { },
+    },
+    BuildConfig:
+    {
+        Name = "ReleaseSafe",
+        Optimize = true,
+        DebugInfo = false,
+        BoundsCheck = true,
+        Custom = CustomConfig: { },
+    },
+];
+```
+
+The current build config can be accessed by the built-in identifier `@buildConfig`.
 
 # Types
 
