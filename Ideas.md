@@ -750,14 +750,6 @@ const MyStruct = struct
 
 ## Math
 
-### `@e`
-
-The mathematical constant *e* (2.71828...).
-
-### `@pi`
-
-The mathematical constant *π* (3.14159...).
-
 ### `@tau`
 
 The mathematical constant *τ* (2π or 6.28318...).
@@ -859,10 +851,6 @@ Otherwise, print `errorMessage` and exit.
 * Cast ints <-> ints
 
 Types must be of the same size.
-
-### `@cast(t type, value any) t`
-
-Replace current `cast` with this.
 
 ### `@compileAssert(value bool, errorMessage str)`
 

@@ -407,14 +407,28 @@ var a2 = a1[1..<3]; # a2 = [1, 2]
 var a3 = a1[1..3];  # a3 = [1, 2, 3]
 ```
 
-# Casting
+# Built-Ins
 
-Use `cast(<type>, <expression>)` to cast expressions.
+## Math
+
+### `@e`
+
+The mathematical constant *e* (2.71828...).
+
+### `@pi`
+
+The mathematical constant *π* (3.14159...).
+
+## Other
+
+### `@cast(t type, value <bool|int|float>) t`
+
+Cast `value` to type `t`.
 
 Example:
 ```
 var x i32 = 123;
-var y i8 = cast(i8, x);
+var y i8 = @cast(i8, x);
 ```
 
 Casting rules:
