@@ -419,7 +419,18 @@ The mathematical constant *e* (2.71828...).
 
 The mathematical constant *π* (3.14159...).
 
-## Other
+## Casting
+
+### `@bitCast(t type, value <int|float>) t`
+
+Cast `value` to a type `t` of the same size.
+This is useful, for example, to cast a float to its bit representation as an int.
+Only ints and floats may be cast and the value type and cast type must be the same size.
+
+Example:
+```
+var x = @bitCast(u64, @pi);
+```
 
 ### `@cast(t type, value <bool|int|float>) t`
 
