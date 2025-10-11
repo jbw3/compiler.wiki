@@ -67,6 +67,7 @@ Create verb commands for the compiler similar to git. Ideas:
 * `build` - Compile
 * `complete` - Auto-complete for shells
 * `doc` - Build documentation
+* `gen` - Generate tokens, syntax tree, or C header file
 * `help` - Print help for commands
 * `init` - Initialize a new project
 * `run` - Build and run the executable (maybe make this a sub-option to `build` like in the Zig compiler)
@@ -125,6 +126,22 @@ const BuildConfigs []BuildConfig = [
 ```
 
 The current build config can be accessed by the built-in identifier `@buildConfig`.
+
+## Transition
+
+Mapping of old command line options to new options and/or build config:
+
+| Old                   | New                          |
+| --------------------- | ---------------------------- |
+| `-h, --help`          | `wip help` or `wip <cmd> -h` |
+| `--arch <value>`      | `wip build --arch <value>`   |
+| `--color <value>`     | `wip --color <value> <cmd>`  |
+| `-d, --debug-info`    | Build config `DebugInfo`     |
+| `-e, --emit <value>`  | `wip build` and `wip gen`?   |
+| `--no-bounds-check`   | Build config `BoundsCheck`   |
+| `-O <value>`          | Build config `Optimize`      |
+| `-o, --output <file>` | `wip gen`?                   |
+| `-t, --text`          | `wip build` and `wip gen`?   |
 
 # Types
 
