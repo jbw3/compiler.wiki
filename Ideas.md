@@ -844,14 +844,6 @@ Rotate `value` right by `n` bits.
 Run-time assert that `value` is `true`.
 Otherwise, print `errorMessage` and exit.
 
-### `@bitCast(t type, value any) t`
-
-* Cast ints <-> pointers
-* Cast ints <-> floats
-* Cast ints <-> ints
-
-Types must be of the same size.
-
 ### `@compileAssert(value bool, errorMessage str)`
 
 Compile-time assert that `value` is `true`.
