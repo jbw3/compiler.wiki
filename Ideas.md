@@ -172,7 +172,7 @@ for i i32 in 1..x
 
 Add an attribute to allow users to specify the layout of struct members:
 ```
-const S = struct @Layout("Packed")
+const S = struct @layout(@StructLayout.ManualPacked)
 {
     a i32,
     b bool,
@@ -181,10 +181,20 @@ const S = struct @Layout("Packed")
 };
 ```
 
+Built-in enum:
+```
+const StructLayout = enum
+{
+    SmallAligned,
+    ManualAligned,
+    ManualPacked,
+};
+```
+
 Options for struct layout:
 * SmallAligned (default) - Members are laid out to make the struct's memory footprint as small as possible while still being aligned
-* Manual - Members are laid out in the order specified in the struct definition and aligned
-* Packed - Members are laid out in the order specified in the struct definition but are not aligned
+* ManualAligned - Members are laid out in the order specified in the struct definition and aligned
+* ManualPacked - Members are laid out in the order specified in the struct definition but are not aligned
 
 Questions:
 * For the "SmallAligned" option, should bools be combined into a bitfield?
@@ -915,7 +925,7 @@ Marks a function/struct as deprecated and prints a compiler warning if it's used
 fun old_function() { }
 ```
 
-### `@Layout(layoutType str)`
+### `@layout(layoutType @StructLayout)`
 
 See description [here](https://github.com/jbw3/compiler/wiki/Ideas#layout).
 
