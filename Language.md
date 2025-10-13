@@ -457,6 +457,37 @@ Casting rules:
 * Float to larger float: resize
 * Float to smaller float: truncate
 
+### `@intToPtr(t <pointer type>, value <unsigned int>) t`
+
+Cast unsigned int `value` to pointer type `t`.
+This may only be called in an [`unchecked`](#unchecked) block.
+
+Example:
+```
+unchecked
+{
+    var ptr &i32 = @intToPtr(&i32, 0xabcd);
+}
+```
+
+### `@ptrToInt(value <pointer type>) usize`
+
+Cast a pointer to an int.
+
+Example:
+```
+fun f(ptr &i32)
+{
+    var addr usize = @ptrToInt(ptr);
+}
+```
+
+# Unchecked
+
+Use an `unchecked` block to enable more error-prone features.
+
+[`@intToPtr()`](#inttoptrt-pointer-type-value-unsigned-int-t) may only be called in an `unchecked` block.
+
 # Keywords
 
 * `bool` - Boolean type
@@ -487,6 +518,7 @@ Casting rules:
 * `u16` - Unsigned 16-bit integer type
 * `u32` - Unsigned 32-bit integer type
 * `u64` - Unsigned 64-bit integer type
+* `unchecked` - Start of unchecked block
 * `usize` - Unsigned pointer-size integer type
 * `var` - Declare a variable
 * `while` - Start of while loop
