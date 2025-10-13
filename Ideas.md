@@ -34,9 +34,6 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Features
 
-* Built-in functions
-* `unchecked`
-* Cast ints to pointers
 * Optional
 * Enums
 * Default struct member values
@@ -51,12 +48,12 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 ## Cleanup
 
 * Make function parameters immutable
+* Get rid of scopes being able to return values
 * Assignment operators should not be binary expressions
 * Const `x = z != 0 && y / z == 2;`
 * Print global constants in CHeaderPrinter?
 * Use 'void' instead of 'UnitType' in LLVM IR?
 * Should integers implicitly cast to floats?
-* Get rid of scopes being able to return values
 
 # Compiler
 
@@ -670,8 +667,7 @@ fun option4(param1 i32, param2 i32, params i32...);
 
 # Unchecked
 
-Add the `unchecked` keyword to enable more error-prone features.
-Ideas for `unchecked` features:
+Additional ideas for `unchecked` features:
 
 1. Calling an `extern` function.
 An `extern` function must be called in a `unchecked` block unless `unchecked` is added to its declaration
@@ -707,16 +703,7 @@ fun f(p1 &i32) &i32
 }
 ```
 
-3. Casting pointers
-```
-var p1 &i32 = &x;
-unchecked
-{
-    var p2 &i8 = @bitCast(&i8, p1);
-}
-```
-
-4. Uninitialized variables
+3. Uninitialized variables
 ```
 var x i32 = unchecked;
 ```
@@ -724,12 +711,12 @@ var x i32 = unchecked;
 It seems a little odd to use `unchecked` here.
 Maybe `undef` would be better?
 
-5. Uninitialized arrays
+4. Uninitialized arrays
 ```
 var array []i32 = [1_024; unchecked];
 ```
 
-6. Setting string members
+5. Setting string members
 ```
 fun f(chars []u8) str
 {
@@ -935,23 +922,6 @@ See description [here](https://github.com/jbw3/compiler/wiki/Ideas#layout).
 ### `@Test(name str)`
 
 Marks a function as an automated test (unit test, regression test, etc.).
-
-# Namespaces
-
-```
-namespace Level1
-{
-    namespace Level2
-    {
-    }
-}
-
-namespace Level1.Level2
-{
-}
-```
-
-Or maybe do something completely different: Jon Blow's [opinion](https://youtu.be/3TwEaRZ4H3w?t=3065).
 
 # Threading
 
