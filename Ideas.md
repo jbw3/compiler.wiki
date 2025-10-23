@@ -34,26 +34,28 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Features
 
-* Optional
-* Enums
 * Default struct member values
+* Optional
+* Named function (and built-in function) arguments
 * Default function arguments
-* Named function arguments
+* Enums
+* N-ary operators (`2 < x == y < 10`)
 * Don't require `var` (and `const`?) to be defined when declared
-* New function definition syntax
+* New function definition syntax?
 * Function overloading
 * Add "methods"
 * For loop pointer iterator?
 
 ## Cleanup
 
-* Make function parameters immutable
 * Get rid of scopes being able to return values
-* Assignment operators should not be binary expressions
+* Make function parameters immutable
 * Const `x = z != 0 && y / z == 2;`
-* Print global constants in CHeaderPrinter?
+* Assignment operators should not be binary expressions
+* Remove requirement to end statements with `;`
 * Use 'void' instead of 'UnitType' in LLVM IR?
 * Should integers implicitly cast to floats?
+* Print global constants in CHeaderPrinter?
 
 # Compiler
 
@@ -389,8 +391,19 @@ const Animal = enum
 
 ## Arrays
 
-Should arrays have sizes declared at compile time?
-If so, I should rename what are currently called "arrays" to "slices".
+Rename what are currently called "arrays" to "slices".
+
+```
+var array0 [5]i32 = [1, 2, 3, 4, 5];
+var slice0 []i32 = array0[0..<2];
+```
+
+Syntax options for auto array length:
+```
+var array1 [..]i32 = [1, 2, 3];
+var array1 [.]i32 = [1, 2, 3];
+var array1 [*]i32 = [1, 2, 3];
+```
 
 Arrays declared on the stack **should not** be returned from a function.
 Arrays will be passed by reference.
