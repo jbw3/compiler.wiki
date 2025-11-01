@@ -483,6 +483,28 @@ var s = "abc\0";
 
 # Control Flow
 
+## If With Assignment
+
+Allow assigning to a variable in `if` conditions.
+
+Options:
+
+```
+if var x = f() == 0
+{
+    # ...
+}
+```
+
+*--OR--*
+
+```
+if var x = f(); x == 0
+{
+    # ...
+}
+```
+
 ## For Loop
 
 `for` loop over array with pointer:
