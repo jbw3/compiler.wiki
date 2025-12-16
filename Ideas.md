@@ -888,11 +888,6 @@ Rotate `value` right by `n` bits.
 
 ## Other
 
-### `@assert(value bool, errorMessage str)`
-
-Run-time assert that `value` is `true`.
-Otherwise, print `errorMessage` and exit.
-
 ### `@compileAssert(value bool, errorMessage str)`
 
 Compile-time assert that `value` is `true`.

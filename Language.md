@@ -409,6 +409,13 @@ var a3 = a1[1..3];  # a3 = [1, 2, 3]
 
 # Built-Ins
 
+## Assertions
+
+### `@assert(value bool, errorMessage str)`
+
+Run-time assert that `value` is `true`.
+Otherwise, print `errorMessage` and exit.
+
 ## Math
 
 ### `@e`
