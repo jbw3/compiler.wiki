@@ -332,6 +332,19 @@ const MyStruct = struct
 };
 ```
 
+Struct members may have default values.
+A member's default value may be any constant expression.
+```
+const X i32 = 123;
+
+const MyStruct = struct
+{
+    name str = "abc",
+    x i32 = 0,
+    y i32 = X + 2,
+};
+```
+
 Structs are initialized as follows:
 ```
 var t MyStruct =
@@ -343,7 +356,7 @@ var t MyStruct =
     };
 ```
 
-All members must be initialized when initializing a struct.
+All members (without default values) must be initialized when initializing a struct.
 
 Note that structs need not be defined before they are referenced within a file.
 Thus, the following is valid:

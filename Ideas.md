@@ -34,7 +34,6 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Features
 
-* Default struct member values
 * Optional
 * Named function (and built-in function) arguments
 * Default function arguments
