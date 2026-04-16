@@ -388,20 +388,24 @@ const Animal = enum
 };
 ```
 
-## Arrays
+# Arrays and Slices
 
-Rename what are currently called "arrays" to "slices".
+Should arrays have sizes declared at compile time?
+If so, I should rename what are currently called "arrays" to "slices".
 
+New syntax ideas:
 ```
-var array0 [5]i32 = [1, 2, 3, 4, 5];
-var slice0 []i32 = array0[0..<2];
+var a []i32 = [3]i32: [1, 2, 3];  # a is an array
+var b [..]i32 = []i32: [1, 2, 3]; # b is a slice
 ```
 
-Syntax options for auto array length:
+Slice syntax ideas:
 ```
-var array1 [..]i32 = [1, 2, 3];
-var array1 [.]i32 = [1, 2, 3];
-var array1 [*]i32 = [1, 2, 3];
+[..]i32
+[..<]i32
+[*]i32
+[_]i32
+[?]i32
 ```
 
 Arrays declared on the stack **should not** be returned from a function.
