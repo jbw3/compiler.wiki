@@ -375,7 +375,7 @@ var a = { x = 12, y = 13 };
 
 ## Enums
 
-Enum values start at 0 and increment by one unless explicitly set with the `=` (or `:`?) operator.
+Enum values start at 0 and increment by one unless explicitly set with the `=` operator.
 
 ```
 const Animal = enum
