@@ -180,7 +180,8 @@ fun add(num1 i32, num2 i32) i32
 ```
 
 Parameter names may be used in function calls.
-Once a parameter name is used for an argument, any remaining arguments must have parameter names specified.
+This allows arguments to be given out-of-order from how they are specified in the function definition.
+Once an argument is given out-of-order, any remaining arguments must have parameter names specified.
 
 ```
 fun do_stuff(p1 i32, p2 f64, p3 bool)
@@ -196,8 +197,11 @@ fun make_calls()
     # using parameter names allows arguments to be given out of order
     do_stuff(p3 = true, p1 = 1, p2 = 1.23);
 
-    # ERROR!!! after a parameter name is used, all remaining arguments must have parameter names
+    # p1 is givin in-order, so remaining arguments do not require parameter names
     do_stuff(p1 = 1, 1.23, true);
+
+    # ERROR!!! after p2 is given out-of-order, all remaining arguments must have parameter names
+    do_stuff(p2 = 1.23, p1 = 1, true);
 }
 ```
 

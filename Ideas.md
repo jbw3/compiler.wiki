@@ -34,9 +34,9 @@ Wikipedia also has a [list of programming languages](https://en.wikipedia.org/wi
 
 ## Features
 
-* Optional
-* Named function (and built-in function) arguments
+* New build system
 * Default function arguments
+* Optional
 * Enums
 * N-ary operators (`2 < x == y < 10`)
 * Don't require `var` (and `const`?) to be defined when declared
