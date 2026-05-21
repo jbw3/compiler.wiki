@@ -824,6 +824,11 @@ I might combine this with `@atan()`.
 
 ## Bit Manipulation
 
+### `@bitRange(x int, r range) int`
+
+Returns the bits in `x` in the range `r` (zero indexed from the least significant bit).
+For example, `@bitRange(a, 1..3)` is equivalent to `(a & 0xe) >> 1`.
+
 ### `@ones(t type) int`
 
 Returns a value of all ones for the given integer type.
