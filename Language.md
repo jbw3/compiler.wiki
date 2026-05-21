@@ -179,6 +179,15 @@ fun add(num1 i32, num2 i32) i32
 }
 ```
 
+Function parameters may have default values.
+The default value may be any constant expression.
+```
+fun add(num1 i32, num2 i32, num3 i32 = 0) i32
+{
+    return num1 + num2 + num3;
+}
+```
+
 Parameter names may be used in function calls.
 This allows arguments to be given out-of-order from how they are specified in the function definition.
 Once an argument is given out-of-order, any remaining arguments must have parameter names specified.
