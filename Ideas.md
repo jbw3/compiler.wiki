@@ -651,55 +651,6 @@ fun sum(a i32, b i32) -> i32
 }
 ```
 
-## Default Parameters
-
-The current idea is that default values for parameters could be specified in a function definition using the `=` operator:
-```
-fun myFunction(a i32, b i32 = 1, c bool = false) i32
-{
-    # ...
-}
-```
-
-All parameters having default values must be at the end of the parameter list.
-You would not be able to specify a parameter without a default value after a parameter with a default value:
-```
-# This would produce a compile error
-fun myFunction(a i32, b i32 = 1, c bool) i32
-{
-    # ...
-}
-```
-
-## Named Arguments
-
-Support named arguments when calling a function:
-```
-fun test(a i32, b i32, c bool) i32
-{
-    # ...
-}
-
-test(10, c = false, b = 42);
-```
-
-Should `:` be used (like C#) or `=` (like Python)?
-I prefer how `=` looks.
-However, could that get developers in trouble if they where trying to type `==`?
-The only bad scenario I can think of is this:
-```
-fun test(b bool) bool
-{
-    # ...
-}
-
-# developer means to write this...
-test(b == true);
-
-# ...but accidentally writes this
-test(b = true);
-```
-
 ## Variadic Functions
 
 Ideas for variadic function syntax:
