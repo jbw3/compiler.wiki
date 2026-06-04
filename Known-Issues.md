@@ -17,12 +17,6 @@ var x i64 = 123456789123456789123456789;
 var a i8 = !200;
 ```
 
-## Cannot assign min signed integer value
-```
-# This will not compile
-var err i8 = -128;
-```
-
 ## LLVM folds constants differently than the compiler
 Evaluate constants instead of generating IR
 ```
