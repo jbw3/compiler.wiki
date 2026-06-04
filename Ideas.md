@@ -84,6 +84,7 @@ wip run -c 'print("Hi!");'
 const BuildConfig = struct
 {
     Name str,
+    OutputFile = "test",
     Optimize bool,
     DebugInfo bool,
     BoundsCheck bool,
@@ -99,6 +100,7 @@ const BuildConfigs []BuildConfig = [
     BuildConfig:
     {
         Name = "Debug",
+        OutputFile = "test",
         Optimize = false,
         DebugInfo = true,
         BoundsCheck = true,
@@ -107,6 +109,7 @@ const BuildConfigs []BuildConfig = [
     BuildConfig:
     {
         Name = "Release",
+        OutputFile = "test",
         Optimize = true,
         DebugInfo = false,
         BoundsCheck = false,
@@ -115,6 +118,7 @@ const BuildConfigs []BuildConfig = [
     BuildConfig:
     {
         Name = "ReleaseSafe",
+        OutputFile = "test",
         Optimize = true,
         DebugInfo = false,
         BoundsCheck = true,
@@ -125,21 +129,24 @@ const BuildConfigs []BuildConfig = [
 
 The current build config can be accessed by the built-in identifier `@buildConfig`.
 
+Add an `OutputType`: `Output.Exe`, `Output.Lib`.
+
 ## Transition
 
 Mapping of old command line options to new options and/or build config:
 
-| Old                   | New                          |
-| --------------------- | ---------------------------- |
-| `-h, --help`          | `wip help` or `wip <cmd> -h` |
-| `--arch <value>`      | `wip build --arch <value>`   |
-| `--color <value>`     | `wip --color <value> <cmd>`  |
-| `-d, --debug-info`    | Build config `DebugInfo`     |
-| `-e, --emit <value>`  | `wip build` and `wip gen`?   |
-| `--no-bounds-check`   | Build config `BoundsCheck`   |
-| `-O <value>`          | Build config `Optimize`      |
-| `-o, --output <file>` | `wip gen`?                   |
-| `-t, --text`          | `wip build` and `wip gen`?   |
+| Old                   | New                                    |
+| --------------------- | -------------------------------------- |
+| `-h, --help`          | `wip help [cmd]` or `wip <cmd> -h`     |
+| `--arch <value>`      | `wip build --arch <value>`             |
+| `--color <value>`     | `wip --color <value> <cmd>`            |
+| `-d, --debug-info`    | Build config `DebugInfo`               |
+| `-e, --emit <value>`  | `wip build -e <value>`                 |
+| `--no-assertions`     | Build config `Assertions`              |
+| `--no-bounds-check`   | Build config `BoundsCheck`             |
+| `-O <value>`          | Build config `Optimize`                |
+| `-o, --output <file>` | Build config `OutputFile` or `wip gen` |
+| `-t, --text`          | `wip build -t`                         |
 
 # Types
 
