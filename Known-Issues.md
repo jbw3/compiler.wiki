@@ -17,6 +17,12 @@ var x i64 = 123456789123456789123456789;
 var a i8 = !200;
 ```
 
+## Sign of binary expressions with literals is not correct
+```
+# test sign of subtraction
+var v1 i16 = (0 - 4222987038693563733) / 177707610421245859;
+```
+
 ## LLVM folds constants differently than the compiler
 Evaluate constants instead of generating IR
 ```
